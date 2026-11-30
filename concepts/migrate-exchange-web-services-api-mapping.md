@@ -15,11 +15,14 @@ This article lists the Microsoft Graph APIs that map to Exchange Web Services (E
 
 ## Utility APIs
 
+<!-- markdownlint-disable MD033 -->
 | EWS API                                                                                             | Microsoft Graph API |
 |-----------------------------------------------------------------------------------------------------|-----|
 | [ConvertId](/exchange/client-developer/web-service-reference/convertid-operation)                   | [Translate Exchange IDs](/graph/api/user-translateexchangeids) |
 | [ResolveNames](/exchange/client-developer/web-service-reference/resolvenames-operation)             | [List people](/graph/api/user-list-people) |
 | [GetServerTimeZones](/exchange/client-developer/web-service-reference/getservertimezones-operation) | [Get time zone choices](/graph/api/outlookuser-supportedtimezones) |
+| [GetUserPhoto](/exchange/client-developer/web-service-reference/getuserphoto-operation)           | [Get profile photo](/graph/api/profilephoto-get)<br/>[Update profile photo](/graph/api/profilephoto-update)<br/>[Delete profile photo](/graph/api/profilephoto-delete) |
+<!-- markdownlint-enable MD033 -->
 
 ## Mail APIs
 
