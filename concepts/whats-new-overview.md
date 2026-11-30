@@ -78,6 +78,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 - Applications can now supply one or more sensitivity labels with file content submitted to the [processContent](/graph/api/userdatasecurityandgovernance-processcontent) API by using the **sensitivityLabels** property of [processContentMetadataBase](/graph/api/resources/processcontentmetadatabase).
 - Added the `copyToClipboard`, `pasteFromClipboard`, `print`, and `accessDebugTools` members to the **userActivityType** and **userActivityTypes** enumerations in v1.0. These enumerations are used by [activityMetadata](/graph/api/resources/activitymetadata) and [policyScopeBase](/graph/api/resources/policyscopebase) to represent activities evaluated against data protection policies. Use the `Prefer: include-unknown-enum-members` request header to retrieve these values.
 
+### Teamwork and communications | Calls and online meetings
+
+Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled** properties of the [virtualEventTownhallRegistrationConfiguration](/graph/api/resources/virtualeventtownhallregistrationconfiguration) and [virtualEventWebinarRegistrationConfiguration](/graph/api/resources/virtualeventwebinarregistrationconfiguration) resources. These properties aren't currently supported and return `null` in responses.
+
 ## November 2026: New in preview only
 
 ### Backup and recovery | Microsoft 365 backup and storage
@@ -157,6 +161,10 @@ Added the [classificationGradingJobResponse](/graph/api/resources/classification
 ### Reports | Identity and access reports
 
 - Added the [resourcePolicyEvaluationEvent](/graph/api/resources/resourcepolicyevaluationevent?view=graph-rest-beta&preserve-view=true) resource type and related read-only methods to audit Entra Resource Policy evaluations for Microsoft Graph requests. Use it to inspect net policy decisions and opt in to per-policy evaluation results for troubleshooting.
+
+### Teamwork and communications | Calls and online meetings
+
+Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled** properties of the [virtualEventTownhallRegistrationConfiguration](/graph/api/resources/virtualeventtownhallregistrationconfiguration?view=graph-rest-beta&preserve-view=true) and [virtualEventWebinarRegistrationConfiguration](/graph/api/resources/virtualeventwebinarregistrationconfiguration?view=graph-rest-beta&preserve-view=true) resources. These properties aren't currently supported and return `null` in responses.
 
 ### Teamwork and communications | Messaging
 
