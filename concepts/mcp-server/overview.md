@@ -51,12 +51,12 @@ The MCP server uses retrieval-augmented generation (RAG) over more than 500 real
 | `microsoft_graph_put`             | Creates or replaces resources with Microsoft Graph `PUT` requests.                                                           |
 | `microsoft_graph_patch`           | Updates resources with Microsoft Graph `PATCH` requests.                                                                     |
 | `microsoft_graph_delete`          | Deletes resources with Microsoft Graph `DELETE` requests.                                                                    |
-| `request_access`                  | Requests missing access: an access package assignment, a Privileged Identity Management (PIM) role activation, or a new permission grant for the MCP client. |
+| `request_access`                  | Requests missing access to perform the intended task with least privilege access assignment. |
 
 - **Confirmation**: The write tools (`microsoft_graph_post`, `microsoft_graph_put`, `microsoft_graph_patch`, and `microsoft_graph_delete`) ask the user to confirm through elicitation before they call Microsoft Graph. If the MCP client doesn't support elicitation on MCP protocol version [2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28), the server denies the write action.
 - **Tool selection**: In your MCP client or agent, enable only the tools it needs. For example, an agent that onboards users can use `microsoft_graph_post` and `microsoft_graph_patch` with `User.ReadWrite.All`, without `microsoft_graph_delete`. Tool selection narrows what an agent can do. It never grants more than the app's Graph permissions and the user's roles allow.
 - **Request headers**: The tools accept Microsoft Graph request headers, such as `If-Match` with an ETag for safe concurrent updates, or `ConsistencyLevel` for advanced queries.
-- **Request access**: `request_access` follows your existing policies, so access package approvals, PIM activation settings, and consent settings apply to each request.
+- **Request access**: `request_access` follows your organizational policy to evaluate if the access request based on intent should translate to access assignment.
 
 ## Usage scenarios
 
