@@ -1,0 +1,10 @@
+---
+ms.topic: include
+ms.localizationpriority: medium
+---
+
+|Permission type|Least privileged permissions|Higher privileged permissions|
+|:---|:---|:---|
+|Delegated (work or school account)|Policy.Read.AuthFeatureToggle|Policy.ReadWrite.AuthFeatureToggle|
+|Delegated (personal Microsoft account)|Not supported.|Not supported.|
+|Application|Policy.Read.AuthFeatureToggle|Policy.ReadWrite.AuthFeatureToggle|

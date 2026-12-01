@@ -31,7 +31,7 @@ In the **content** property, the first mention has an HTML `id` attribute of 0. 
 
 The second mention has an `id` attribute of 1, matching the **id** property of the second instance, which is 1.
 
-For a fuller context of the example, see [List channel message replies](../api/chatmessage-list-replies.md#example).
+For a fuller context of the example, see [List channel message replies](../api/chatmessage-list-replies.md#examples).
 
 ## Properties
 | Property	   | Type	|Description|

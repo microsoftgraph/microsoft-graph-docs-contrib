@@ -1183,6 +1183,24 @@ items:
         href: ../../api/chatmessage-forwardtochat.md
       - name: Reply with quote
         href: ../../api/chatmessage-replywithquote.md
+    - name: Chat message replies
+      items:
+      - name: List replies in chat
+        href: ../../api/chatmessage-list-replies.md
+      - name: Get reply in chat
+        href: ../../api/chatmessage-get.md
+      - name: Reply to message in chat
+        href: ../../api/chatmessage-post-replies.md
+      - name: Update reply in chat
+        href: ../../api/chatmessage-update.md
+      - name: Delete reply in chat
+        href: ../../api/chatmessage-softdelete.md
+      - name: Undo deletion of reply in chat
+        href: ../../api/chatmessage-undosoftdelete.md
+      - name: List hosted content in chat reply
+        href: ../../api/chatmessage-list-hostedcontents.md
+      - name: Get hosted content in chat reply
+        href: ../../api/chatmessagehostedcontent-get.md
     - name: Hosted content
       items:
       - name: List all hosted content

@@ -78,6 +78,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 - Applications can now supply one or more sensitivity labels with file content submitted to the [processContent](/graph/api/userdatasecurityandgovernance-processcontent) API by using the **sensitivityLabels** property of [processContentMetadataBase](/graph/api/resources/processcontentmetadatabase).
 - Added the `copyToClipboard`, `pasteFromClipboard`, `print`, and `accessDebugTools` members to the **userActivityType** and **userActivityTypes** enumerations in v1.0. These enumerations are used by [activityMetadata](/graph/api/resources/activitymetadata) and [policyScopeBase](/graph/api/resources/policyscopebase) to represent activities evaluated against data protection policies. Use the `Prefer: include-unknown-enum-members` request header to retrieve these values.
 
+### Teamwork and communications | Calls and online meetings
+
+Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled** properties of the [virtualEventTownhallRegistrationConfiguration](/graph/api/resources/virtualeventtownhallregistrationconfiguration) and [virtualEventWebinarRegistrationConfiguration](/graph/api/resources/virtualeventwebinarregistrationconfiguration) resources. These properties aren't currently supported and return `null` in responses.
+
 ## November 2026: New in preview only
 
 ### Backup and recovery | Microsoft 365 backup and storage
@@ -119,6 +123,7 @@ Added the **sharingLevel** property to the [calendar](/graph/api/resources/calen
 
 ### Identity and access | Identity and sign-in
 
+- Added the [authenticationFeatureTogglePolicy](/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta&preserve-view=true) resource type and related methods for reading and updating tenant-wide Kerberos channel-binding enforcement for Desktop SSO.
 - Added the `aiElevatedAccountRisk` member to the [riskDetail](/graph/api/resources/riskdetail?view=graph-rest-beta&preserve-view=true) enumeration to indicate that the user completed Microsoft-managed remediation to address their risk.
 - Added the `userPassedVerifiedIdDrivenByRiskBasedPolicy` member to the [riskDetail](/graph/api/resources/riskdetail?view=graph-rest-beta&preserve-view=true) enumeration to indicate that the user remediated their risk by completing Verified ID verification under a risk-based Conditional Access policy.
 - Added the `verifiedID` member to the **conditionalAccessGrantControl** enumeration type to require identity verification through Microsoft Entra Verified ID. Use this control in the **builtInControls** property of [conditionalAccessGrantControls](/graph/api/resources/conditionalaccessgrantcontrols?view=graph-rest-beta&preserve-view=true).
@@ -157,11 +162,20 @@ Added the [classificationGradingJobResponse](/graph/api/resources/classification
 
 - Added the [resourcePolicyEvaluationEvent](/graph/api/resources/resourcepolicyevaluationevent?view=graph-rest-beta&preserve-view=true) resource type and related read-only methods to audit Entra Resource Policy evaluations for Microsoft Graph requests. Use it to inspect net policy decisions and opt in to per-policy evaluation results for troubleshooting.
 
+### Teamwork and communications | Calls and online meetings
+
+Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled** properties of the [virtualEventTownhallRegistrationConfiguration](/graph/api/resources/virtualeventtownhallregistrationconfiguration?view=graph-rest-beta&preserve-view=true) and [virtualEventWebinarRegistrationConfiguration](/graph/api/resources/virtualeventwebinarregistrationconfiguration?view=graph-rest-beta&preserve-view=true) resources. These properties aren't currently supported and return `null` in responses.
+
 ### Teamwork and communications | Messaging
 
 - Removed the `If-Match` header from [create section](/graph/api/userteamwork-post-sections?view=graph-rest-beta&preserve-view=true), [update section](/graph/api/teamworksection-update?view=graph-rest-beta&preserve-view=true), [delete section](/graph/api/teamworksection-delete?view=graph-rest-beta&preserve-view=true), [reorder sections](/graph/api/teamworksection-reorder?view=graph-rest-beta&preserve-view=true), [create section item](/graph/api/teamworksection-post-items?view=graph-rest-beta&preserve-view=true), [move section item](/graph/api/teamworksectionitem-move?view=graph-rest-beta&preserve-view=true), [reorder section items](/graph/api/teamworksectionitem-reorder?view=graph-rest-beta&preserve-view=true), and [delete section item](/graph/api/teamworksectionitem-delete?view=graph-rest-beta&preserve-view=true) methods of the [teamworkSection](/graph/api/resources/teamworksection?view=graph-rest-beta&preserve-view=true) and [teamworkSectionItem](/graph/api/resources/teamworksectionitem?view=graph-rest-beta&preserve-view=true) resources. These operations now return a `409 Conflict` response code for concurrent changes, and no longer return `412 Precondition Failed` or `428 Precondition Required`.
 - Updated the [add teamworkSectionItem](/graph/api/teamworksection-post-items?view=graph-rest-beta&preserve-view=true) method to move an item from another user-defined section.
 - Added the [teamworkChannelTag](/graph/api/resources/teamworkchanneltag?view=graph-rest-beta&preserve-view=true) resource type and associated methods for managing tags owned by a Microsoft Teams channel. Use channel tags to group users within a channel and manage their tag assignments.
+- Added support for [listing replies to a chat message](/graph/api/chatmessage-list-replies?view=graph-rest-beta&preserve-view=true).
+- Added support for [getting a specific reply to a chat message](/graph/api/chatmessage-get?view=graph-rest-beta&preserve-view=true).
+- Added support for [replying to a chat message](/graph/api/chatmessage-post-replies?view=graph-rest-beta&preserve-view=true).
+- Added support for [updating](/graph/api/chatmessage-update?view=graph-rest-beta&preserve-view=true), [soft-deleting](/graph/api/chatmessage-softdelete?view=graph-rest-beta&preserve-view=true), and [restoring](/graph/api/chatmessage-undosoftdelete?view=graph-rest-beta&preserve-view=true) replies to chat messages.
+- Added support for [listing hosted content](/graph/api/chatmessage-list-hostedcontents?view=graph-rest-beta&preserve-view=true) and [getting hosted content or its raw bytes](/graph/api/chatmessagehostedcontent-get?view=graph-rest-beta&preserve-view=true) in chat replies.
 - Added the [channelJoinRequest](/graph/api/resources/channeljoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for channel owners to manage pending requests to join a private or shared channel.
 - Added the [teamJoinRequest](/graph/api/resources/teamjoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for team owners to manage pending requests to join a team.
 
@@ -340,6 +354,7 @@ Added support to identify recalled messages in message trace. Use `recalled` as 
 - Added the `passwordUpdate` member to the **eventType** property of the [appliedAuthenticationEventListener](/graph/api/resources/appliedauthenticationeventlistener?view=graph-rest-beta&preserve-view=true) resource to identify OnPasswordUpdate custom extension listeners triggered during sign-ins.
 - Added methods to the [serviceActivity](/graph/api/resources/serviceactivity?view=graph-rest-beta&preserve-view=true) resource to retrieve counts of successful and failed Agent ID autonomous and interactive sign-ins during a specified time period.
 - Added the `notAppliedAllAppsExclusion` and `reportOnlyNotAppliedAllAppsExclusion` members to the **appliedConditionalAccessPolicyResult** enumeration used by the **result** property of [appliedConditionalAccessPolicy](/graph/api/resources/appliedconditionalaccesspolicy?view=graph-rest-beta&preserve-view=true). Use these values to distinguish enabled and report-only policies skipped by an enabled all-apps exclusion from policies that don't apply for other reasons.
+- Added the `notEnoughInformation` member to the **appliedConditionalAccessPolicyResult** enumeration used by the **result** property of [appliedConditionalAccessPolicy](/graph/api/resources/appliedconditionalaccesspolicy?view=graph-rest-beta&preserve-view=true). This value indicates that evaluation of an enabled policy lacks enough information to determine whether the policy applies; it isn't a final sign-in outcome and doesn't change policy enforcement.
 
 ### Security
 

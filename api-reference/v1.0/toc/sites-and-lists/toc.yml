@@ -158,7 +158,7 @@ items:
     href: ../../api/listitem-update.md
   - name: List document set version
     href: ../../api/listitem-list-documentsetversions.md
-  - name: Create
+  - name: Create document set version
     href: ../../api/listitem-post-documentsetversions.md
   - name: Restore
     href: ../../api/documentsetversion-restore.md

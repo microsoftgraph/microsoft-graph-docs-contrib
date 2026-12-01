@@ -1,6 +1,6 @@
 ---
 title: "chatMessage: softDelete"
-description: "Delete a single message or message reply in a channel or a chat."
+description: "Delete a single chatMessage or a chat message reply in a channel or a chat."
 author: "RamjotSingh"
 ms.subservice: "teams"
 doc_type: apiPageType
@@ -40,6 +40,15 @@ One of the following permissions is required to call this API. To learn more, in
 |Delegated (personal Microsoft account)| Not supported. |
 |Application| Not supported. |
 
+### Permissions for chat replies
+
+<!-- { "blockType": "permissions", "name": "chatmessage-softdelete", "requestUrls" : ["POST /chats/{id}/messages/{id}/replies/{id}/softDelete"] } -->
+| Permission type | Least privileged permissions | Higher privileged permissions |
+|:---|:---|:---|
+| Delegated (work or school account) | Chat.ReadWrite | Not available. |
+| Delegated (personal Microsoft account) | Not supported. | Not supported. |
+| Application | Not supported. | Not supported. |
+
 ## HTTP request
 
 To delete a **chatMessage** in a **channel**:
@@ -60,6 +69,18 @@ To delete a **chatMessage** in a **chat**:
 ```http
 POST /users/{userId}/chats/{chatsId}/messages/{chatMessageId}/softDelete
 ```
+
+To delete a reply to a message in a **chat**:
+
+<!-- { "blockType": "ignored" } -->
+```http
+POST /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/softDelete
+```
+
+Use the root message ID as `{message-id}` and the reply ID as `{reply-id}`. The reply must belong to the specified root message. This operation uses the chat-scoped URL; the user-scoped reply soft-delete URL isn't supported.
+
+> [!NOTE]
+> Chat reply endpoints are currently supported only for bot sessions (bot conversations).
 
 ## Request headers
 
@@ -240,6 +261,28 @@ POST https://graph.microsoft.com/beta/teams/172b0cce-e65d-44ce-9a49-91d9f2e8593a
   "blockType": "response"
 } -->
 
+```http
+HTTP/1.1 204 No Content
+```
+
+### Example 4: Soft-delete a reply to a message in a chat
+
+The following example shows how to soft-delete a reply to a message in a chat.
+
+#### Request
+
+The following example shows a request.
+
+<!-- { "blockType": "request", "name": "chatmessage_softdelete_chat_reply" } -->
+```http
+POST https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077260000/softDelete
+```
+
+#### Response
+
+The following example shows the response.
+
+<!-- { "blockType": "response", "name": "chatmessage_softdelete_chat_reply" } -->
 ```http
 HTTP/1.1 204 No Content
 ```
