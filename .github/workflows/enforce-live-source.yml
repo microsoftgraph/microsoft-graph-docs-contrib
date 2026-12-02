@@ -2,6 +2,7 @@ name: Enforce live source branch
 on:
   pull_request:
     branches: [live] # only PRs targeting live
+permissions: {}
 jobs:
   check-source:
     runs-on: ubuntu-latest
