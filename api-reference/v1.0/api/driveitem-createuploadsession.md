@@ -283,7 +283,7 @@ Content-Type: application/json
 }
 ```
 
-### Example 4: Completing a file (deferCommit is false)
+### Example 4: Completing a file (deferCommit is true)
 
 If **deferCommit** is `true`, you can explicitly complete the upload in two ways:
 
