@@ -14,6 +14,8 @@ Namespace: microsoft.graph
 
 Create or replace a [fileStorageContainerTypeRegistration](../resources/filestoragecontainertyperegistration.md) object. This method registers a [fileStorageContainerType](../resources/filestoragecontainertype.md) in the tenant. 
 
+For container type registration and application permission grant limits, see [SharePoint Embedded limits](/sharepoint/dev/embedded/plan/limits-calling-patterns#size-limits).
+
 For standard containers, [billing](/sharepoint/dev/embedded/administration/billing/billing) must be valid for the registration to complete successfully.
 
 > [!IMPORTANT]
