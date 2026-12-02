@@ -84,7 +84,7 @@ Content-Type: application/json
 
 {
   "@odata.type": "#microsoft.graph.qrPin",
-  "code": "09599786",
+  "code": "09599786"
 }
 ```
 
