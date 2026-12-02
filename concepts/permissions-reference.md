@@ -7,7 +7,7 @@ ms.localizationpriority: high
 ms.topic: reference
 ms.subservice: entra-applications
 ms.custom: graphiamtop20, scenarios:getting-started
-ms.date: 09/14/2026
+ms.date: 12/02/2026
 #Customer intent: As a developer, I want to learn more about the permissions available in Microsoft Graph, so that I understand the impact of granting specific permissions to my app.
 ---
 
@@ -82,6 +82,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### AdministrativeUnit.ReadBasic.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | d2ac92ed-5cdc-4342-8f63-eba03efc5d86 | 3dcaa6c1-6af2-4d09-8c96-f8f16012d52d |
+| DisplayText | Read basic properties of all administrative units | Read basic administrative unit properties |
+| Description | Allows the app to read basic administrative unit properties without a signed-in user. Does not include membership information. | Allows the app to read basic administrative unit properties on behalf of the signed-in user. Does not include membership information. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### AdministrativeUnit.ReadWrite.All
 
 | Category | Application | Delegated |
@@ -89,6 +100,28 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | 5eb59dd3-1da2-4329-8733-9dabdc435916 | 7b8a2d34-6b3f-4542-a343-54651608ad81 |
 | DisplayText | Read and write all administrative units | Read and write administrative units |
 | Description | Allows the app to create, read, update, and delete administrative units and manage administrative unit membership without a signed-in user. | Allows the app to create, read, update, and delete administrative units and manage administrative unit membership on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### AdministrativeUnit.ReadWriteBasic.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | bfe74bc6-06ed-4349-9ba5-6596149bf69a | b1c7bc90-edab-4b18-9a7d-441e74635223 |
+| DisplayText | Read and update basic properties of all administrative units | Read and update basic administrative unit properties |
+| Description | Allows the app to read and update basic administrative unit properties without a signed-in user. Does not include membership management. | Allows the app to read and update basic administrative unit properties on behalf of the signed-in user. Does not include membership management. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### AdministrativeUnitMember.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 9205f977-63a7-4c23-9d0c-8051235b0e4c | 14f19140-a110-48da-b3ba-63c2862bb7da |
+| DisplayText | Read and manage all administrative unit members | Read and manage administrative unit members |
+| Description | Allows the app to read and manage administrative unit membership without a signed-in user. | Allows the app to read and manage administrative unit membership on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -691,10 +724,10 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 | Category | Application | Delegated |
 |--|--|--|
-| Identifier | - | af281d3a-030d-4122-886e-146fb30a0413 |
-| DisplayText | - | Read the trusted certificate authority configuration for applications |
-| Description | - | Allows the app to read the trusted certificate authority configuration which can be used to restrict application certificates based on their issuing authority, on behalf of the signed-in user. |
-| AdminConsentRequired | - | Yes |
+| Identifier | f0d7f93b-6fce-4221-a197-ace5848da396 | af281d3a-030d-4122-886e-146fb30a0413 |
+| DisplayText | Read all trusted certificate authority configurations for applications | Read the trusted certificate authority configuration for applications |
+| Description | Allows the app to read all trusted certificate authority configurations which can be used to restrict application certificates based on their issuing authority, without a signed-in user. | Allows the app to read the trusted certificate authority configuration which can be used to restrict application certificates based on their issuing authority, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
 
 ---
 
@@ -702,10 +735,32 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 | Category | Application | Delegated |
 |--|--|--|
-| Identifier | - | 4bae2ed4-473e-4841-a493-9829cfd51d48 |
-| DisplayText | - | Read and write the trusted certificate authority configuration for applications |
-| Description | - | Allows the app to create, read, update and delete the trusted certificate authority configuration which can be used to restrict application certificates based on their issuing authority, on behalf of the signed-in user. |
-| AdminConsentRequired | - | Yes |
+| Identifier | e508b0bc-7b1a-4b59-8646-d12066f4a72f | 4bae2ed4-473e-4841-a493-9829cfd51d48 |
+| DisplayText | Read and write all trusted certificate authority configurations for applications | Read and write the trusted certificate authority configuration for applications |
+| Description | Allows the app to create, read, update and delete all trusted certificate authority configurations which can be used to restrict application certificates based on their issuing authority, without a signed-in user. | Allows the app to create, read, update and delete the trusted certificate authority configuration which can be used to restrict application certificates based on their issuing authority, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### AppFederatedCredentialIssuers.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 231187a1-75b7-4554-a255-682d4d4971e8 | a0a49d03-4d83-4a3c-912c-4a387fd11405 |
+| DisplayText | Read trusted federated identity credential issuers | Read trusted federated identity credential issuers |
+| Description | Allows the app to read the trusted federated credential issuers that can be used to restrict which identity providers must be used when configuring federated identity credentials, without a signed-in user. | Allows the app to read the trusted federated credential issuers that can be used to restrict which identity providers must be used when configuring federated identity credentials, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### AppFederatedCredentialIssuers.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | aa595073-8ce6-409a-8b9e-258e9faab0f3 | 6be98e9e-e745-4a58-87b1-8455579b1844 |
+| DisplayText | Read and write all trusted federated identity credential issuers | Read and write all trusted federated identity credential issuers |
+| Description | Allows the app to create, read, update, and delete the trusted federated credential issuers that can be used to restrict which identity providers must be used when configuring federated identity credentials, without a signed-in user | Allows the app to create, read, update, and delete the trusted federated credential issuers that can be used to restrict which identity providers must be used when configuring federated identity credentials, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
 
 ---
 
@@ -990,6 +1045,28 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | a88eef72-fed0-4bf7-a2a9-f19df33f8b83 | ba6d575a-1344-4516-b777-1404f5593057 |
 | DisplayText | Read and write all authentication context information | Read and write all authentication context information |
 | Description | Allows the app to read and update the authentication context information in your organization without a signed-in user. | Allows the app to read and update all authentication context information in your organization on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### AutomationRules.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | d80433ba-c09b-4b88-a6bf-1082396453c1 | bca94595-72ec-4c72-9d5b-dd0161da49bb |
+| DisplayText | Read all security automation rules and runs | Read all security automation rules and runs |
+| Description | Allows the app to read all security automation rules and runs, without a signed-in user. | Allows the app to read all security automation rules and runs, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### AutomationRules.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 7204d4f0-1c22-42ce-adf2-a9f29db01c68 | 8319ce7f-47f7-4c79-b118-9690338f9356 |
+| DisplayText | Read and write all security automation rules | Read and write all security automation rules |
+| Description | Allows the app to read and write all security automation rules, and read their runs, without a signed-in user. | Allows the app to read and write all security automation rules, and read their runs, on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -1560,6 +1637,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### CaseManagement.ConfigManage.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 010650d3-1605-49e9-b242-230afecb9dc5 | ee412db8-63b1-4e10-86fa-41c4a4b59eb5 |
+| DisplayText | Manage case management configuration | Manage case management configuration |
+| Description | Allows the app to create, read, update, and delete case management configuration, such as SLA policies, without a signed-in user. | Allows the app to create, read, update, and delete case management configuration, such as SLA policies, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### CaseManagement.Read.All
 
 | Category | Application | Delegated |
@@ -1967,6 +2055,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### CloudLicensing.ClaimLicenses.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 4c0843c0-d623-4e87-b4c1-93777f7be9e8 | - |
+| DisplayText | Claim and unclaim cloud licenses | - |
+| Description | Allows an approved app to claim and unclaim supported product licenses for users in the tenant, without a signed-in user. | - |
+| AdminConsentRequired | Yes | - |
+
+---
+
 ### CloudPC.Read.All
 
 | Category | Application | Delegated |
@@ -2195,6 +2294,39 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### ContentHub-Catalog.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 73fac914-e726-4af5-9a46-62f65f7b0a8b | 31da6e02-bb98-49de-b898-6c4017bf4d80 |
+| DisplayText | Read the Content Hub catalog | Read the Content Hub catalog |
+| Description | Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, without a signed-in user. Does not grant access to what the organization has installed. | Allows the app to read the Content Hub catalog of published security content packages and the content items they ship, on behalf of the signed-in user. Does not grant access to what your organization has installed. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ContentHub-Installed.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | cc44d51e-040e-4631-a93a-1982ea54b428 | 324ffa40-1e6c-4101-8757-802306798c4d |
+| DisplayText | Read Content Hub installed packages | Read Content Hub installed packages |
+| Description | Allows the app to read which Content Hub security content packages and package-scoped content items the organization has installed and at what versions, without a signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content. | Allows the app to read which Content Hub security content packages and package-scoped content items your organization has installed and at what versions, on behalf of the signed-in user. Does not grant access to the published catalog or the ability to install, update, or remove installed content. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ContentHub-Installed.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 0c6404f6-8e7a-413b-adc0-e9b750d959c8 | 6e84bce8-6b4b-4249-80b9-04fe0dc4ca08 |
+| DisplayText | Read and write Content Hub installed packages | Read and write Content Hub installed packages |
+| Description | Allows the app to read which Content Hub security content packages and content items the organization has installed, and to create, update, and delete installed packages and package-scoped content items in the organization, without a signed-in user. | Allows the app to read which Content Hub security content packages and content items your organization has installed, and to create, update, and delete installed packages and package-scoped content items in your organization, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### Contracts.Read.All
 
 | Category | Application | Delegated |
@@ -2214,6 +2346,105 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | DisplayText | - | Delete Microsoft 365 Copilot conversations |
 | Description | - | Allows the app to delete Microsoft 365 Copilot conversations on behalf of the signed-in user. |
 | AdminConsentRequired | - | No |
+
+---
+
+### CopilotCostManagement-Assignment.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 8e41e0e4-d03a-475a-8ece-129d8cde33f2 | fa5c8c5b-5aef-4d37-a426-02fdbb9c4a74 |
+| DisplayText | Read Copilot spending policy assignments | Read Copilot spending policy assignments |
+| Description | Allows the app to read which users and security groups each Copilot spending policy applies to, without a signed-in user. This exposes the identifiers of the security groups and the users that are targeted by each policy. | Allows the app to read which users and security groups each Copilot spending policy applies to, on behalf of the signed-in user. This exposes the identifiers of the security groups and the users that are targeted by each policy. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CopilotCostManagement-Assignment.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | e8d341e1-ddd7-422e-83ee-b3cd34f21d0a | 95db0135-a8b4-4ca5-8121-8f693ff53402 |
+| DisplayText | Read and write Copilot spending policy assignments | Read and write Copilot spending policy assignments |
+| Description | Allows the app to read and change which users and security groups each Copilot spending policy applies to, without a signed-in user. Adding or removing an assignment immediately changes which users are subject to that policy's spending limits, and may grant or remove their ability to consume Copilot credits. This also exposes the identifiers of the security groups targeted by each policy. | Allows the app to read and change which users and security groups each Copilot spending policy applies to, on behalf of the signed-in user. Adding or removing an assignment immediately changes which users are subject to that policy's spending limits, and may grant or remove their ability to consume Copilot credits. This also exposes the identifiers of the security groups targeted by each policy. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CopilotCostManagement-CreditReq.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | 0696c9ff-8589-4687-8015-58a87d0ae29f |
+| DisplayText | - | Read Copilot credit requests |
+| Description | - | Allows the app to read credit requests submitted in the organization, on behalf of the signed-in user. This exposes request details and the identities associated with each request. |
+| AdminConsentRequired | - | Yes |
+
+---
+
+### CopilotCostManagement-CreditReq.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | 29dc273e-f551-4fe3-a672-05bea406787f |
+| DisplayText | - | Read and decide Copilot credit requests |
+| Description | - | Allows the app to read, approve, and reject credit requests in the organization, on behalf of the signed-in user. Approving a request records the decision but does not itself assign credits. |
+| AdminConsentRequired | - | Yes |
+
+---
+
+### CopilotCostManagement-Policy.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 7f06c49d-bf28-43b5-bad0-0805f51d0bf7 | 7fe904eb-5276-4ddc-ab01-67e4d708b664 |
+| DisplayText | Read Copilot spending policies | Read Copilot spending policies |
+| Description | Allows the app to read Copilot spending policies and their configuration without a signed-in user, including budget limits and alert thresholds. This also exposes the identities of the users who created and last modified each policy and of the users who receive its alert notifications. | Allows the app to read Copilot spending policies and their configuration on behalf of the signed-in user, including budget limits and alert thresholds. This also exposes the identities of the users who created and last modified each policy and of the users who receive its alert notifications. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CopilotCostManagement-Policy.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 14b35599-28a4-4a40-bc65-7cdca3d4e141 | f6a3c1c2-c894-40f2-94e9-0eb3bca89847 |
+| DisplayText | Read and write Copilot spending policies | Read and write Copilot spending policies |
+| Description | Allows the app to read, create, update, and delete Copilot spending policies without a signed-in user. It can set the initial audience, read and change alert recipients, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy. | Allows the app to read, create, update, and delete Copilot spending policies on behalf of the signed-in user. It can set the initial audience, read and change alert recipients, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CopilotCostManagement-Reports.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | ec42fb68-397f-40ab-baa1-c8d0b745a680 | db3b53cd-01a9-45db-8f48-b97de4e9e8ff |
+| DisplayText | Read Copilot cost reports and export results | Read Copilot cost reports and export results |
+| Description | Allows the app to read the organization's aggregate Copilot cost data without a signed-in user, including its credit balance and usage and spending reports. It can also check Copilot cost export job status and download completed exports, which may contain full report details. This permission is separate from Reports.Read.All for Microsoft 365 Copilot usage reporting. | Allows the app to read the organization's aggregate Copilot cost data on behalf of the signed-in user, including its credit balance and usage and spending reports. It can also check Copilot cost export job status and download completed exports, which may contain full report details. This permission is separate from Reports.Read.All for Microsoft 365 Copilot usage reporting. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CopilotCostManagement-UserData.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | d3f39420-6eec-4e63-98ba-b2866ef3ba99 |
+| DisplayText | - | Read Copilot cost data for all users and groups |
+| Description | - | Allows the app to read identity-attributed Copilot cost management data for the organization on behalf of the signed-in user, including any named user's Copilot credit balance, per-user consumption rankings, and usage aggregated by security group. This exposes individual users' Copilot consumption and the identifiers of the security groups used to scope Copilot spending. |
+| AdminConsentRequired | - | Yes |
+
+---
+
+### CopilotCostManagement.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | f033faa1-6d51-46ba-824a-ad86f514eed1 | c0fcd4f8-e2a8-4162-892c-652d9bb651fd |
+| DisplayText | Read all Copilot cost management data | Read all Copilot cost management data |
+| Description | Allows the app to read all organizational Copilot cost management data without a signed-in user, including any user's credit balance, per-user rankings and itemized usage, usage by security group, spending policies, their configuration and assignments, and the identities of policy creators, modifiers, and alert recipients. This is the broadest Copilot cost management read permission. | Allows the app to read all organizational Copilot cost management data on behalf of the signed-in user, including any user's credit balance, per-user rankings and itemized usage, usage by security group, spending policies, their configuration and assignments, and the identities of policy creators, modifiers, and alert recipients. This is the broadest Copilot cost management read permission. |
+| AdminConsentRequired | Yes | Yes |
 
 ---
 
@@ -2280,6 +2511,50 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | DisplayText | - | Read and write organization-wide copilot limited mode setting |
 | Description | - | Allows the app to read and write organization-wide copilot limited mode setting on behalf of the signed-in user. |
 | AdminConsentRequired | - | Yes |
+
+---
+
+### CrossTenantContentMigration.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 0ef71a66-690d-439b-96ef-41705a240606 | b85f44c8-673a-4b31-a0c1-3070d0ae487e |
+| DisplayText | Read all cross tenant content migration job details | Read all cross tenant content migration job details |
+| Description | Allows the app to read your tenant's all cross tenant content migration job details without a signed-in user. | Allows the app to read your tenant's all cross tenant content migration job details on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CrossTenantContentMigration.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | c5a29fd1-4629-4f52-8316-4d639ffa95d0 | 0569b6eb-c9e3-4dc6-a998-6df963be6689 |
+| DisplayText | Read and write all cross tenant content migration job details | Read and write all cross tenant content migration job details |
+| Description | Allows the app to read and write your tenant's all cross tenant content migration job details without a signed-in user. | Allows the app to read and write your tenant's all cross tenant content migration job details on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CrossTenantIdentityMapping.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | cb05e9e0-87aa-465c-858a-0c85916c8499 | 07bfcf5a-655d-440d-86ed-712989e08b7e |
+| DisplayText | Read all cross tenant identity mapping job details | Read all cross tenant identity mapping job details |
+| Description | Allows the app to read your tenant's cross tenant identity mapping job details as itself, without a signed-in user. Used by authorized services that integrate with cross tenant identity mapping. | Allows the app to read your tenant's all cross tenant identity mapping job details on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CrossTenantIdentityMapping.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 2a3968e7-2e35-4996-92e6-8a44a0e7d56c | 1bc3f48a-9ebf-4bc3-beec-ec63bf290087 |
+| DisplayText | Read and write all cross tenant identity mapping job details | Read and write all cross tenant identity mapping job details |
+| Description | Allows the app to read and write your tenant's cross tenant identity mapping job details as itself, without a signed-in user. Used by authorized services that integrate with cross tenant identity mapping. | Allows the app to read and write your tenant's all cross tenant identity mapping job details on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
 
 ---
 
@@ -2393,6 +2668,61 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | e0fd9c8d-a12e-4cc9-9827-20c8c3cd6fb8 | c34088fb-0649-4714-af0b-bcbfec155897 |
 | DisplayText | Read and write all custom detection rules | Read and write custom detection rules |
 | Description | Allows the app to read and write custom detection rules without a signed-in user. | Allows the app to read and write custom detection rules on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CustomObject.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 7eb97e53-a7bc-4492-9113-1cd84a1ef8d8 | c4d45078-098e-45c7-966b-855ce89b157f |
+| DisplayText | Read all custom objects | Read all custom objects |
+| Description | Allows the app to read tenant-defined custom object instances without a signed-in user. | Allows the app to read tenant-defined custom object instances on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CustomObject.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 2ebdaf81-319a-4058-9cb1-7c2c20cda877 | e5285887-5e95-4670-87a3-cb02d141e70c |
+| DisplayText | Read and write all custom objects | Read and write all custom objects |
+| Description | Allows the app to create, read, update, and retire tenant-defined custom objects without a signed-in user. | Allows the app to create, read, update, and retire tenant-defined custom objects on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CustomObjectDefinition.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 3bb529ad-d59a-499c-abe2-736f636068a5 | 28621fe2-a83d-4769-89f4-05130f0fe072 |
+| DisplayText | Read all custom object definitions | Read all custom object definitions |
+| Description | Allows the app to read tenant-defined custom object definitions without a signed-in user. | Allows the app to read tenant-defined custom object definitions on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CustomObjectDefinition.ReadBasic.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 4d482dd7-21ae-4e2d-97f9-58cd926f5c5e | 90177fb8-02b9-48d8-b91a-bc8061f335b8 |
+| DisplayText | Read basic information about custom object definitions | Read basic information about custom object definitions |
+| Description | Allows the app to read the ID and display name of tenant-defined custom object definitions without a signed-in user. | Allows the app to read the ID and display name of tenant-defined custom object definitions on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### CustomObjectDefinition.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 19f10513-d519-42cf-b01a-b3b662f46b8f | 469b592c-2844-41f0-b800-61afd6b449c1 |
+| DisplayText | Manage all custom object definitions | Manage all custom object definitions |
+| Description | Allows the app to read, create, update, and retire tenant-defined custom object definitions without a signed-in user. | Allows the app to read, create, update, and retire tenant-defined custom object definitions on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -3421,8 +3751,8 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Category | Application | Delegated |
 |--|--|--|
 | Identifier | - | e9fdcbbb-8807-410f-b9ec-8d5468c7c2ac |
-| DisplayText | - | Read and write entitlement management resources related to self-service operations |
-| Description | - | Allows the app to manage self-service entitlement management resources on behalf of the signed-in user.  This includes operations such as requesting access and approving access of others. |
+| DisplayText | - | Read and write your entitlement management access |
+| Description | - | Allows the app to manage self-service entitlement management resources on behalf of the signed-in user. This includes operations such as requesting access and approving access of others. |
 | AdminConsentRequired | - | No |
 
 ---
@@ -3432,8 +3762,8 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Category | Application | Delegated |
 |--|--|--|
 | Identifier | 56eda3c5-3834-4815-bd41-6f8fa1295247 | a6ea9dd7-4dd9-4484-a80a-ac9ad981dcf1 |
-| DisplayText | Read Preview jobs and snapshots | Read Preview jobs and snapshots |
-| Description | Allows the app to list the all the snapshots, jobs and enumerate the changes of a specific preview job, on behalf of the signed-in user. | Allows the app to list the all the snapshots, jobs and enumerate the changes of a specific preview job, on behalf of the signed-in user. |
+| DisplayText | Read Entra Backup configuration, preview jobs, and snapshots | Read Entra Backup configuration, preview jobs, and snapshots |
+| Description | Allows the app to read the Entra Backup configuration, list snapshots and jobs, and enumerate the changes of a specific preview job. | Allows the app to read the Entra Backup configuration, list snapshots and jobs, and enumerate the changes of a specific preview job, on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -3863,6 +4193,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### Group-PreferredDataLocation.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 603ce4e3-fb05-4b63-91ba-729bb1dca667 | 7ba6c25f-c181-4bfd-80b1-3ac184ac5629 |
+| DisplayText | Read and write all groups' preferred data location property | Read and write all groups' preferred data location property that user can access |
+| Description | Allows the app to create, read and update all groups' preferred data location property, without a signed-in user. | Allows the app to create, read and update groups' preferred data location property that you have access to in the organization, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### Group-XTenantIdentitySync.Read.All
 
 | Category | Application | Delegated |
@@ -3909,6 +4250,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### Group.ReadBasic.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 07d67222-3a10-4d3b-9ddc-b8aa43198a00 | ba1917bc-a64b-4c71-b66d-229d4a520e66 |
+| DisplayText | Read all groups' basic property | Read all groups' basic property |
+| Description | Allows the app to read all group basic properties. All of these operations can be performed by the app without a signed-in user. | Allows the app to read all group basic properties on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### Group.ReadWrite.All
 
 | Category | Application | Delegated |
@@ -3929,6 +4281,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | 98830695-27a2-44f7-8c18-0c3ebc9698f6 | bc024368-1153-4739-b217-4326f2e966d0 |
 | DisplayText | Read all group memberships | Read group memberships |
 | Description | Allows the app to read memberships and basic group properties for all groups without a signed-in user. | Allows the app to list groups, read basic group properties and read membership of all groups the signed-in user has access to. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### GroupMember.ReadBasic.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 8222c640-cae5-4860-8d11-b32cfad95e03 | 28539367-358c-4ed9-b7f0-793eccb8fd34 |
+| DisplayText | Read all group memberships | Read group memberships |
+| Description | Allows the app to read all basic group memberships in the organization, without signed-in user. | Allows the app to read basic group memberships that you have access to in the organization, on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -4125,8 +4488,8 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Category | Application | Delegated |
 |--|--|--|
 | Identifier | db06fb33-1953-4b7b-a2ac-f1e2c854f7ae | 9e4862a5-b68f-479e-848a-4e07e25c9916 |
-| DisplayText | Read and write all risk detection information | Read and write risk event information |
-| Description | Allows the app to read and update identity risk detection information for your organization without a signed-in user. Update operations include confirming risk event detections.  | Allows the app to read and update identity risk event information for all users in your organization on behalf of the signed-in user. Update operations include confirming risk event detections.  |
+| DisplayText | Read and write all risk detection information | Read and write identity risk event information |
+| Description | Allows the app to read and update identity risk detection information for your organization without a signed-in user. Update operations include confirming risk event detections.  | Allows the app to read and update identity risk event information for all users in your organization on behalf of the signed-in user. Update operations include confirming risk event detections. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -4405,6 +4768,83 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | DisplayText | View basic service and resource information | Read basic Industry Data service and resource definitions |
 | Description | Allows the app to read basic service and resource information without a signed-in user. | Allows the app to read basic Industry Data service and resource information on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | No |
+
+---
+
+### InfoProtectABACPolicy.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 66905074-ba83-4bb3-b5a1-1bb769025947 | 2a75d691-aeca-481b-9112-0df294395d74 |
+| DisplayText | Read all ABAC policies. | Read ABAC policies. |
+| Description | Allows the app to read ABAC policies in the organization's policy catalog, without a signed-in user. | Allows the app to read ABAC policies in the organization's policy catalog, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### InfoProtectABACPolicy.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 4bfc1735-3a0c-4602-a159-9cfa07213339 | 30a06a6d-4a75-400f-84a1-13717e5ba7a3 |
+| DisplayText | Read and write all ABAC policies. | Read and write ABAC policies. |
+| Description | Allows the app to read and write ABAC policies in the organization's policy catalog, without a signed-in user. | Allows the app to read and write ABAC policies in the organization's policy catalog, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### InfoProtectAttributeAssignment.Read
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | 249ac77a-2c50-4a29-a441-5f5ea69e8dae |
+| DisplayText | - | Read your information protection attribute assignments. |
+| Description | - | Allows the app to read the attribute values the signed-in user can apply to a document. |
+| AdminConsentRequired | - | No |
+
+---
+
+### InfoProtectAttributeAssignment.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 64e5621c-1c93-43aa-ac76-c58f9fd136c7 | 53216fbf-d31e-415b-9c4c-486a30f2aa8f |
+| DisplayText | Read all information protection attribute assignments. | Read information protection attribute assignments. |
+| Description | Allows the app to read ABAC attribute assignments for users, without a signed-in user. | Allows the app to read ABAC attribute assignments for users, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### InfoProtectAttributeAssignment.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | bc81c4f9-5b1f-4107-b330-4665a9cebecf | 82fc7b0a-cdf4-4e5e-98ee-646f5bdd8861 |
+| DisplayText | Read and write all information protection attribute assignments. | Read and write information protection attribute assignments. |
+| Description | Allows the app to read and write ABAC attribute assignments for users, without a signed-in user. | Allows the app to read and write ABAC attribute assignments for users, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### InfoProtectAttributeDefinition.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 1a8b595b-d654-4a0c-9b37-caf656a24853 | 3f3ad769-005a-4976-869a-71dd9210c3e6 |
+| DisplayText | Read all information protection attribute definitions. | Read information protection attribute definitions. |
+| Description | Allows the app to read information protection attribute definitions in the organization's attribute catalog, without a signed-in user. | Allows the app to read information protection attribute definitions in the organization's attribute catalog, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### InfoProtectAttributeDefinition.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 7ec4dbde-910f-4bbb-9717-d1cde4470763 | 09b3ecc2-f2c3-43ea-8131-c6503ed50dd3 |
+| DisplayText | Read and write all information protection attribute definitions. | Read and write information protection attribute definitions. |
+| Description | Allows the app to read and write information protection attribute definitions in the organization's attribute catalog, without a signed-in user. | Allows the app to read and write information protection attribute definitions in the organization's attribute catalog, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
 
 ---
 
@@ -5879,6 +6319,28 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### Perception.Manage.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | 71c43817-a289-4216-ad88-2455ed77701b |
+| DisplayText | - | Read and manage Agentic Security sessions you can access |
+| Description | - | Allows the app to read Agentic Security resources, create sessions and request cancellation on behalf of the signed-in user, subject to the user's access. |
+| AdminConsentRequired | - | Yes |
+
+---
+
+### Perception.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | 51c03e79-bb86-4250-a33f-16ea4a002076 |
+| DisplayText | - | Read Agentic Security resources you can access |
+| Description | - | Allows the app to read Agentic Security playbook definitions, sessions, agent runs, inputs, outputs and messages on behalf of the signed-in user, subject to the user's access. |
+| AdminConsentRequired | - | Yes |
+
+---
+
 ### Place.Read.All
 
 | Category | Application | Delegated |
@@ -5954,6 +6416,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | 8e3bc81b-d2f3-4b7b-838c-32c88218d2f0 | a6ff13ac-1851-4993-8ca9-a671d70de2d5 |
 | DisplayText | Read authentication method policies | Read authentication method policies |
 | Description | Allows the app to read all authentication method policies for the tenant, without a signed-in user.  | Allows the app to read the authentication method policies, on behalf of the signed-in user.  |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### Policy.Read.AuthFeatureToggle
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | e40cb444-6d43-4ec1-812c-7d2558b795a1 | 7507098b-7bae-49d4-9d50-5993a7ad2987 |
+| DisplayText | Read feature toggle policy | Read your feature toggle policy |
+| Description | Allows the app to read your organization's feature toggle policy without a signed-in user. | Allows the app to read your organization's feature toggle policy on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -6035,6 +6508,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### Policy.Read.SecurityDefaults
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | e914ccfc-8916-403b-a250-9b8844e9381c | 8a5e5c26-825e-4065-a444-aa167b44de4b |
+| DisplayText | Read your organization's security defaults policy | Read your organization's security defaults policy |
+| Description | Allows the app to read your organization's security defaults policy without a signed-in user. | Allows the app to read your organization's security defaults policy on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### Policy.ReadWrite.AccessReview
 
 | Category | Application | Delegated |
@@ -6078,6 +6562,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | AdminConsentRequired | Yes | Yes |
 
 ![personal Microsoft accounts][MSA] The *Policy.ReadWrite.AuthenticationMethod* delegated permission is available for consent in personal Microsoft accounts.
+
+---
+
+### Policy.ReadWrite.AuthFeatureToggle
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 8001e13e-118d-41c3-b49b-23d85b97ce96 | c0b02b42-c585-4b44-af20-171be09a05a7 |
+| DisplayText | Read and write feature toggle policy | Read and write your feature toggle policy |
+| Description | Allows the app to read and update your organization's feature toggle policy without a signed-in user. | Allows the app to read and update your organization's feature toggle policy on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
 
 ---
 
@@ -7018,6 +7513,105 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### Repository.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | a9750a17-f46d-45ed-b6b6-42d988745301 |
+| DisplayText | - | Read security content repositories |
+| Description | - | Allows the app to read connected security content source-control repositories and their deployment status, and to discover candidate repositories accessible with a supplied provider credential, on behalf of the signed-in user. |
+| AdminConsentRequired | - | Yes |
+
+---
+
+### Repository.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | - | f0125870-9fec-449f-8cad-2418f0af0b16 |
+| DisplayText | - | Read and write security content repositories |
+| Description | - | Allows the app to read and manage connected security content source-control repositories, including connecting and disconnecting repositories, on behalf of the signed-in user. |
+| AdminConsentRequired | - | Yes |
+
+---
+
+### ResourcePolicyAssignment.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 6ea4f0cd-532a-415b-b82f-9b9d84ca5cfd | 38e416e3-8cc7-4969-b90e-43d9b5dbac5c |
+| DisplayText | Read all resource policy assignments | Read resource policy assignments |
+| Description | Allows the app to read all resource policy assignments, without a signed-in user. | Allows the app to read resource policy assignments, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ResourcePolicyAssignment.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 4ebf7277-a0b3-4fb6-866e-9ade27c776c7 | 52539709-8326-4b50-8ed5-aa675504e94d |
+| DisplayText | Read and write all resource policy assignments | Read and write resource policy assignments |
+| Description | Allows the app to read and write all resource policy assignments, without a signed-in user. | Allows the app to read and write resource policy assignments, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ResourcePolicyConfiguration.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | f5d5d13d-82db-4ee7-b7c9-4b9bc48299dc | 6c6ae21d-90c1-4bb4-bde9-a8c5aec7879d |
+| DisplayText | Read tenant resource policy configuration | Read tenant resource policy configuration |
+| Description | Allows the app to read the tenant-wide resource policy configuration, including the configured privileged-read app ID, without a signed-in user. | Allows the app to read the tenant-wide resource policy configuration, including the configured privileged-read app ID, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ResourcePolicyConfiguration.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | f415468b-cf6a-4567-867d-a965e4d31e87 | 5c14c2cb-d32d-45ce-8026-96ce3eb78aaf |
+| DisplayText | Read and write tenant resource policy configuration | Read and write tenant resource policy configuration |
+| Description | Allows the app to read and write the tenant-wide resource policy configuration, including setting the privileged-read app ID used by all fetch() calls during policy evaluation, without a signed-in user. | Allows the app to read and write the tenant-wide resource policy configuration, including setting the privileged-read app ID used by all fetch() calls during policy evaluation, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ResourcePolicyDefinition.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 1de97903-f478-4d01-9cc2-b70fb1236a80 | 79f3c575-c4ca-426f-ab61-1ff946f0806b |
+| DisplayText | Read all resource policy definitions | Read resource policy definitions |
+| Description | Allows the app to read all resource policy definitions, without a signed-in user. | Allows the app to read resource policy definitions, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ResourcePolicyDefinition.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 365dc158-5200-4b0e-9c5d-be9a2068cb4c | 18a6e3c6-487b-493d-8d75-eaaeb423148b |
+| DisplayText | Read and write all resource policy definitions | Read and write resource policy definitions |
+| Description | Allows the app to read and write all resource policy definitions, without a signed-in user. | Allows the app to read and write resource policy definitions, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ResourcePolicyEvaluation.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 6642843d-a7e1-4fb6-9d68-9f7e75455c2b | 4df0af95-e674-4791-9c92-47278dacc30f |
+| DisplayText | Evaluate resource policies | Evaluate resource policies |
+| Description | Allows the app to evaluate resource policies, without a signed-in user. | Allows the app to evaluate resource policies, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### ResourceSpecificPermissionGrant.ReadForChat
 
 | Category | Application | Delegated |
@@ -7168,6 +7762,28 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | 79c7e69c-0d9f-4eff-97a8-49170a5a08ba | 58ac4fa2-b484-4d6e-ba97-beee2a574220 |
 | DisplayText | Delete all eligible role assignments of your company's directory | Delete all eligible role assignments for your company's directory |
 | Description | Delete all eligible privileged role-based access control (RBAC) assignments of your company's directory, without a signed-in user. | Allows the app to delete the eligible role-based access control (RBAC) assignments for your company's directory, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### RoleManagement-Authorization.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | edca3046-3375-4d07-81a2-18dffcff6bc7 | ffa1c477-c836-4612-a223-49d76538b939 |
+| DisplayText | Read unified role definitions and multi-scope role assignments | Read unified role definitions and multi-scope role assignments |
+| Description | Allows the app to read unified role definitions, multi-scope role assignments, and their resource scopes, without a signed-in user. | Allows the app to read unified role definitions, multi-scope role assignments, and their resource scopes, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### RoleManagement-Authorization.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 7c4d6288-8d2f-40e0-82ce-efa72265e9fb | 3bce3dea-b39c-4580-a038-6e1d30d042cb |
+| DisplayText | Manage unified roles and multi-scope role assignments | Manage unified roles and multi-scope role assignments |
+| Description | Allows the app to create, read, update, and delete unified role definitions; create, read, and delete multi-scope role assignments; and create, read, update, and delete their resource scopes, without a signed-in user. | Allows the app to create, read, update, and delete unified role definitions; create, read, and delete multi-scope role assignments; and create, read, update, and delete their resource scopes, on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -8189,6 +8805,50 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Identifier | 25c32ff3-849a-494b-b94f-20a8ac4e6774 | - |
 | DisplayText | Upload user data to the identity sync service for apps that this application creates or owns | - |
 | Description | Allows the application to upload bulk user data to the identity synchronization service for apps that this application creates or owns, without a signed-in user. | - |
+| AdminConsentRequired | Yes | - |
+
+---
+
+### SynchronizationMetadata.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 9c668bfa-7e4d-4ea4-9f0b-ba2d67cac55c | 711dc0a5-feb5-4e98-958c-cce64a7f5c99 |
+| DisplayText | Read synchronization metadata for all provisioning jobs | Read synchronization metadata that you can access |
+| Description | Allows the app to read synchronization job metadata and object connection linkage information across all service principal provisioning jobs in the organization, without a signed-in user. | Allows the app to read synchronization job metadata and object connection linkage information across all service principal provisioning jobs in the organization. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### SynchronizationMetadata.Read.OwnedBy
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 7090aa1b-99c0-444b-b40b-528bd2f35087 | - |
+| DisplayText | Read synchronization metadata for owned provisioning jobs | - |
+| Description | Allows the app to read synchronization job metadata and object connection linkage information only for provisioning jobs associated with (owned by) its service principals. | - |
+| AdminConsentRequired | Yes | - |
+
+---
+
+### SynchronizationMetadata.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 71a8afcf-c9ac-4704-a49c-a2520ddfc6d8 | 024b13ed-0f01-4565-8f66-a79471c51cf4 |
+| DisplayText | Read and manage synchronization metadata for all provisioning jobs | Read and manage synchronization metadata that you can access |
+| Description | Allows the app to read, delete object connections, and manage synchronization job metadata and linkage information across all service principal provisioning jobs in the organization, without a signed-in user. | Allows the app to read, delete object connections, and manage synchronization job metadata and linkage information across all service principal provisioning jobs the signed-in user can access. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### SynchronizationMetadata.ReadWrite.OwnedBy
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | dc64b9ee-d7b6-4de6-97d3-189051d1c773 | - |
+| DisplayText | Read and manage synchronization metadata for owned provisioning jobs | - |
+| Description | Allows the app to read, delete object connections, and manage synchronization job metadata and linkage information only for provisioning jobs associated with (owned by) its service principals. | - |
 | AdminConsentRequired | Yes | - |
 
 ---
@@ -9568,8 +10228,19 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 | Category | Application | Delegated |
 |--|--|--|
 | Identifier | dd98c7f5-2d42-42d3-a0e4-633161547251 | b152eca8-ea73-4a48-8c98-1a6742673d99 |
-| DisplayText | Run hunting queries | Run hunting queries |
-| Description | Allows the app to run hunting queries, without a signed-in user. | Allows the app to run hunting queries, on behalf of the signed-in user. |
+| DisplayText | Run hunting queries and read shared saved hunting queries | Run hunting queries and read saved hunting queries |
+| Description | Allows the app to run hunting queries and read shared saved hunting queries, without a signed-in user. | Allows the app to run hunting queries and read saved hunting queries, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### ThreatHunting.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 6e251752-0d87-4158-b87b-b60e768fa657 | a2e55068-32fd-4091-a37c-120338337abd |
+| DisplayText | Run hunting queries and manage all hunting functions | Run hunting queries and manage hunting functions |
+| Description | Allows the app to run hunting queries and to read and write hunting functions, without a signed-in user. | Allows the app to run hunting queries and to read and write hunting functions, on behalf of the signed-in user. |
 | AdminConsentRequired | Yes | Yes |
 
 ---
@@ -10705,6 +11376,17 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### UserCertificateIds.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 10d0f892-6ef8-4cd8-9f4c-614345762e90 | 01d92422-30dd-4401-a504-aa0a84c463bc |
+| DisplayText | Update certificateUserIds for all users | Update certificateUserIds for all users |
+| Description | Allows the app to update certificate user IDs for all users, without a signed-in user. | Allows the app to update certificate user IDs for all users, on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### UserCloudClipboard.Read
 
 | Category | Application | Delegated |
@@ -10947,6 +11629,28 @@ GET https://graph.microsoft.com/v1.0/servicePrincipals(appId='00000003-0000-0000
 
 ---
 
+### Workbooks.Read.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | d6559210-2a3e-46f8-90b3-e69ef5507772 | e37141d2-4e2c-459d-8e5b-5214ae4af482 |
+| DisplayText | Read all workbooks | Read all workbooks |
+| Description | Allows the app to read all workbooks without a signed-in user. | Allows the app to read all workbooks on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
+### Workbooks.ReadWrite.All
+
+| Category | Application | Delegated |
+|--|--|--|
+| Identifier | 164a9e2c-8434-444a-a250-b8c70dded2af | 5cf5c2d4-f542-4e67-b524-51ab19ef7584 |
+| DisplayText | Read and write all workbooks | Read and write all workbooks |
+| Description | Allows the app to read and write all workbooks without a signed-in user. | Allows the app to read and write all workbooks on behalf of the signed-in user. |
+| AdminConsentRequired | Yes | Yes |
+
+---
+
 ### WorkforceIntegration.Read.All
 
 | Category | Application | Delegated |
@@ -11033,6 +11737,8 @@ Learn more about [RSC authorization framework and RSC permissions](/microsofttea
 | TeamsTab.Read.Group | 60d920d0-44e7-44f4-a811-1a172a2ea5b3 | Read this team's tabs | Allows the app to read this team's tabs, without a signed-in user. |
 | TeamsTab.ReadWrite.Chat | d583f4d7-57da-4b2c-9744-253e9ec3c7be | Manage this chat's tabs | Allows the app to manage this chat's tabs, without a signed-in user. |
 | TeamsTab.ReadWrite.Group | 717ca3a4-bc73-47f8-b613-4d43e657fa9c | Manage this team's tabs | Allows the app to manage this team's tabs, without a signed-in user. |
+| TeamworkTag.Read.Group | 6ff72482-9a0e-40f3-91fb-c3c40d53a49e | Read tags in this team | Allows the app to read tags and tag members in this team, without a signed-in user. |
+| TeamworkTag.ReadWrite.Group | af3f2486-907f-4ad3-bdae-0fbdebc29496 | Read and write tags in this team | Allows the app to read and write tags and tag members in this team, without a signed-in user. |
 | VirtualEvent.Read.Chat | 298266a0-fbf7-4804-b988-5a54e61566c8 | Read virtual event details | Read information for this webinars or town halls, including schedules, speakers, and event settings and webinar registrations. |
 | VirtualEventRegistration-Anon.ReadWrite.Chat | 0e646cc8-6b07-4030-9a41-a7db4644b4cc | Manage virtual event registrations | Register attendees and cancel registrations for this webinar. |
 
