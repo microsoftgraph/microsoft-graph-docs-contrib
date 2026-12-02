@@ -24,11 +24,7 @@ Events are retained for seven days with Microsoft Entra ID Free and 30 days with
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-<!-- {
-  "blockType": "permissions",
-  "name": "auditlogroot-list-resourcepolicy-permissions"
-}
--->
+<!-- { "blockType": "permissions", "name": "auditlogroot_list_resourcepolicy" } -->
 [!INCLUDE [permissions-table](../includes/permissions/auditlogroot-list-resourcepolicy-permissions.md)]
 
 [!INCLUDE [rbac-resource-policy-evaluation-apis-read](../includes/rbac-for-apis/rbac-resource-policy-evaluation-apis-read.md)]

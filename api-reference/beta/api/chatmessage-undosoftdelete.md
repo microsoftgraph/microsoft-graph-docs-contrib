@@ -42,12 +42,12 @@ One of the following permissions is required to call this API. To learn more, in
 
 ### Permissions for chat replies
 
-<!-- { "blockType": "permissions", "name": "chatmessage-undosoftdelete", "requestUrls" : ["POST /chats/{id}/messages/{id}/replies/{id}/undoSoftDelete"] } -->
-| Permission type | Least privileged permissions | Higher privileged permissions |
-|:---|:---|:---|
-| Delegated (work or school account) | Chat.ReadWrite | Not available. |
-| Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Not supported. | Not supported. |
+<!-- { 
+  "blockType": "permissions", 
+  "name": "chatmessage_undosoftdelete_3", 
+  "requestUrls": ["POST /chats/{id}/messages/{id}/replies/{id}/undoSoftDelete"]
+ } -->
+[!INCLUDE [permissions-table](../includes/permissions/chatmessage-undosoftdelete-3-permissions.md)]
 
 ## HTTP request
 

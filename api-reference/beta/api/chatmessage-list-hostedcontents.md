@@ -44,12 +44,12 @@ Retrieve the list of [chatMessageHostedContent](../resources/chatmessagehostedco
 
 ### Permissions for chat replies
 
-<!-- { "blockType": "permissions", "name": "chatmessage_list_hostedcontents", "requestUrls" : ["GET /chats/{id}/messages/{id}/replies/{id}/hostedContents"] } -->
-| Permission type | Least privileged permissions | Higher privileged permissions |
-|:---|:---|:---|
-| Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
-| Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
+<!-- { 
+  "blockType": "permissions", 
+  "name": "chatmessage_list_hostedcontents_3", 
+  "requestUrls": ["GET /chats/{id}/messages/{id}/replies/{id}/hostedContents"]
+ } -->
+[!INCLUDE [permissions-table](../includes/permissions/chatmessage-list-hostedcontents-3-permissions.md)]
 
 ## HTTP request
 

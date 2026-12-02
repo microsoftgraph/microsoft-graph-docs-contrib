@@ -45,12 +45,12 @@ One of the following permissions is required to call this API. To learn more, in
 
 ### Permissions for chat replies
 
-<!-- { "blockType": "permissions", "name": "chatmessage_get", "requestUrls" : ["GET /chats/{id}/messages/{id}/replies/{id}"] } -->
-| Permission type | Least privileged permissions | Higher privileged permissions |
-|:---|:---|:---|
-| Delegated (work or school account) | Chat.Read | Chat.ReadWrite |
-| Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | ChatMessage.Read.Chat | ChatMessage.Read.All, Chat.Read.All, Chat.ReadWrite.All |
+<!-- { 
+  "blockType": "permissions", 
+  "name": "chatmessage_get_3", 
+  "requestUrls": ["GET /chats/{id}/messages/{id}/replies/{id}"]
+ } -->
+[!INCLUDE [permissions-table](../includes/permissions/chatmessage-get-3-permissions.md)]
 
 ## HTTP request
 

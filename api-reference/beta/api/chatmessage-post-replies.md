@@ -27,7 +27,7 @@ Send a new reply to a [chatMessage](../resources/chatmessage.md) in a specified 
 [!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
-Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
+The following tables show the least privileged permission or permissions required to call this API on each supported resource type. Follow [best practices](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions) to request least privileged permissions. For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
 ### Permissions for channel replies
 
@@ -40,12 +40,12 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 ### Permissions for chat replies
 
-<!-- { "blockType": "permissions", "name": "chatmessage-post-replies-2", "requestUrls" : ["POST /chats/{chat-id}/messages/{message-id}/replies", "POST /users/{user-id | user-principal-name}/chats/{chat-id}/messages/{message-id}/replies"] } -->
-| Permission type | Least privileged permissions | Higher privileged permissions |
-|:---|:---|:---|
-| Delegated (work or school account) | ChatMessage.Send | Chat.ReadWrite |
-| Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Teamwork.Migrate.All | Not available. |
+<!-- { 
+  "blockType": "permissions", 
+  "name": "chatmessage_post_replies_2", 
+  "requestUrls": ["POST /chats/{chat-id}/messages/{message-id}/replies", "POST /users/{user-id | user-principal-name}/chats/{chat-id}/messages/{message-id}/replies"]
+ } -->
+[!INCLUDE [permissions-table](../includes/permissions/chatmessage-post-replies-2-permissions.md)]
 
 ## HTTP request
 
