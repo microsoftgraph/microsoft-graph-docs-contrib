@@ -65,6 +65,8 @@ For a list of possible error responses, see [Backup Storage API error responses]
 
 ### Example 1: Update a standard restore session
 
+The following example shows a request that creates a new site restore artifact and adds it to the restore session.
+
 #### Request
 
 The following example shows a request.
@@ -82,7 +84,7 @@ Content-Type: application/json
   "policyId": "99999999-aaaa-bbbb-cccc-dddddddddddd",
   "siteRestoreArtifacts@delta": [
     {
-      "restorePoint": { "id": "1b014d8c-71fe-4d00-a01a-31850bc5b32c" }, //Create a new site restore artifact and add it under the Restore Session.
+      "restorePoint": { "id": "1b014d8c-71fe-4d00-a01a-31850bc5b32c" },
       "destinationType": "new"
     },
     {

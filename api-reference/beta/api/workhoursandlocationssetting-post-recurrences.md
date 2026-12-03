@@ -25,8 +25,6 @@ Choose the permission or permissions marked as least privileged for this API. Us
 <!-- { "blockType": "permissions", "name": "workhoursandlocationssetting_post_recurrences" } -->
 [!INCLUDE [permissions-table](../includes/permissions/workhoursandlocationssetting-post-recurrences-permissions.md)]
 
->**Note:** Application permissions are supported only when using the `/users/{id}` endpoint.
-
 ## HTTP request
 
 <!-- {

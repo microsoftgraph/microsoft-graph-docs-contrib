@@ -52,12 +52,12 @@ One of the following permissions is required to call this API. To learn more, in
 
 ### Permissions for chat replies
 
-<!-- { "blockType": "permissions", "name": "chatmessage-update", "requestUrls" : ["PATCH /chats/{id}/messages/{id}/replies/{id}"] } -->
-| Permission type | Least privileged permissions | Higher privileged permissions |
-|:---|:---|:---|
-| Delegated (work or school account) | Chat.ReadWrite | Not available. |
-| Delegated (personal Microsoft account) | Not supported. | Not supported. |
-| Application | Chat.UpdatePolicyViolation.All, Teamwork.Migrate.All | Not available. |
+<!-- { 
+  "blockType": "permissions", 
+  "name": "chatmessage_update_3", 
+  "requestUrls": ["PATCH /chats/{id}/messages/{id}/replies/{id}"]
+ } -->
+[!INCLUDE [permissions-table](../includes/permissions/chatmessage-update-3-permissions.md)]
 
 ## HTTP request
 

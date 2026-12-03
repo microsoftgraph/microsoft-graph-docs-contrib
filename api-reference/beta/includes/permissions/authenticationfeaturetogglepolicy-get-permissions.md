@@ -1,4 +1,5 @@
 ---
+description: "Automatically generated file. DO NOT MODIFY"
 ms.topic: include
 ms.localizationpriority: medium
 ---
@@ -8,3 +9,4 @@ ms.localizationpriority: medium
 |Delegated (work or school account)|Policy.Read.AuthFeatureToggle|Policy.ReadWrite.AuthFeatureToggle|
 |Delegated (personal Microsoft account)|Not supported.|Not supported.|
 |Application|Policy.Read.AuthFeatureToggle|Policy.ReadWrite.AuthFeatureToggle|
+
