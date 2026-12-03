@@ -65,12 +65,11 @@ If successful, this method returns a `200 OK` response code and an updated [micr
 ```http
 PATCH https://graph.microsoft.com/beta/security/labels/retentionLabels/{retentionLabelId}/eventType
 Content-Type: application/json
-Content-length: 199
 
 {
   "@odata.type": "#microsoft.graph.security.retentionEventType",
   "displayName": "String",
-  "description": "String",
+  "description": "String"
 }
 ```
 
@@ -92,6 +91,6 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.security.retentionEventType",
   "id": "dd689e79-9e79-dd68-799e-68dd799e68dd",
   "displayName": "String",
-  "description": "String",
+  "description": "String"
 }
 ```

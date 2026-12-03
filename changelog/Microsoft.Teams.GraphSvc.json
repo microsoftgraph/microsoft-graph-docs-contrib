@@ -227,6 +227,96 @@
     {
       "ChangeList": [
         {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Parameter",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Enabled the `$select` query parameter on the [Get chatMessage](https://learn.microsoft.com/en-us/graph/api/chatmessage-get?view=graph-rest-beta) method of the [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-beta) resource.",
+          "Target": "chatmessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Parameter",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Enabled the `$select` and `$skipToken query parameters on the [List replies](https://learn.microsoft.com/en-us/graph/api/chatmessage-list-replies?view=graph-rest-beta) method of the [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-beta) resource.",
+          "Target": "chatmessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "chatMessage",
+          "ChangeType": "Change",
+          "Description": "Added support for the `GET /chats/{chat-id}/messages/{message-id}/replies` endpoint for bot conversations in the [List replies to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-list-replies?view=graph-rest-beta) method.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "chatMessage",
+          "ChangeType": "Change",
+          "Description": "Added support for the `GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}` endpoint for bot conversations in the [Get a reply to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-get?view=graph-rest-beta) method.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "chatMessage",
+          "ChangeType": "Change",
+          "Description": "Added support for the `POST /chats/{chat-id}/messages/{message-id}/replies` and `POST /users/{user-id}/chats/{chat-id}/messages/{message-id}/replies` endpoints for bot conversations in the [Reply to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-post-replies?view=graph-rest-beta) method.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "chatMessage",
+          "ChangeType": "Change",
+          "Description": "Added support for the `PATCH /chats/{chat-id}/messages/{message-id}/replies/{reply-id}` endpoint for bot conversations in the [Update a reply to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-update?view=graph-rest-beta) method.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "softDelete",
+          "ChangeType": "Change",
+          "Description": "Added support for the `POST /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/softDelete` endpoint for bot conversations in the [Soft-delete a reply to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-softdelete?view=graph-rest-beta) method.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "undoSoftDelete",
+          "ChangeType": "Change",
+          "Description": "Added support for the `POST /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/undoSoftDelete` endpoint for bot conversations in the [Undo soft deletion of a reply to a chat message](https://learn.microsoft.com/en-us/graph/api/chatmessage-undosoftdelete?view=graph-rest-beta) method.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "chatMessageHostedContent",
+          "ChangeType": "Change",
+          "Description": "Added support for the `GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/hostedContents` endpoint for bot conversations in the [List hosted content in a chat reply](https://learn.microsoft.com/en-us/graph/api/chatmessage-list-hostedcontents?view=graph-rest-beta) method.",
+          "Target": "chatMessageHostedContent"
+        },
+        {
+          "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+          "ApiChange": "Method",
+          "ChangedApiName": "chatMessageHostedContent",
+          "ChangeType": "Change",
+          "Description": "Added support for the `GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/hostedContents/{hosted-content-id}` and `GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/hostedContents/{hosted-content-id}/$value` endpoints for bot conversations in the [Get hosted content in a chat reply](https://learn.microsoft.com/en-us/graph/api/chatmessagehostedcontent-get?view=graph-rest-beta) method.",
+          "Target": "chatMessageHostedContent"
+        }
+      ],
+      "Id": "05679ba0-aa7a-44e2-98fb-45bc904fdceb",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-09-01T20:26:06.5667617Z",
+      "WorkloadArea": "Teamwork and communications",
+      "SubArea": "Messaging"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "1c84438a-5a7f-4b92-a99d-430e2780a1d7",
           "ApiChange": "Enumeration",
           "ChangedApiName": "agentEndpointConfigurationType",

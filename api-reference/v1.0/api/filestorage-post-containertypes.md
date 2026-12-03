@@ -13,7 +13,7 @@ doc_type: apiPageType
 
 Namespace: microsoft.graph
 
-Create a new [fileStorageContainerType](../resources/filestoragecontainertype.md) in the owning tenant. The number of container types in a tenant is [limited](/sharepoint/dev/embedded/development/limits-calling).
+Create a new [fileStorageContainerType](../resources/filestoragecontainertype.md) in the owning tenant. The number of container types in a tenant is [limited](/sharepoint/dev/embedded/plan/limits-calling-patterns#size-limits).
 
 > [!IMPORTANT]
 > * The tenant must own the application that is assigned as the owner of the **fileStorageContainerType** (**owningAppId**).

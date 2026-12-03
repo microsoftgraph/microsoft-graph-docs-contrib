@@ -1824,6 +1824,7 @@ This flagged enumeration identifies the actions taken when policy evaluation cou
 | reportOnlyInterrupted |
 | notAppliedAllAppsExclusion |
 | reportOnlyNotAppliedAllAppsExclusion |
+| notEnoughInformation |
 
 ### microsoftAuthenticatorAuthenticationMode values
 

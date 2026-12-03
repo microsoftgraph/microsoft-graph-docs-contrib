@@ -23,8 +23,6 @@ Choose the permission or permissions marked as least privileged for this API. Us
 <!-- { "blockType": "permissions", "name": "workplanrecurrence_update" } -->
 [!INCLUDE [permissions-table](../includes/permissions/workplanrecurrence-update-permissions.md)]
 
->**Note:** Application permissions are supported only when using the `/users/{id}` endpoint.
-
 ## HTTP request
 
 <!-- { "blockType": "ignored" } -->

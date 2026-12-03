@@ -1727,6 +1727,7 @@
           "shouldSort": true,
           "resources": [
             "appRoleAssignment",
+            "authenticationFeatureTogglePolicy",
             "dataPolicyOperation",
             "oAuth2PermissionGrant",
             "externalIdentitiesPolicy"

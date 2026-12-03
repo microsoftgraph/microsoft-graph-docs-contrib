@@ -76,10 +76,12 @@ If successful, this method returns a `200 OK` response code and an updated [owne
 
 ### Example 1: Create or update the ownerless group policy
 
+The following example shows how to create or update the ownerless group policy.
+
 #### Request
 
 The following example shows a request.
-# [HTTP](#tab/http)
+
 <!-- {
   "blockType": "request",
   "name": "update_ownerlessgrouppolicy"
@@ -108,40 +110,10 @@ Content-Type: application/json
   "emailInfo": {
     "senderEmailAddress": "admin@contoso.com",
     "subject": "Need your help with $Group.Name group",
-    "body": "Hi $User.DisplayName, \n\nYou'\''re receiving this email because you'\''ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization'\''s policy, the group requires an owner.\n\nThank you"
+    "body": "Hi $User.DisplayName, \n\nYou're receiving this email because you've been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization's policy, the group requires an owner.\n\nThank you"
   }
 }
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/update-ownerlessgrouppolicy-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PowerShell](#tab/powershell)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 
@@ -170,7 +142,7 @@ Content-Type: application/json
     "@odata.type": "microsoft.graph.emailDetails",
     "senderEmailAddress": "admin@contoso.com",
     "subject": "Need your help with $Group.Name group",
-    "body": "Hi $User.DisplayName, \n\nYou'\''re receiving this email because you'\''ve been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization'\''s policy, the group requires an owner.\n\nThank you"
+    "body": "Hi $User.DisplayName, \n\nYou're receiving this email because you've been an active member of the $Group.Name group. This group currently does not have an owner. \n\nPer your organization's policy, the group requires an owner.\n\nThank you"
   },
   "policyWebUrl": "https://contoso.com/policies/ownerless-groups",
   "targetOwners": {
