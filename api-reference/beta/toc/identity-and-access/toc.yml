@@ -2192,6 +2192,14 @@ items:
       href: ../../resources/ontokenissuancestartlistener.md
     - name: On user create start listener
       href: ../../resources/onusercreatestartlistener.md
+  - name: Authentication feature toggle policy
+    items:
+    - name: Authentication feature toggle policy
+      href: ../../resources/authenticationfeaturetogglepolicy.md
+    - name: Get
+      href: ../../api/authenticationfeaturetogglepolicy-get.md
+    - name: Update
+      href: ../../api/authenticationfeaturetogglepolicy-update.md
   - name: Authentication methods
     items:
     - name: Overview

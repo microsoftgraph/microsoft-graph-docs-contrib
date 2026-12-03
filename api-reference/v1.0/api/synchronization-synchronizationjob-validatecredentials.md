@@ -51,7 +51,6 @@ If validation is successful, this method returns a `204, No Content` response co
 ### Request
 The following example shows a request.
 
-# [HTTP](#tab/http)
 <!-- {
   "blockType": "request",
   "name": "synchronizationjob_validatecredentials"
@@ -61,18 +60,12 @@ POST https://graph.microsoft.com/v1.0/servicePrincipals/{id}/synchronization/job
 Content-type: application/json
 
 { 
-    credentials: [ 
-        { key: "UserName", value: "user@domain.com" },
-        { key: "Password", value: "password-value" }
+    "credentials": [ 
+        { "key": "UserName", "value": "user@domain.com" },
+        { "key": "Password", "value": "password-value" }
     ]
 }
 ```
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/synchronizationjob-validatecredentials-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 ### Response
 The following example shows the response.

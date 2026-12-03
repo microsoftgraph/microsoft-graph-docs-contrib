@@ -3,6 +3,64 @@
     {
       "ChangeList": [
         {
+          "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+          "ApiChange": "Resource",
+          "ChangedApiName": "authenticationFeatureTogglePolicy",
+          "ChangeType": "Addition",
+          "Description": "Added the [authenticationFeatureTogglePolicy](https://learn.microsoft.com/en-us/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta) resource.",
+          "Target": "authenticationFeatureTogglePolicy"
+        },
+        {
+          "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+          "ApiChange": "Method",
+          "ChangedApiName": "Get",
+          "ChangeType": "Addition",
+          "Description": "Added the [Get](https://learn.microsoft.com/en-us/graph/api/authenticationfeaturetogglepolicy-get?view=graph-rest-beta) operation to the [authenticationFeatureTogglePolicy](https://learn.microsoft.com/en-us/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta) resource.",
+          "Target": "authenticationFeatureTogglePolicy"
+        },
+        {
+          "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+          "ApiChange": "Method",
+          "ChangedApiName": "Update",
+          "ChangeType": "Addition",
+          "Description": "Added the [Update](https://learn.microsoft.com/en-us/graph/api/authenticationfeaturetogglepolicy-update?view=graph-rest-beta) operation to the [authenticationFeatureTogglePolicy](https://learn.microsoft.com/en-us/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta) resource.",
+          "Target": "authenticationFeatureTogglePolicy"
+        },
+        {
+          "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+          "ApiChange": "Property",
+          "ChangedApiName": "kerberosChannelBinding",
+          "ChangeType": "Addition",
+          "Description": "Added the **kerberosChannelBinding** property to the [authenticationFeatureTogglePolicy](https://learn.microsoft.com/en-us/graph/api/resources/authenticationfeaturetogglepolicy?view=graph-rest-beta) resource.",
+          "Target": "authenticationFeatureTogglePolicy"
+        },
+        {
+          "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "featureToggleState",
+          "ChangeType": "Addition",
+          "Description": "Added the **featureToggleState** enumeration type.",
+          "Target": "featureToggleState"
+        },
+        {
+          "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "authenticationFeatureTogglePolicy",
+          "ChangeType": "Addition",
+          "Description": "Added the **authenticationFeatureTogglePolicy** relationship to the [policyRoot](https://learn.microsoft.com/en-us/graph/api/resources/policyroot?view=graph-rest-beta&preserve-view=true) resource.",
+          "Target": "policyRoot"
+        }
+      ],
+      "Id": "2492bae5-d894-42c6-b20d-e2bc2f4a2f9c",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-19T14:38:16.0201333Z",
+      "WorkloadArea": "Identity and access",
+      "SubArea": "Identity and sign-in"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "85a23977-1cef-4e7e-9350-b282d240c4ca",
           "ApiChange": "Property",
           "ChangedApiName": "clientIdMetadataDocumentUrl",

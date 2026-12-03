@@ -1,6 +1,6 @@
 ---
 title: "numberAssignment: updateNumber"
-description: "Update an existing telephone number with optional details"
+description: "Update an existing telephone number with optional details."
 author: "pavellatif"
 ms.date: 07/23/2025
 ms.localizationpriority: medium
@@ -12,7 +12,7 @@ doc_type: apiPageType
 
 Namespace: microsoft.graph.teamsAdministration
 
-This method is used to update an existing number with optional attributes. Currently supported attributes are `locationId`, `networkSiteId`, and `reverseNumberLookupOptions`.
+This method is used to update an existing number with optional attributes. Currently supported attributes are **locationId**, **networkSiteId**, and **reverseNumberLookupOptions**.
 
 [!INCLUDE [national-cloud-support](../../includes/global-only.md)]
 
@@ -63,11 +63,11 @@ If successful, this method returns a `200 OK` response code.
 
 #### Request
 
-The following example shows a request to update `locationId` of a telephone number.
-# [HTTP](#tab/http)
+The following example shows a request to update **locationId** of a telephone number.
+
 <!-- {
   "blockType": "request",
-  "name": "post_updateNumber1",
+  "name": "post_updateNumber1"
 }
 -->
 ```http
@@ -76,35 +76,9 @@ Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "locationId": "93cb8a70-b4af-41df-9928-d07607e21776",
+  "locationId": "93cb8a70-b4af-41df-9928-d07607e21776"
 }
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/post-updatenumber1-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/post-updatenumber1-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/post-updatenumber1-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/post-updatenumber1-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/post-updatenumber1-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/post-updatenumber1-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 
@@ -123,11 +97,11 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `networkSiteId` of a telephone number.
-# [HTTP](#tab/http)
+The following example shows a request to update **networkSiteId** of a telephone number.
+
 <!-- {
   "blockType": "request",
-  "name": "post_updateNumber2",
+  "name": "post_updateNumber2"
 }
 -->
 ```http
@@ -136,35 +110,9 @@ Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "networkSiteId": "fff21455-0f84-4a6b-babd-0a9b46971a62",
+  "networkSiteId": "fff21455-0f84-4a6b-babd-0a9b46971a62"
 }
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/post-updatenumber2-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/post-updatenumber2-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/post-updatenumber2-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/post-updatenumber2-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/post-updatenumber2-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/post-updatenumber2-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 
@@ -184,11 +132,11 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `reverseNumberLookupOptions` for telephone number associated with resource account.
-# [HTTP](#tab/http)
+The following example shows a request to update **reverseNumberLookupOptions** for telephone number associated with resource account.
+
 <!-- {
   "blockType": "request",
-  "name": "post_updateNumber3",
+  "name": "post_updateNumber3"
 }
 -->
 ```http
@@ -197,35 +145,9 @@ Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "reverseNumberLookupOptions": ["skipInternalVoip"],
+  "reverseNumberLookupOptions": ["skipInternalVoip"]
 }
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/post-updatenumber3-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/post-updatenumber3-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/post-updatenumber3-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/post-updatenumber3-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/post-updatenumber3-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/post-updatenumber3-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 
@@ -245,11 +167,11 @@ HTTP/1.1 200 OK
 
 #### Request
 
-The following example shows a request to update `locationId` of a telephone number.
-# [HTTP](#tab/http)
+The following example shows a request to update **locationId** of a telephone number.
+
 <!-- {
   "blockType": "request",
-  "name": "post_updateNumber4",
+  "name": "post_updateNumber4"
 }
 -->
 ```http
@@ -258,35 +180,9 @@ Content-Type: application/json
 
 {
   "telephoneNumber": "+12061234567",
-  "locationId": "",
+  "locationId": ""
 }
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/post-updatenumber4-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/post-updatenumber4-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/post-updatenumber4-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/post-updatenumber4-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/post-updatenumber4-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/post-updatenumber4-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 

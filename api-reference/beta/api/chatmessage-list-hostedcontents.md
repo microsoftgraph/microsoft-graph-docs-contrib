@@ -42,6 +42,15 @@ Retrieve the list of [chatMessageHostedContent](../resources/chatmessagehostedco
 > [!NOTE]
 > The ChannelMessage.Read.Group and ChatMessage.Read.Chat permissions use [resource-specific consent]( https://aka.ms/teams-rsc).
 
+### Permissions for chat replies
+
+<!-- { 
+  "blockType": "permissions", 
+  "name": "chatmessage_list_hostedcontents_3", 
+  "requestUrls": ["GET /chats/{id}/messages/{id}/replies/{id}/hostedContents"]
+ } -->
+[!INCLUDE [permissions-table](../includes/permissions/chatmessage-list-hostedcontents-3-permissions.md)]
+
 ## HTTP request
 
 **Get hostedContents in a channel message**
@@ -57,6 +66,18 @@ GET /teams/{team-id}/channels/{channel-id}/messages/{message-id}/replies/{reply-
 GET /chats/{chat-id}/messages/{message-id}/hostedContents
 GET /users/{user-id | user-principal-name}/chats/{chat-id}/messages/{message-id}/hostedContents
 ```
+
+**List hosted content in a chat reply**
+
+<!-- { "blockType": "ignored" } -->
+```http
+GET /chats/{chat-id}/messages/{message-id}/replies/{reply-id}/hostedContents
+```
+
+Use the root message ID as `{message-id}` and the reply ID as `{reply-id}`. To retrieve reply IDs, use [List replies](../api/chatmessage-list-replies.md).
+
+> [!NOTE]
+> Chat reply endpoints are currently supported only for bot sessions (bot conversations).
 
 ## Optional query parameters
 
@@ -291,7 +312,7 @@ GET https://graph.microsoft.com/beta/chats/19:2da4c29f6d7041eca70b638b43d45437@t
 
 The following example shows the response.
 
-> **Note:** `contentBytes` and `contentType` are always set to null.
+> **Note:** **contentBytes** and **contentType** are always set to `null`.
 
 <!-- {
   "blockType": "response",
@@ -313,6 +334,38 @@ Content-type: application/json
             "contentType": null
         }
     ]
+}
+```
+
+### Example 4: List hosted content in a chat reply
+
+The following example shows how to list the hosted content items in a reply.
+
+#### Request
+The following example shows a request.
+<!-- { "blockType": "request", "name": "chatmessage_list_chat_reply_hostedcontents" } -->
+```http
+GET https://graph.microsoft.com/beta/chats/19:8b13f6c95f8b4e39a2e79fce14f205a1@thread.v2/messages/1757077200000/replies/1757077380000/hostedContents
+```
+
+#### Response
+
+The following example shows the response. The **contentBytes** and **contentType** properties aren't populated by this metadata request.
+
+<!-- { "blockType": "response", "name": "chatmessage_list_chat_reply_hostedcontents", "@odata.type": "microsoft.graph.chatMessageHostedContent", "isCollection": true, "truncated": true } -->
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/beta/$metadata#Collection(chatMessageHostedContent)",
+  "value": [
+    {
+      "id": "aWQ9aW1hZ2UtMQ==",
+      "contentBytes": null,
+      "contentType": null
+    }
+  ]
 }
 ```
 

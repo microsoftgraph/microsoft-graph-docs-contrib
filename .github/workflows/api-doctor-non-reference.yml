@@ -9,7 +9,7 @@ on:
     - live
     paths-ignore:
     - api-reference/**
-
+permissions: {}
 jobs:
   validate-docs:
     name: API Doctor Validation

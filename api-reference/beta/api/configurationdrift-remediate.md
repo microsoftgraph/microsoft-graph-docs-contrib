@@ -22,7 +22,7 @@ This action operates synchronously on one resource instance represented by the d
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-<!-- { "blockType": "permissions", "name": "configurationdrift_remediate_permissions" } -->
+<!-- { "blockType": "permissions", "name": "configurationdrift_remediate" } -->
 [!INCLUDE [permissions-table](../includes/permissions/configurationdrift-remediate-permissions.md)]
 
 Remediation supports delegated permissions only. In addition to the calling app's delegated `ConfigurationMonitoring.ReadWrite.All` permission, the TCM service principal needs delegated permissions for the target workload, and the signed-in user needs the appropriate resource-management role. See [Set up permissions for remediation and applyOnce](/graph/utcm-authentication-setup#set-up-permissions-for-remediation-and-applyonce-preview).
