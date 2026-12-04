@@ -187,8 +187,6 @@ Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled
 - Added support for [replying to a chat message](/graph/api/chatmessage-post-replies?view=graph-rest-beta&preserve-view=true).
 - Added support for [updating](/graph/api/chatmessage-update?view=graph-rest-beta&preserve-view=true), [soft-deleting](/graph/api/chatmessage-softdelete?view=graph-rest-beta&preserve-view=true), and [restoring](/graph/api/chatmessage-undosoftdelete?view=graph-rest-beta&preserve-view=true) replies to chat messages.
 - Added support for [listing hosted content](/graph/api/chatmessage-list-hostedcontents?view=graph-rest-beta&preserve-view=true) and [getting hosted content or its raw bytes](/graph/api/chatmessagehostedcontent-get?view=graph-rest-beta&preserve-view=true) in chat replies.
-- Added the [channelJoinRequest](/graph/api/resources/channeljoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for channel owners to manage pending requests to join a private or shared channel.
-- Added the [teamJoinRequest](/graph/api/resources/teamjoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for team owners to manage pending requests to join a team.
 
 ### Tenants | Configuration management
 
