@@ -18,6 +18,12 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 > [!IMPORTANT]
 > Features in _preview_ status are subject to change without notice, and might not be promoted to generally available (GA) status. Don't use preview features in production apps.
 
+## December 2026: New in preview only
+
+### Tenants | Tenant governance
+
+- Added documentation for setting a relationship lifetime on a [governance policy template](/graph/api/resources/tenantgovernanceservices-tenantgovernancepolicytemplate?view=graph-rest-beta&preserve-view=true) and requesting renewal through the [existing governance request flow](/graph/api/tenantgovernanceservices-post-governancerequests?view=graph-rest-beta&preserve-view=true).
+
 ## November 2026: New and generally available
 
 ### Backup and recovery | Microsoft 365 backup and storage

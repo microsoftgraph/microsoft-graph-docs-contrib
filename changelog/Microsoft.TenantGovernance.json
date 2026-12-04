@@ -3,6 +3,56 @@
     {
       "ChangeList": [
         {
+          "Id": "ad561e6f-cad2-4877-81d9-832f08c52e3f",
+          "ApiChange": "Property",
+          "ChangedApiName": "relationshipLifetimeInDays",
+          "ChangeType": "Addition",
+          "Description": "Added the **relationshipLifetimeInDays** property to the [tenantGovernancePolicyTemplate](https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-tenantgovernancepolicytemplate?view=graph-rest-beta) resource to configure a relationship lifetime in days.",
+          "Target": "tenantGovernancePolicyTemplate"
+        },
+        {
+          "Id": "ad561e6f-cad2-4877-81d9-832f08c52e3f",
+          "ApiChange": "Property",
+          "ChangedApiName": "relationshipLifetimeInDays",
+          "ChangeType": "Addition",
+          "Description": "Added the read-only **relationshipLifetimeInDays** property to the [relationshipPolicy](https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-relationshippolicy?view=graph-rest-beta) resource to capture the lifetime specified in the policy template.",
+          "Target": "relationshipPolicy"
+        },
+        {
+          "Id": "ad561e6f-cad2-4877-81d9-832f08c52e3f",
+          "ApiChange": "Property",
+          "ChangedApiName": "expirationDateTime",
+          "ChangeType": "Addition",
+          "Description": "Added the read-only **expirationDateTime** property to the [governanceRelationship](https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-governancerelationship?view=graph-rest-beta) resource to report when the relationship expires.",
+          "Target": "governanceRelationship"
+        },
+        {
+          "Id": "ad561e6f-cad2-4877-81d9-832f08c52e3f",
+          "ApiChange": "Property",
+          "ChangedApiName": "requestType",
+          "ChangeType": "Addition",
+          "Description": "Added the **requestType** property to the [governanceRequest](https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-governancerequest?view=graph-rest-beta) resource to distinguish initial and renewal requests.",
+          "Target": "governanceRequest"
+        },
+        {
+          "Id": "ad561e6f-cad2-4877-81d9-832f08c52e3f",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "governanceRequestType",
+          "ChangeType": "Addition",
+          "Description": "Added the **governanceRequestType** enumeration type for the **requestType** property of the [governanceRequest](https://learn.microsoft.com/en-us/graph/api/resources/tenantgovernanceservices-governancerequest?view=graph-rest-beta) resource.",
+          "Target": "governanceRequestType"
+        }
+      ],
+      "Id": "ad561e6f-cad2-4877-81d9-832f08c52e3f",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-25T15:08:09.2007547Z",
+      "WorkloadArea": "Tenants",
+      "SubArea": "Tenant governance"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "fa923022-021d-4a53-8143-e7e103b4a5b7",
           "ApiChange": "Resource",
           "ChangedApiName": "relatedTenantsRefreshStatus",
