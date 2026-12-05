@@ -43,6 +43,7 @@ Inherits from [microsoft.graph.entity](../resources/entity.md).
 |id|String|The unique identifier for the policy template. Is `default` for the default template. Inherited from [entity](../resources/entity.md).<br></br> Supports `$filter` (`eq`, `ne`) and `$orderBy`.|
 |lastModifiedDateTime|DateTimeOffset|The date and time when the template was last modified. The timestamp type represents date and time information using ISO 8601 format and is always in UTC.<br></br> Supports `$filter` (`lt`, `le`, `gt`, `ge`, `eq`, `ne`) and `$orderBy`.|
 |multiTenantApplicationsToProvision|[microsoft.graph.multiTenantApplicationsToProvision](../resources/tenantgovernanceservices-multitenantapplicationstoprovision.md) collection|A collection of multi-tenant applications to be provisioned in the governed tenant when the governance relationship is established.|
+|relationshipLifetimeInDays|Int32|The relationship lifetime in whole days, from 1 through 730, inclusive. Nullable.|
 |version|String|The version of the policy template. Version count increased by 1 when updated.<br></br> Supports `$filter` (`lt`, `le`, `gt`, `ge`, `eq`, `ne`) and `$orderBy`.|
 
 ## Relationships
@@ -67,6 +68,7 @@ The following JSON representation shows the resource type.
   "governedTenantCanTerminate": "Boolean",
   "createdDateTime": "String (timestamp)",
   "lastModifiedDateTime": "String (timestamp)",
+  "relationshipLifetimeInDays": "Int32",
   "version": "String",
   "multiTenantApplicationsToProvision": [
     {

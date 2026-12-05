@@ -125,9 +125,11 @@ Content-Type: application/json
   "governedTenantName": "Fabrikam",
   "expirationDateTime": "2025-09-17T02:36:22.714163Z",
   "requestDateTime": "2025-09-03T02:36:22.7141627Z",
+  "requestType": "renewal",
   "status": "pending",
   "policySnapshot": {
       "policyId": "d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4",
+      "relationshipLifetimeInDays": 365,
       "multiTenantApplicationsToProvision": [
       {
           "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",

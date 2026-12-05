@@ -124,6 +124,7 @@ Content-Type: application/json
   "id": "aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb",
   "displayName": "Monitor Entra resource configurations",
   "description": "Grants Global reader and provisions a custom multi-tenant application to monitor conditional access policies",
+  "relationshipLifetimeInDays": 365,
   "createdDateTime": "2026-03-06T22:29:00.2110638Z",
   "lastModifiedDateTime": "2026-03-06T22:29:00.2110638Z",
   "version": "1.0",

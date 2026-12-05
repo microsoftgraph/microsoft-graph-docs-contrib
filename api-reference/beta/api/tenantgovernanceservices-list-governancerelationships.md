@@ -122,6 +122,7 @@ Content-Type: application/json
       "@odata.type": "#microsoft.graph.governanceRelationship",
         "createdType": "approvedByAdmin",
         "creationDateTime": "2025-09-11T17:07:41.2019694Z",
+        "expirationDateTime": "2026-09-11T17:07:41.2019694Z",
         "id": "aaaaaaaa-0000-1111-2222-bbbbbbbbbbbb",
         "status": "Active",
         "governingTenantId": "aaaabbbb-0000-cccc-1111-dddd2222eeee",
@@ -130,6 +131,7 @@ Content-Type: application/json
         "governedTenantName": "Fabrikam",
         "policySnapshot": {
             "policyId": "d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4",
+            "relationshipLifetimeInDays": 365,
             "multiTenantApplicationsToProvision": [
             {
                 "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",

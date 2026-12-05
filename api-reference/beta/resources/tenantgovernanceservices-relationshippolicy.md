@@ -26,6 +26,7 @@ Represents a snapshot of governance policy configuration that is stored in a [go
 |governedTenantCanTerminate|Boolean|Indicates whether the governed tenant can terminate the relationship.|
 |multiTenantApplicationsToProvision|[microsoft.graph.multiTenantApplicationsToProvisionSnapshot](../resources/tenantgovernanceservices-multitenantapplicationstoprovisionsnapshot.md) collection|A snapshot of the multi-tenant applications to be provisioned in the governed tenant.|
 |policyId|String|The identifier of the source policy template from which this snapshot was created.|
+|relationshipLifetimeInDays|Int32|The relationship lifetime in whole days captured from the policy template when the snapshot was taken. Nullable. Read-only.|
 
 ## Relationships
 None.
@@ -41,6 +42,7 @@ The following JSON representation shows the resource type.
 {
   "@odata.type": "#microsoft.graph.relationshipPolicy",
   "policyId": "String",
+  "relationshipLifetimeInDays": "Int32",
   "multiTenantApplicationsToProvision": [
     {
       "@odata.type": "microsoft.graph.multiTenantApplicationsToProvisionSnapshot"

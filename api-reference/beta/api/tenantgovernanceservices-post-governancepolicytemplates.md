@@ -58,6 +58,7 @@ You can specify the following properties when creating a **tenantGovernancePolic
 |description|String|A description of the policy template. Required.|
 |multiTenantApplicationsToProvision|[microsoft.graph.multiTenantApplicationsToProvision](../resources/tenantgovernanceservices-multitenantapplicationstoprovision.md) collection|A collection of multitenant applications to be provisioned in the governed tenant when the governance relationship is established. Required.|
 |delegatedAdministrationRoleAssignments|[microsoft.graph.delegatedAdministrationRoleAssignment](../resources/tenantgovernanceservices-delegatedadministrationroleassignment.md) collection|A collection of delegated administration role assignments to be applied in the governed tenant when the governance relationship is established. Required.|
+|relationshipLifetimeInDays|Int32|The relationship lifetime in whole days, from 1 through 730, inclusive. Optional.|
 
 
 
@@ -83,6 +84,7 @@ Content-Type: application/json
 {
   "displayName": "Monitor Entra resource configurations",
   "description": "Grants Global reader and provisions a custom multi-tenant application to monitor conditional access policies",
+  "relationshipLifetimeInDays": 365,
   "multiTenantApplicationsToProvision": [
       {
           "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",
@@ -175,6 +177,7 @@ Content-Type: application/json
   "createdDateTime": "2026-03-06T22:29:00.2110638Z",
   "lastModifiedDateTime": "2026-03-06T22:29:00.2110638Z",
   "version": "1.0",
+  "relationshipLifetimeInDays": 365,
   "multiTenantApplicationsToProvision": [
     {
         "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",
