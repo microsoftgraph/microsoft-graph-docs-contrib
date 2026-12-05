@@ -16,7 +16,7 @@ Namespace: microsoft.graph
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Represents an established governance relationship between a governing tenant and a governed tenant. A governance relationship is created when a [governanceRequest](tenantgovernanceservices-governancerequest.md) is accepted by the governed tenant.
+Represents an established governance relationship between a governing tenant and a governed tenant. The relationship is created when the governed tenant accepts an initial [governanceRequest](../resources/tenantgovernanceservices-governancerequest.md). Accepting a renewal request renews the existing relationship.
 
 
 Inherits from [microsoft.graph.entity](../resources/entity.md).
@@ -34,6 +34,7 @@ Inherits from [microsoft.graph.entity](../resources/entity.md).
 |:---|:---|:---|
 |createdType|microsoft.graph.relationshipCreationType|Indicates how the relationship was created. The possible values are: `approvedByAdmin`, `addOnTenant`, `unknownFutureValue`.<br></br> Supports `$filter` (`eq`, `ne`) and `$orderBy`.|
 |creationDateTime|DateTimeOffset|The date and time when the relationship was created. The timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2026 is `2026-01-01T00:00:00Z`.<br></br> Supports `$filter` (`lt`, `le`, `gt`, `ge`, `eq`, `ne`) and `$orderBy`.|
+|expirationDateTime|DateTimeOffset|The date and time when the relationship expires, in ISO 8601 format and UTC. When the governed tenant accepts an initial or renewal request with a policy lifetime, the expiration is the acceptance time plus that lifetime. An early renewal replaces the prior expiration; it doesn't add time to it. This value is separate from the [governance request's expiration](../resources/tenantgovernanceservices-governancerequest.md#properties). Nullable; older relationships might not have an expiration date. Read-only.|
 |governedTenantId|String|The Microsoft Entra tenant ID of the governed tenant.<br></br> Supports `$filter` (`eq`, `ne`) and `$orderBy`.|
 |governedTenantName|String|The display name of the governed tenant.<br></br> Supports `$filter` (`eq`, `ne`) and `$orderBy`.|
 |governingTenantId|String|The Microsoft Entra tenant ID of the governing tenant.<br></br> Supports `$filter` (`eq`, `ne`) and `$orderBy`.|
@@ -60,6 +61,7 @@ The following JSON representation shows the resource type.
   "@odata.type": "#microsoft.graph.governanceRelationship",
   "createdType": "String",
   "creationDateTime": "String (timestamp)",
+  "expirationDateTime": "String (timestamp)",
   "id": "String (identifier)",
   "status": "String",
   "governingTenantId": "String",

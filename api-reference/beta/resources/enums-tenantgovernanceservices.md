@@ -24,6 +24,14 @@ Namespace: microsoft.graph
 |scope|
 |unknownFutureValue|
 
+### governanceRequestType values
+
+|Member|
+|:---|
+|initial|
+|renewal|
+|unknownFutureValue|
+
 ### relationshipCreationType values 
 
 |Member|
