@@ -18,6 +18,8 @@ Namespace: microsoft.graph
 
 Update the **status** property of a [governanceRequest](../resources/tenantgovernanceservices-governancerequest.md) to accept or reject the governance request. Only the governed tenant can update the request status.
 
+Accepting an initial request creates a governance relationship. Accepting a renewal request renews the existing relationship. If the policy defines a lifetime, the relationship expiration is calculated from the time of acceptance, not the previous expiration. To read the expiration, [get the governance relationship](../api/tenantgovernanceservices-governancerelationship-get.md).
+
 [!INCLUDE [national-cloud-support](../../includes/global-us.md)]
 
 ## Permissions
@@ -65,7 +67,7 @@ If successful, this method returns a `200 OK` response code and an updated [micr
 
 ### Request
 
-The following example shows a request.
+The following example shows how the governed tenant accepts the [renewal request](../api/tenantgovernanceservices-post-governancerequests.md).
 # [HTTP](#tab/http)
 <!-- {
   "blockType": "request",
@@ -134,9 +136,11 @@ Content-Type: application/json
   "governedTenantName": "Fabrikam",
   "expirationDateTime": "2025-09-17T02:36:22.714163Z",
   "requestDateTime": "2025-09-03T02:36:22.7141627Z",
-  "status": "pending",
+  "requestType": "renewal",
+  "status": "accepted",
   "policySnapshot": {
       "policyId": "d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4",
+      "relationshipLifetimeInDays": 365,
       "multiTenantApplicationsToProvision": [
       {
           "appId": "66667777-aaaa-8888-bbbb-9999cccc0000",
