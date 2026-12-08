@@ -53,7 +53,7 @@ You can specify the following properties when creating a **governanceRequest**.
 |Property|Type|Description|
 |:---|:---|:---|
 |governedTenantId|String|The Microsoft Entra tenant ID of the governed tenant. Required.|
-|tenantGovernancePolicyTemplate@odata.bind|[microsoft.graph.tenantGovernancePolicyTemplate](../resources/tenantgovernanceservices-tenantGovernancePolicyTemplate.md)|Provide the governance policy template ID that is used to generate the `policySnapshot`. Required.|
+|governancePolicyTemplate@odata.bind|[microsoft.graph.tenantGovernancePolicyTemplate](../resources/tenantgovernanceservices-tenantGovernancePolicyTemplate.md)|Provide the governance policy template ID that is used to generate the `policySnapshot`. Required.|
 
 
 
@@ -77,7 +77,7 @@ Content-Type: application/json
 
 {
   "governedTenantId": "bbbbcccc-1111-dddd-2222-eeee3333ffff",
-  "tenantGovernancePolicyTemplate@odata.bind": "https://graph.microsoft.com/v1.0/directory/tenantGovernance/governancePolicyTemplates/d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4"
+  "governancePolicyTemplate@odata.bind": "https://graph.microsoft.com/v1.0/directory/tenantGovernance/governancePolicyTemplates/d3d3d3d3-eeee-ffff-aaaa-b4b4b4b4b4b4"
 }
 ```
 
