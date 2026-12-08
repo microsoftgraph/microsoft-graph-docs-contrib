@@ -14,6 +14,9 @@ Namespace: microsoft.graph
 
 List the agentic sessions visible to the signed-in user. This operation uses the [agentic session](../resources/investigationsession.md) resource.
 
+> [!NOTE]
+> Without a date filter, this method returns sessions last updated in the past seven days. To retrieve older sessions, [filter by creation time](#example-5-list-sessions-created-in-a-date-range).
+
 [!INCLUDE [national-cloud-support](../../includes/global-only.md)]
 
 ## Permissions
@@ -38,7 +41,7 @@ This method supports the following OData query parameters.
 
 |Parameter|Description|
 |:---|:---|
-|`$filter`|Filter on **status** using `eq`, `or`, or `in`. Use overall status values such as `running` or `succeeded`, not substatus values such as `inProgress` or `completed`. Filtering on **statusDetail** isn't supported.|
+|`$filter`|Filter on **createdDateTime** using `ge` for a start time, or combine `ge` and `le` with `and` for an inclusive range. Filter on **status** using `eq`, `or`, or `in`. Use overall status values such as `running` or `succeeded`, not substatus values such as `inProgress` or `completed`. Filtering on **lastModifiedDateTime** or **statusDetail** isn't supported.|
 |`$select`|Request specific properties. Include both **status** and **statusDetail** when you need the overall processing state and its substatus. Requesting a property doesn't guarantee that it has a populated value.|
 |`$top`|Request a page size. Don't assume that the service returns exactly the requested number of sessions or that this limits the total number across all pages.|
 
@@ -68,7 +71,7 @@ Spaces in filter expressions are shown unencoded for readability. Encode them as
 
 #### Request
 
-The following example lists sessions visible to the signed-in user. The response examples use fictional identifiers, scenario names, and tag values. They illustrate lifecycle combinations at different points in time, not captured API responses. The examples populate **statusDetail** to explain each scenario; actual responses can omit unavailable optional values.
+This request lists sessions visible to the signed-in user that were last updated in the past seven days. The response examples on this page use placeholder IDs and fictional data. Where shown, **statusDetail** illustrates a lifecycle state; actual responses can omit unavailable optional values.
 
 <!-- { "blockType": "request", "name": "agenticsecurityroot_list_sessions" } -->
 ```http
@@ -89,13 +92,13 @@ Content-Type: application/json
 {
   "value": [
     {
-      "id": "847fca66-eb45-43af-93fb-4eca7bace70d",
+      "id": "{session-id-1}",
       "displayName": "Investigate incident 12345",
       "status": "running",
       "statusDetail": "inProgress",
       "initiatedBy": {
         "user": {
-          "id": "094c2f8f-1182-45ad-82d7-e01a6bdaba89"
+          "id": "{user-id}"
         }
       },
       "tags": [
@@ -132,13 +135,13 @@ Content-Type: application/json
 {
   "value": [
     {
-      "id": "847fca66-eb45-43af-93fb-4eca7bace70d",
+      "id": "{session-id-1}",
       "displayName": "Investigate incident 12345",
       "status": "running",
       "statusDetail": "inProgress"
     },
     {
-      "id": "a56adc7e-d1dc-4d4d-a1d3-763bf9222f2d",
+      "id": "{session-id-2}",
       "displayName": "Analyze threat intelligence article",
       "status": "running",
       "statusDetail": "waitingForInput"
@@ -172,12 +175,12 @@ Content-Type: application/json
 {
   "value": [
     {
-      "id": "c396e931-e39a-48c0-b770-6ef2d66dc790",
+      "id": "{session-id-3}",
       "status": "succeeded",
       "statusDetail": "completed"
     },
     {
-      "id": "847fca66-eb45-43af-93fb-4eca7bace70d",
+      "id": "{session-id-1}",
       "status": "running",
       "statusDetail": "inProgress"
     }
@@ -212,16 +215,49 @@ Content-Type: application/json
 {
   "value": [
     {
-      "id": "c396e931-e39a-48c0-b770-6ef2d66dc790",
+      "id": "{session-id-3}",
       "displayName": "Investigate incident 12346",
       "status": "succeeded",
       "statusDetail": "completed"
     },
     {
-      "id": "a56adc7e-d1dc-4d4d-a1d3-763bf9222f2d",
+      "id": "{session-id-2}",
       "displayName": "Analyze threat intelligence article",
       "status": "succeeded",
       "statusDetail": "completed"
+    }
+  ]
+}
+```
+
+### Example 5: List sessions created in a date range
+
+#### Request
+
+This request lists sessions created during a 24-hour period. Replace both timestamps with the UTC start and end of the period you want to query. A filter with only a start time exactly 30 days in the past can return `400 Bad Request`.
+
+<!-- { "blockType": "request", "name": "agenticsecurityroot_list_sessions_created_range" } -->
+```http
+GET https://graph.microsoft.com/beta/security/agenticSecurity/sessions?$filter=createdDateTime ge 2026-11-05T00:16:16Z and createdDateTime le 2026-11-06T00:16:16Z
+```
+
+#### Response
+
+The session is included because its **createdDateTime** falls within the requested range, even though its **lastModifiedDateTime** is after the end of the range.
+
+> **Note:** The response object shown here might be shortened for readability.
+
+<!-- { "blockType": "response", "truncated": true, "@odata.type": "Collection(microsoft.graph.investigationSession)" } -->
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "value": [
+    {
+      "id": "{session-id-3}",
+      "createdDateTime": "2026-11-05T12:00:00Z",
+      "lastModifiedDateTime": "2026-11-07T09:00:00Z"
     }
   ]
 }
