@@ -507,6 +507,10 @@ Prefer: odata.track-changes
 
 ## Common questions
 
+### Are immutable IDs supported in archive mailboxes?
+
+No. Immutable IDs remain unchanged when items move between folders within the same mailbox, but change when items move across mailboxes. Archived items can move internally between the main and auxiliary archive mailboxes. As a result, immutable IDs can't provide stable identifiers for archive content.
+
 ### Do I need to discover all auxiliary archive mailboxes?
 
 No. Start folder requests with the main archive mailbox and follow the URL returned when a supported request is redirected.

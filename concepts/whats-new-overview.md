@@ -20,6 +20,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 ## December 2026: New in preview only
 
+### Mailbox import and export
+
+- Updated the [archive mailbox documentation](/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
+
 ### Tenants | Tenant governance
 
 - Added documentation for setting a relationship lifetime on a [governance policy template](/graph/api/resources/tenantgovernanceservices-tenantgovernancepolicytemplate?view=graph-rest-beta&preserve-view=true) and requesting renewal through the [existing governance request flow](/graph/api/tenantgovernanceservices-post-governancerequests?view=graph-rest-beta&preserve-view=true).
