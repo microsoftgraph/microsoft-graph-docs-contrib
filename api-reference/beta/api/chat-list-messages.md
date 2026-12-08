@@ -72,6 +72,8 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and a collection of [chatMessage](../resources/chatmessage.md) objects in the response body.
 
+Each message can include the read-only **@microsoft.graph.hasReplies** instance annotation, which indicates whether the message is known to have replies. The annotation is omitted when reply existence is unknown. The `Prefer: odata.include-annotations` header isn't required. For details, see [Instance attributes](../resources/chatmessage.md#instance-attributes).
+
 For threaded (conversational) chats, this method returns root messages rather than individual replies. To retrieve the replies to a root message, use [List replies](../api/chatmessage-list-replies.md).
 
 When you order or filter threaded chat messages by **lastModifiedDateTime**, a change to a reply can cause its parent root message to be returned. The **lastModifiedDateTime** value of the root message doesn't necessarily fall within the requested filter range.
@@ -133,6 +135,8 @@ GET https://graph.microsoft.com/beta/chats/19:2da4c29f6d7041eca70b638b43d45437@t
 #### Response
 The following example shows the response.
 
+The first message has a known `false` value for **@microsoft.graph.hasReplies**. Reply existence for the second message is unknown, and the annotation is omitted.
+
 <!-- {
   "blockType": "response",
   "truncated": true,
@@ -167,6 +171,7 @@ Content-type: application/json
             "onBehalfOf": null,
             "policyViolation": null,
             "eventDetail": null,
+            "@microsoft.graph.hasReplies": false,
             "from": {
                 "application": null,
                 "device": null,
@@ -281,6 +286,8 @@ GET https://graph.microsoft.com/beta/chats/19:2da4c29f6d7041eca70b638b43d45437@t
 
 The following example shows the response.
 
+The first message has a known `false` value for **@microsoft.graph.hasReplies**. The second message has known replies, and its annotation is `true`.
+
 <!-- {
   "blockType": "response",
   "truncated": true,
@@ -315,6 +322,7 @@ Content-type: application/json
             "onBehalfOf": null,
             "policyViolation": null,
             "eventDetail": null,
+            "@microsoft.graph.hasReplies": false,
             "from": {
                 "application": null,
                 "device": null,
@@ -353,6 +361,7 @@ Content-type: application/json
             "onBehalfOf": null,
             "policyViolation": null,
             "eventDetail": null,
+            "@microsoft.graph.hasReplies": true,
             "from": {
                 "application": null,
                 "device": null,

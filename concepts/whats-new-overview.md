@@ -32,6 +32,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 - Updated the [archive mailbox documentation](/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
 
+### Teamwork and communications | Messaging
+
+- Removed the **hasReplies** property of the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource in favor of the **@microsoft.graph.hasReplies** instance annotation. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.
+
 ### Tenants | Tenant governance
 
 - Added documentation for setting a relationship lifetime on a [governance policy template](/graph/api/resources/tenantgovernanceservices-tenantgovernancepolicytemplate?view=graph-rest-beta&preserve-view=true) and requesting renewal through the [existing governance request flow](/graph/api/tenantgovernanceservices-post-governancerequests?view=graph-rest-beta&preserve-view=true).
