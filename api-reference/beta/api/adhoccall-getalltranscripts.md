@@ -2,7 +2,7 @@
 title: "adhocCall: getAllTranscripts"
 description: "Get all callTranscript objects from ad hoc call instances that a specific user initiates."
 author: "sukanya"
-ms.date: 10/27/2025
+ms.date: 11/30/2026
 ms.localizationpriority: medium
 ms.subservice: "teams"
 doc_type: apiPageType
@@ -24,6 +24,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 <!-- { "blockType": "permissions", "name": "adhoccall_getalltranscripts" } -->
 [!INCLUDE [permissions-table](../includes/permissions/adhoccall-getalltranscripts-permissions.md)]
+
+> [!NOTE]
+> Ad hoc calls aren't online meetings; therefore, [application access policies](/graph/cloud-communication-online-meeting-application-access-policy) don't apply to this API. An app with the `CallTranscripts.Read.All` application permission can call this API for any user in the tenant, even if an application access policy limits which users' online meetings the app can access. With application permissions, each response includes only transcripts of ad hoc calls in which the user specified in the request started the transcription.
 
 ## HTTP request
 
