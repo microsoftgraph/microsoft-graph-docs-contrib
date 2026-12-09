@@ -26,7 +26,7 @@ The results of running an advanced hunting query, returned by either the [runHun
 None.
 
 ## JSON representation
-The following JSON representation shows the resource type.
+The following JSON representation shows the resource type. Use the `schema` collection to interpret the columns in each row of `results`.
 <!-- {
   "blockType": "resource",
   "@odata.type": "microsoft.graph.security.huntingQueryResults"
