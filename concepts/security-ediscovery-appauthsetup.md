@@ -77,13 +77,13 @@ You need to set the correct API permissions for your application. Expand **Manag
   
     Run the following cmdlets, replacing the **AppId**, **ObjectId**, and **DisplayName** arguments in the first cmdlet.
 
-    > [!IMPORTANT]
-    > For `-ObjectId`, use the **Object ID** from **Enterprise applications** (the service principal), not the Object ID from **App registrations** or the **Application (client) ID**.
-
     ```powershell
     New-ServicePrincipal -AppId "0969a7fc-3e17-424f-92a4-54e583b2142a" -ObjectId "a8c1aaec-d18a-47fa-aec5-8651d755223c" -DisplayName "Graph App Auth"
     Get-ServicePrincipal
     ```
+
+    > [!IMPORTANT]
+    > For `-ObjectId`, use the **Object ID** from **Enterprise applications** (the service principal), not the Object ID from **App registrations** or the **Application (client) ID**.
 
 4. Add the Service Principal Object ID to the eDiscoveryManager role by using the [Add-RoleGroupMember](/powershell/module/exchange/add-rolegroupmember) cmdlet and verify by using the [Get-RoleGroupMember](/powershell/module/exchange/get-rolegroupmember) cmdlet.
 
