@@ -61,7 +61,7 @@ You need to set the correct API permissions for your application. Expand **Manag
 
 ### Step 4: Set up a service principal
 
-1. Permission assignments for your app come in two parts - Microsoft Graph-level permissions, which you have already granted, and Purview-level case and role permissions. To do this, you need the Object ID of your application's service principal in the tenant where you're configuring eDiscovery. In the Microsoft Entra admin center, go to **Entra ID** > **Enterprise applications**, select your application, and copy the **Object ID** from the **Overview** page.
+1. Permission assignments for your app come in two parts - Microsoft Graph-level permissions, which you have already granted, and Purview-level case and role permissions. To do this, you need the object ID of your application's service principal. This value is different from the **appId** (named **client ID** in the Microsoft Entra admin center). To retrieve the service principal object ID, open the Azure portal > in the **Microsoft Entra ID** section > select **Enterprise applications** > search for your application by name and get the **Object ID** associated with your application from the list.
 
 ![Screenshot of the enterprise applications page.](images/security-ediscovery-appauthsetup-step4_1.png)
 
@@ -78,7 +78,7 @@ You need to set the correct API permissions for your application. Expand **Manag
     Run the following cmdlets, replacing the **AppId**, **ObjectId**, and **DisplayName** arguments in the first cmdlet.
 
     > [!IMPORTANT]
-    > For `-ObjectId`, use the **Object ID** of the enterprise application (service principal) in the tenant where you're configuring eDiscovery. Do not use the Object ID shown under **App registrations** or the **Application (client) ID**. Using the wrong Object ID can cause configuration issues and prevent app-only access from working as expected. For `-AppId`, use the **Application (client) ID**.
+    > For `-ObjectId`, use the **Object ID** from **Enterprise applications** (the service principal), not the Object ID from **App registrations** or the **Application (client) ID**.
 
     ```powershell
     New-ServicePrincipal -AppId "0969a7fc-3e17-424f-92a4-54e583b2142a" -ObjectId "a8c1aaec-d18a-47fa-aec5-8651d755223c" -DisplayName "Graph App Auth"
