@@ -9,15 +9,17 @@ ms.date: 04/04/2024
 ---
 
 # Update externalItem
+
 Namespace: microsoft.graph.externalConnectors
 
-
-
 Update the properties of an [externalItem](../resources/externalconnectors-externalitem.md) object.
+
+Use `PATCH` to partially update an item, or `PUT` to replace the item.
 
 [!INCLUDE [national-cloud-support](../../includes/global-us.md)]
 
 ## Permissions
+
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
 <!-- { "blockType": "permissions", "name": "externalconnectors_externalitem_update" } -->
@@ -28,40 +30,46 @@ Choose the permission or permissions marked as least privileged for this API. Us
 <!-- { "blockType": "ignored" } -->
 
 ```http
+PATCH /external/connections/{connection-id}/items/{item-id}
 PUT /external/connections/{connection-id}/items/{item-id}
 ```
 
 ## Path parameters
 
-| Parameter     | Type   | Description                                         |
-|:--------------|:-------|:----------------------------------------------------|
+| Parameter     | Type   | Description                                                                                                     |
+|:--------------|:-------|:----------------------------------------------------------------------------------------------------------------|
 | connection-id | string | The `id` property of the containing [externalConnection](../resources/externalconnectors-externalconnection.md) |
-| item-id       | string | The developer-provided `id` property of the [externalItem](../resources/externalconnectors-externalitem.md). |
+| item-id       | string | The developer-provided `id` property of the [externalItem](../resources/externalconnectors-externalitem.md).    |
 
 ## Request headers
 
-| Name          | Description                 |
-|:--------------|:----------------------------|
-|Authorization|Bearer {token}. Required. Learn more about [authentication and authorization](/graph/auth/auth-concepts).|
-| Content-Type  | application/json. Required. |
+| Name          | Description                                                                                               |
+|:--------------|:----------------------------------------------------------------------------------------------------------|
+| Authorization | Bearer {token}. Required. Learn more about [authentication and authorization](/graph/auth/auth-concepts). |
+| Content-Type  | application/json. Required.                                                                               |
 
 ## Request body
 
-In the request body, supply the values for relevant fields that should be updated. Existing properties (excluding properties inside the `properties` object) that are not included in the request body will maintain their previous values or be recalculated based on changes to other property values. For best performance, don't include existing values that haven't changed. The following properties can be updated.
+The request body depends on the HTTP method:
+
+- For `PATCH`, supply only the fields to update. Fields omitted from the request body retain their existing values. This behavior doesn't apply to individual entries within a supplied `acl` collection or `properties` object, as described in the following sections.
+- For `PUT`, supply a complete JSON representation of the item, including all fields whose values you want to retain. The request body replaces the item; omitted fields aren't preserved.
+
+The following properties can be updated.
 
 | Property   | Type                                  | Description               |
 |:-----------|:--------------------------------------|:--------------------------|
 | acl        | [microsoft.graph.externalConnectors.acl](../resources/externalconnectors-acl.md) collection | An array of access control entries. Each entry specifies the access granted to a user or group. |
 | content    | [microsoft.graph.externalConnectors.externalItemContent](../resources/externalconnectors-externalitemcontent.md) | A plain-text representation of the contents of the item. The text in this property is full-text indexed. |
-| properties | Object                              | A property bag with the properties of the item. The properties MUST conform to the [schema](../resources/externalconnectors-schema.md) defined for the [externalConnection](../resources/externalconnectors-externalconnection.md). |
+| properties | Object                                | A property bag with the properties of the item. The properties MUST conform to the [schema](../resources/externalconnectors-schema.md) defined for the [externalConnection](../resources/externalconnectors-externalconnection.md). |
 
 ### Updating the acl collection
 
-If the `acl` property is included in an update request, the existing ACL collection is overwritten with the collection included in the request.
+For both `PATCH` and `PUT`, if the `acl` property is included in an update request, the existing ACL collection is overwritten with the collection included in the request.
 
 ### Updating the properties object
 
-If the `properties` property is included in an update request, the existing property bag is overwritten with the value included in the request.
+For both `PATCH` and `PUT`, if the `properties` property is included in an update request, the existing property bag is overwritten with the value included in the request. Include all properties in the bag that you want to retain.
 
 ## Response
 
@@ -69,9 +77,11 @@ If successful, this method returns a `200 OK` response code and an updated [exte
 
 ## Examples
 
-### Request
+### Example 1: Replace an item using PUT
 
+#### Request
 
+The following example replaces the item, supplying its ACL, properties, and content.
 
 # [HTTP](#tab/http)
 <!-- {
@@ -91,7 +101,16 @@ Content-Type: application/json
       "value": "67a141d8-cf4e-4528-ba07-bed21bfacd2d",
       "accessType": "grant"
     }
-  ]
+  ],
+  "properties": {
+    "title": "Error in the payment gateway",
+    "priority": 1,
+    "assignee": "john@contoso.com"
+  },
+  "content": {
+    "value": "<h1>Error in payment gateway</h1><p>Error details...</p>",
+    "type": "html"
+  }
 }
 ```
 
@@ -125,7 +144,8 @@ Content-Type: application/json
 
 ---
 
-### Response
+#### Response
+
 The following example shows the response.
 
 <!-- {
@@ -134,6 +154,67 @@ The following example shows the response.
   "@odata.type": "microsoft.graph.externalConnectors.externalItem"
 } -->
 
+```http
+HTTP/1.1 200 OK
+Content-type: application/json
+
+{
+  "id": "TSP228082938",
+  "acl": [
+    {
+      "type": "everyone",
+      "value": "67a141d8-cf4e-4528-ba07-bed21bfacd2d",
+      "accessType": "grant"
+    }
+  ],
+  "properties": {
+    "title": "Error in the payment gateway",
+    "priority": 1,
+    "assignee": "john@contoso.com"
+  },
+  "content": {
+    "@odata.type": "microsoft.graph.externalConnectors.externalItemContent",
+    "value": "<h1>Error in payment gateway</h1><p>Error details...</p>",
+    "type": "html"
+  }
+}
+```
+
+### Example 2: Update an item's ACL using PATCH
+
+#### Request
+
+The following example replaces only the item's ACL. The existing properties and content are preserved because they're omitted from the request body.
+
+<!-- {
+  "blockType": "request",
+  "name": "update_externalitem_acl",
+  "sampleKeys": ["contosohr", "TSP228082938"]
+} -->
+```http
+PATCH https://graph.microsoft.com/v1.0/external/connections/contosohr/items/TSP228082938
+Content-Type: application/json
+
+{
+  "acl": [
+    {
+      "type": "everyone",
+      "value": "67a141d8-cf4e-4528-ba07-bed21bfacd2d",
+      "accessType": "grant"
+    }
+  ]
+}
+```
+
+#### Response
+
+The following example shows the response, including the unchanged properties and content.
+
+<!-- {
+  "blockType": "response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.externalConnectors.externalItem"
+} -->
 ```http
 HTTP/1.1 200 OK
 Content-type: application/json
@@ -169,6 +250,7 @@ Content-type: application/json
   "section": "documentation",
   "tocPath": "",
   "suppressions": [
-    "Error: update_externalitem/properties:\r\n      Referenced type microsoft.graph.object is not defined in the doc set! Potential suggestion: microsoft.graph.directoryObject"
+    "Error: update_externalitem/properties:\r\n      Referenced type microsoft.graph.object is not defined in the doc set! Potential suggestion: microsoft.graph.directoryObject",
+    "Error: updateexternalitemacl/properties:\r\n      Referenced type microsoft.graph.object is not defined in the doc set! Potential suggestion: microsoft.graph.directoryObject"
   ]
 }-->

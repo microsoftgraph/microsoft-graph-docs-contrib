@@ -21,7 +21,7 @@ The results of running a [query for advanced hunting](../api/security-security-r
 |results|[microsoft.graph.security.huntingRowResult](../resources/security-huntingrowresult.md) collection|The results of the hunting query.|
 
 ## JSON representation
-The following JSON representation shows the resource type.
+The following JSON representation shows the resource type. Use the `schema` collection to interpret the columns in each row of `results`.
 <!-- {
   "blockType": "resource",
   "@odata.type": "microsoft.graph.security.huntingQueryResults"
