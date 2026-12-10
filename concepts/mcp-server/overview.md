@@ -94,14 +94,14 @@ You control access in layers:
 1. **Tool selection**: Each client or agent exposes only the tools you enable.
 1. **Confirmation**: The user confirms every write action before it runs.
 
+To register an MCP client and grant it permissions, see [Get started with Microsoft MCP Server for IT Admins](get-started.md).
+
 ### Request missing permissions
 
 An AI application connected to Microsoft MCP Server for IT Admins can use `request_access` in two scenarios:
 
 - **Missing delegated Microsoft Graph permissions:** If a Microsoft Graph call made through the MCP server requires delegated permissions for which consent isn't granted, `request_access` initiates a step-up consent flow. The [user consent settings](/entra/identity/enterprise-apps/configure-user-consent?pivots=portal) for the tenant determine whether the user can grant consent. If they can't, they can request administrator approval when the [admin consent workflow](/entra/identity/enterprise-apps/configure-admin-consent-workflow) is enabled. Otherwise, the consent screen indicates that they can't proceed.
 - **Missing resource access beyond delegated Microsoft Graph permissions:** If the caller lacks access to a resource supported by [Microsoft Entra Dynamic permissions](/entra/id-governance/dynamic-permissions-overview#task-scoped-permission-assignment-based-on-intent), `request_access` can submit an access request for the permissions needed to complete the task. This capability includes supported Microsoft and non-Microsoft resources accessed through other tools or MCP servers. For example, when Azure MCP returns an access-denied response for a supported resource, the tool instructions encourage the AI application to use `request_access`. Dynamic permissions evaluates the request against organizational policies. Submitting a request alone doesn't grant access. After access is delivered, the application can retry the operation through the original tool or MCP server.
-
-To register an MCP client and grant it permissions, see [Get started with Microsoft MCP Server for IT Admins](get-started.md).
 
 ## Licensing and costs
 
