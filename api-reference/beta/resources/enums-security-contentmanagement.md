@@ -29,6 +29,9 @@ Namespace: microsoft.graph.security.contentManagement
 |customDetection|
 |unknownFutureValue|
 |defenderWorkbook|
+|defenderAutomationRule|
+|defenderAutomationPlaybook|
+|defenderAutomationIntegration|
 
 ### repositoryDeploymentFetchStatus values
 
