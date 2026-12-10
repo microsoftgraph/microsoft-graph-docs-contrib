@@ -19,8 +19,8 @@ The schema of one property in the results of running an [advanced hunting query]
 ## Properties
 |Property|Type|Description|
 |:---|:---|:---|
-|name|String|The name of the property.|
-|type|String|The type of the property.|
+|name|String|The column name that appears as a property in a [result row](../resources/security-huntingrowresult.md).|
+|type|String|The data type of the result column.|
 
 ## Relationships
 None.

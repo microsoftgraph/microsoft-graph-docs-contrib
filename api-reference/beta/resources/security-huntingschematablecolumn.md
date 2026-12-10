@@ -14,7 +14,7 @@ Namespace: microsoft.graph.security
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Represents a column in an advanced hunting table. Part of the [huntingSchemaTable](../resources/security-huntingschematable.md) returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) and [getHuntingSchemaTables](../api/security-security-gethuntingschematables.md) functions.
+Represents a column in an advanced hunting table. Appears in the **columns** property of [huntingSchemaTable](../resources/security-huntingschematable.md), returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) and [getHuntingSchemaTables](../api/security-security-gethuntingschematables.md) functions. Also describes output columns in the **outputColumns** property of [huntingSchemaBuiltInFunction](../resources/security-huntingschemabuiltinfunction.md) and [huntingSchemaSavedFunction](../resources/security-huntingschemasavedfunction.md).
 
 ## Properties
 

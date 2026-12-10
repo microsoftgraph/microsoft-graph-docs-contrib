@@ -27,7 +27,7 @@ None.
 None.
 
 ## JSON representation
-The following JSON representation shows the resource type.
+The following JSON representation shows the open type. The properties in an actual response correspond to column names in the [result schema](../resources/security-huntingqueryresults.md).
 <!-- {
   "blockType": "resource",
   "@odata.type": "microsoft.graph.security.huntingRowResult",
