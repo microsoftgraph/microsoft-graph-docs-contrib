@@ -5,7 +5,7 @@ author: Licantrop0
 ms.author: lucaspol
 ms.subservice: ent-mcp-server
 ms.topic: how-to
-ms.date: 11/17/2026
+ms.date: 12/09/2026
 ms.custom: msecd-doc-authoring-106
 
 #customer intent: As a developer or an IT administrator, I want to integrate Microsoft MCP Server for IT Admins into my Microsoft Foundry agent so that I can query Microsoft Entra data with natural language.
@@ -26,7 +26,7 @@ ms.custom: msecd-doc-authoring-106
   - **Application (client) ID**. Note this value for use during setup.
   - A **Web** redirect URI (confidential client), which you add in a later step.
   - **Client secret**. Go to **Certificates & secrets** > **Client secrets** and create a new secret. Copy the secret **value** for use during setup.
-  - The three [required Microsoft Graph delegated permissions](get-started.md#required-permissions) and the Graph permissions for your scenarios, with admin consent.
+  - The two [required Microsoft Graph delegated permissions](get-started.md#required-permissions) and the Graph permissions for your scenarios, with admin consent.
 - A Microsoft Foundry project with at least one agent configured.
 
 ## Connect the MCP server as a tool in Microsoft Foundry
@@ -53,7 +53,7 @@ Use the custom OAuth provider option to connect your app registration to the Mic
    | **Client ID** | The application (client) ID from your app registration. |
    | **Client Secret** | The client secret value from your app registration. |
    | **Token URL**, **Auth URL**, and **Refresh URL** | These fields are prepopulated. Replace `organizations` with your tenant ID if your Microsoft Foundry project and app registration are in different tenants. Otherwise, leave `organizations` as the default value. |
-   | **Scopes** | Prepopulated with `offline_access` and the three [required permissions](get-started.md#required-permissions) as `https://mcp.svc.cloud.microsoft/admin/` scopes. Leave it unchanged. |
+   | **Scopes** | Prepopulated with `offline_access` and the two [required permissions](get-started.md#required-permissions) as `https://mcp.svc.cloud.microsoft/admin/` scopes. Leave it unchanged. |
 
    :::image type="content" source="../images/mcp-server/foundry-connect-it-admins-tool.png" alt-text="Screenshot of the Connect the Microsoft MCP Server for IT Admins tool dialog with the Custom OAuth provider selected and the endpoint, URLs, and scopes prepopulated." border="true":::
 

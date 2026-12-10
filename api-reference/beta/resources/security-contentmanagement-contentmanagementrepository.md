@@ -35,7 +35,7 @@ Inherits from [microsoft.graph.entity](../resources/entity.md).
 
 |Property|Type|Description|
 |:---|:---|:---|
-|contentTypes|[microsoft.graph.security.contentManagement.repositoryContentType](../resources/enums-security-contentmanagement.md#repositorycontenttype-values) collection|Content kinds this repository is configured to deploy. The possible values are: `customDetection`, `unknownFutureValue`, `defenderWorkbook`. Use the `Prefer: include-unknown-enum-members` request header to get `defenderWorkbook`.|
+|contentTypes|[microsoft.graph.security.contentManagement.repositoryContentType](../resources/enums-security-contentmanagement.md#repositorycontenttype-values) collection|Content kinds this repository is configured to deploy. The possible values are: `customDetection`, `unknownFutureValue`, `defenderWorkbook`, `defenderAutomationRule`, `defenderAutomationPlaybook`, `defenderAutomationIntegration`. Use the `Prefer: include-unknown-enum-members` request header to get the following value or values in this evolvable enum: `defenderWorkbook`, `defenderAutomationRule`, `defenderAutomationPlaybook`, `defenderAutomationIntegration`.|
 |deploymentIdentity|[microsoft.graph.security.contentManagement.deploymentIdentity](../resources/security-contentmanagement-deploymentidentity.md)|Bring-your-own deployment identity used for deployment. Optional; when omitted the platform-managed identity path is used. Provide a service principal or a managed identity. Immutable after connecting.|
 |deploymentScope|[microsoft.graph.security.contentManagement.deploymentScope](../resources/security-contentmanagement-deploymentscope.md)|Optional Azure deployment scope, immutable after connecting the repository.|
 |description|String|Optional description of the connection.|

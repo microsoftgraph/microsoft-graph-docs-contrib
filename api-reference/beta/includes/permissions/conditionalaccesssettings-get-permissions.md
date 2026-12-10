@@ -9,3 +9,4 @@ ms.localizationpriority: medium
 |Delegated (work or school account)|Policy.Read.ConditionalAccess|Not available.|
 |Delegated (personal Microsoft account)|Not supported.|Not supported.|
 |Application|Policy.Read.ConditionalAccess|Not available.|
+
