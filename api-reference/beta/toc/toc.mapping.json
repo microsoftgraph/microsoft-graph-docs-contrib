@@ -2975,6 +2975,7 @@
             "security",
             "microsoft.graph.security.huntingQueryResults",
             "microsoft.graph.security.huntingRowResult",
+            "microsoft.graph.security.huntingSavedFunction",
             "microsoft.graph.security.singlePropertySchema"
           ]
         },
