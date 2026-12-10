@@ -22,6 +22,7 @@ The following authentication methods are derived from the **authenticationMethod
 + [fido2AuthenticationMethodConfiguration](fido2authenticationmethodconfiguration.md)
 + [hardwareOathAuthenticationMethodConfiguration](hardwareoathauthenticationmethodconfiguration.md)
 + [microsoftAuthenticatorAuthenticationMethodConfiguration](microsoftauthenticatorauthenticationmethodconfiguration.md)
++ [passwordAuthenticationMethodConfiguration](../resources/passwordauthenticationmethodconfiguration.md)
 + [smsAuthenticationMethodConfiguration](smsauthenticationmethodconfiguration.md)
 + [softwareOathAuthenticationMethodConfiguration](softwareoathauthenticationmethodconfiguration.md)
 + [temporaryAccessPassAuthenticationMethodConfiguration](temporaryaccesspassauthenticationmethodconfiguration.md)

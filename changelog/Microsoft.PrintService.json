@@ -3,6 +3,58 @@
     {
       "ChangeList": [
         {
+          "Id": "1057ecbd-0d6a-4166-b449-686adad9df02",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Added the [List jobs](https://learn.microsoft.com/en-us/graph/api/pullPrintPrinter-list-jobs?view=graph-rest-beta) method to the [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullPrintPrinter?view=graph-rest-beta) resource.",
+          "Target": "pullPrintPrinter"
+        },
+        {
+          "Id": "1057ecbd-0d6a-4166-b449-686adad9df02",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Change",
+          "Description": "Added the `/print/pullPrintPrinters/{pullPrintPrinterId}/jobs/{printJobId}` endpoint to the [Get printJob](https://learn.microsoft.com/en-us/graph/api/printjob-get?view=graph-rest-beta) method to retrieve a job submitted to a [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullPrintPrinter?view=graph-rest-beta).",
+          "Target": "printJob"
+        }
+      ],
+      "Id": "1057ecbd-0d6a-4166-b449-686adad9df02",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-23T20:37:44.5665750Z",
+      "WorkloadArea": "Device and app management",
+      "SubArea": "Cloud printing"
+    },
+    {
+      "ChangeList": [
+        {
+          "Id": "6b20ca7b-3ed2-4c0b-bd7a-12f24e28788e",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Added the [List jobs](https://learn.microsoft.com/en-us/graph/api/pullPrintPrinter-list-jobs?view=graph-rest-1.0) method to the [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullPrintPrinter?view=graph-rest-1.0) resource.",
+          "Target": "pullPrintPrinter"
+        },
+        {
+          "Id": "6b20ca7b-3ed2-4c0b-bd7a-12f24e28788e",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Change",
+          "Description": "Added the `/print/pullPrintPrinters/{pullPrintPrinterId}/jobs/{printJobId}` endpoint to the [Get printJob](https://learn.microsoft.com/en-us/graph/api/printjob-get?view=graph-rest-1.0) method to retrieve a job submitted to a [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullPrintPrinter?view=graph-rest-1.0).",
+          "Target": "printJob"
+        }
+      ],
+      "Id": "6b20ca7b-3ed2-4c0b-bd7a-12f24e28788e",
+      "Cloud": "Prod",
+      "Version": "v1.0",
+      "CreatedDateTime": "2026-11-23T20:37:44.5665750Z",
+      "WorkloadArea": "Device and app management",
+      "SubArea": "Cloud printing"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "5c510d6a-e680-413b-a6aa-4ca03b34060c",
           "ApiChange": "Enumeration",
           "ChangedApiName": "printJobReleaseMethods",
