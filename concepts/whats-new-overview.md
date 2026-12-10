@@ -50,6 +50,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 - Updated the [archive mailbox documentation](/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
 
+### Security | Content management
+
+- Added the `defenderAutomationRule`, `defenderAutomationPlaybook`, and `defenderAutomationIntegration` members to the **repositoryContentType** enumeration. Use them in the **contentTypes** property of [contentManagementRepository](/graph/api/resources/security-contentmanagement-contentmanagementrepository?view=graph-rest-beta&preserve-view=true) to deploy Defender automation content as code.
+
 ### Teamwork and communications | Messaging
 
 - Removed the **hasReplies** property of the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource in favor of the **@microsoft.graph.hasReplies** instance annotation. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.
