@@ -37,7 +37,7 @@ Inherits from [entity](../resources/entity.md).
 |Property|Type|Description|
 |:---|:---|:---|
 | description | String | The description of the community. The maximum length is 1,024 characters. |
-| displayName | String | The name of the community. The maximum length is 255 characters. |
+| displayName | String | The name of the community. The maximum length is 255 characters. For more information about community naming requirements, see [Viva Engage and Microsoft 365 Groups](/viva/engage/engage-microsoft-365-groups#email-and-microsoft-365-connected-groups). |
 | groupId | String | The ID of the [Microsoft 365 group](../resources/group.md) that manages the membership of this community. |
 | id | String | The unique identifier of the community. Read-only. Inherited from [entity](../resources/entity.md). |
 | privacy | [communityPrivacy](../resources/community.md#communityprivacy-values) | Defines the privacy level of the community. The possible values are: `public`, `private`, `unknownFutureValue`. |
