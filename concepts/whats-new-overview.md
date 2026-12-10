@@ -91,6 +91,7 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 ### Device and app management | Cloud printing
 
+- Added change notifications support for print jobs on a [pullPrintPrinter](/graph/api/resources/pullprintprinter). Subscribe to `print/pullPrintPrinters/{id}/jobs` to get notified when a print job is submitted to the pull print printer and is held for release. For more information, see [Subscribe to change notifications from cloud printing APIs](/graph/universal-print-webhook-notifications).
 - Added the [pullPrintPrinter](/graph/api/resources/pullprintprinter) resource type and related methods to create and manage virtual printers. Users can submit print jobs to a pull print printer and release them at a member printer.
 - Added support for secure release of print jobs. Set **holdJobsForSecureRelease** on a [printerShare](/graph/api/resources/printershare) to hold submitted jobs, then use [release](/graph/api/printjob-release) to release a job at a printer.
 
