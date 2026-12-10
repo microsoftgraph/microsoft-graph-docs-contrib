@@ -36,6 +36,7 @@ The authentication method policies APIs are used to manage policy settings. For 
 |[hardwareOathAuthenticationMethodConfiguration](hardwareoathauthenticationmethodconfiguration.md)| Define users who can use hardware OATH tokens to sign in to Microsoft Entra ID.|
 |[hardwareOathAuthenticationMethodDevice](hardwareoathtokenauthenticationmethoddevice.md)| Manage the inventory of  hardware OATH tokens, e.g. create, delete and get tokens.|
 |[microsoftauthenticatorauthenticationmethodconfiguration](microsoftauthenticatorauthenticationmethodconfiguration.md)|Define users who can use Microsoft Authenticator on the Microsoft Entra tenant.|
+|[passwordAuthenticationMethodConfiguration](../resources/passwordauthenticationmethodconfiguration.md) (preview)|Control whether users registered only for passwordless authentication methods can change their password through My Sign-ins. The setting applies tenant-wide and is supported in workforce tenants only.|
 |[smsAuthenticationMethodConfiguration](smsAuthenticationMethodConfiguration.md)| Define users who can use Text Message on the Microsoft Entra tenant.|
 |[softwareOathAuthenticationMethodConfiguration](softwareOathAuthenticationMethodConfiguration.md)|Define users who can use a third-party software OATH authentication method.|
 |[temporaryaccesspassauthenticationmethodconfiguration](temporaryaccesspassauthenticationmethodconfiguration.md)|Define users who can use Temporary Access Pass to sign in to Microsoft Entra ID.|

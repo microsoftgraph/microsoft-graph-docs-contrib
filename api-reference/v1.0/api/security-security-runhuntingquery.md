@@ -48,7 +48,7 @@ POST /security/runHuntingQuery
 
 ## Request body
 
-In the request body, provide a JSON object with the `Query` property, and optionally include the `Timespan` and `workspaceId` properties.
+In the request body, provide **Query** and optionally **Timespan**. You can also specify **workspaceId** in the [global service](/graph/deployments). Omit **workspaceId** when you call this API in a [national cloud](/graph/deployments).
 
 | Parameter    | Type            | Description                                                                                                                      | Example                                                            |
 |:-------------|:----------------|:---------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------|

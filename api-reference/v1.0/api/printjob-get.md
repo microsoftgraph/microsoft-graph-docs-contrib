@@ -18,12 +18,24 @@ Retrieve the properties and relationships of a print job.
 ## Permissions
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-> **Note:** For an app with delegated permissions to cancel other users' jobs, the signed-in user must be a member of the Printer Administrator role.
-
-For an app with application permissions to retrieve users' jobs, the app needs a permission that grants [Get printer](printer-get.md) access along with one of the application permissions described in the [Permissions](#permissions) table.
+The following permissions apply to all endpoints to get a print job by ID. Additional permission requirements apply based on the resource from which you get the print job.
 
 <!-- { "blockType": "permissions", "name": "printjob_get" } -->
 [!INCLUDE [permissions-table](../includes/permissions/printjob-get-permissions.md)]
+
+**For a printer:**
+
+When you get a job by ID from a printer with application permissions, the app also needs a permission that grants [Get printer](printer-get.md) access, along with one of the application permissions in the previous table.
+
+**For a printer share:**
+
+You can't get a job from a printer share using application permissions. Delegated access also requires `PrinterShare.ReadBasic.All`, `PrinterShare.Read.All`, or `PrinterShare.ReadWrite.All`.
+
+**For a pull print printer:**
+
+For delegated access, the following role requirement applies.
+
+[!INCLUDE [rbac-universal-print-admin](../includes/rbac-for-apis/rbac-universal-print-apis-admin.md)]
 
 ## HTTP request
 
@@ -39,8 +51,16 @@ To get a job from a printer share:
 GET /print/shares/{id}/jobs/{id}
 ```
 
+To get a job from a pull print printer:
+<!-- { "blockType": "ignored" } -->
+```http
+GET /print/pullPrintPrinters/{pullPrintPrinterId}/jobs/{printJobId}
+```
+
 ## Optional query parameters
 This method supports some of the OData query parameters to help customize the response. For general information, see [OData query parameters](/graph/query-parameters).
+
+For a pull print printer, this method supports `$select` and `$expand`. For `$expand`, only the **documents** relationship is supported.
 
 ## Request headers
 |Name|Description|
@@ -311,5 +331,56 @@ Content-Type: application/json
       "size": 276604
     }
   ]
+}
+```
+
+### Example 4: Get a print job from a pull print printer
+
+The following example shows how to get a print job that's submitted to a pull print printer.
+
+#### Request
+The following example shows a request.
+<!-- {
+  "blockType": "request",
+  "name": "get_pullprintprinter_job"
+}
+-->
+```http
+GET https://graph.microsoft.com/v1.0/print/pullPrintPrinters/15037699-acf2-2dbb-b20c-897053051345/jobs/5182
+```
+
+#### Response
+
+The following example shows the response.
+>**Note:** The response object shown here might be shortened for readability.
+<!-- {
+  "blockType": "response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.printJob"
+}
+-->
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#print/pullPrintPrinters('15037699-acf2-2dbb-b20c-897053051345')/jobs/$entity",
+  "id": "5182",
+  "createdDateTime": "2026-11-19T00:00:00.0000000Z",
+  "createdBy": {
+    "id": "87d349ed-44d7-43e1-9a83-5f2406dee5bd",
+    "displayName": "John Smith",
+    "userPrincipalName": "john.smith@contoso.com"
+  },
+  "status": {
+    "state": "paused",
+    "description": "The job is held until it's released at a printer.",
+    "details": ["releaseWait"],
+    "isAcquiredByPrinter": false
+  },
+  "configuration": {},
+  "redirectedTo": null,
+  "redirectedFrom": null,
+  "isFetchable": false
 }
 ```

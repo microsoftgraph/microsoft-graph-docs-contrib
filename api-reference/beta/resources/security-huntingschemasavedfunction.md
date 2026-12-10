@@ -14,7 +14,7 @@ Namespace: microsoft.graph.security
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Represents a custom function created by a user in advanced hunting. Custom functions allow users to save reusable query logic that can be invoked in other queries. Includes both shared functions accessible to all tenant users and personal functions visible only to their creator. Part of the [huntingSchemaFunctions](../resources/security-huntingschemafunctions.md) returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) function.
+Represents a custom function created by a user in advanced hunting. Custom functions allow users to save reusable query logic that can be invoked in other queries. Delegated access includes tenant-shared functions and personal functions visible to their creator; application-only access includes tenant-shared functions, not private user functions. Appears in the **savedFunctions** property of [huntingSchemaFunctions](../resources/security-huntingschemafunctions.md), returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) function.
 
 ## Properties
 
