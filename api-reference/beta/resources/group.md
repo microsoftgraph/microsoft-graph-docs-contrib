@@ -47,6 +47,7 @@ This resource supports:
 | [List owners](../api/group-list-owners.md) | [directoryObject](directoryobject.md) collection | Get the owners of the group from the **owners** navigation property. |
 | [Add owner](../api/group-post-owners.md) | [directoryObject](directoryobject.md) | Add a new owner for the group by posting to the **owners** navigation property (supported for security groups and Microsoft 365 groups only). |
 | [Remove owner](../api/group-delete-owners.md) | None | Remove an owner from a Microsoft 365 group or a security group through the **owners** navigation property. |
+| [List sponsorOf](../api/group-list-sponsorof.md) | [directoryObject](../resources/directoryobject.md) collection | Get the directory objects that a [group](../resources/group.md) directly sponsors. |
 | [List memberships](../api/group-list-memberof.md) | [directoryObject](directoryobject.md) collection | Get the groups, admin roles, and and administrative units that this group is a direct member of from the memberOf navigation property. |
 | [List transitive members](../api/group-list-transitivemembers.md) | [directoryObject](directoryobject.md) collection | Get the users, groups, devices, and service principals that are members, including nested members of this group. |
 | [List transitive memberships](../api/group-list-transitivememberof.md) | [directoryObject](directoryobject.md) collection | List the groups and administrative units that this group is a member of. This operation is transitive and includes the groups that this group is a nested member of. |
@@ -246,6 +247,7 @@ name. |
 | rejectedSenders | [directoryObject](directoryobject.md) collection | The list of users or groups not allowed to create posts or calendar events in this group. Nullable |
 | settings | [directorySetting](directorysetting.md) collection | Settings that can govern this group's behavior, like whether members can invite guest users to the group. Nullable. |
 | sites | [site](site.md) collection | The list of SharePoint sites in this group. Access the default site with /sites/root. |
+| sponsorOf | [directoryObject](../resources/directoryobject.md) collection | The directory objects that the group directly sponsors. Can include applications, service principals, users, and their derived types. Doesn't include objects sponsored separately by group members. Read-only. |
 | team | [channel](channel.md) collection | The team associated with this group. |
 | threads | [conversationThread](conversationthread.md) collection | The group's conversation threads. Nullable. |
 | transitiveMemberOf | [directoryObject](directoryobject.md) collection | The groups a group is a member of, either directly or through nested membership. Nullable. |
