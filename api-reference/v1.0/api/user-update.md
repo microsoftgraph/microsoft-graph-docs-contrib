@@ -1,6 +1,6 @@
 ---
-title: "Update user"
-description: "Update the properties of a user object."
+title: "Update user (Microsoft Entra ID)"
+description: "Update a Microsoft Entra user's properties, including their cloud password, profile details, and account settings, by using Microsoft Graph."
 author: "yyuank"
 ms.reviewer: "iamut"
 ms.localizationpriority: high
@@ -9,7 +9,7 @@ doc_type: apiPageType
 ms.date: 01/10/2025
 ---
 
-# Update user
+# Update user (Microsoft Entra ID)
 
 Namespace: microsoft.graph
 
