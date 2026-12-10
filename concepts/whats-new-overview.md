@@ -42,6 +42,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs?view=graph-rest-beta&preserve-view=true) and [Get printJob](/graph/api/printjob-get?view=graph-rest-beta&preserve-view=true) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter?view=graph-rest-beta&preserve-view=true) and held until they're released at a member printer.
 
+### Groups
+
+- Added guidance that **disableNesting** can be set only when you [create a security group](/graph/api/group-post-groups?view=graph-rest-beta&preserve-view=true). Apps setting this property also need the `Group-NestingSupport.ReadWrite.All` permission.
+
 ### Identity and access | Identity and sign-in
 
 - Added public-preview documentation for the existing [passwordAuthenticationMethodConfiguration](/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta&preserve-view=true) resource and related methods. Administrators in workforce tenants can read and update a tenant-wide setting that, when enabled, allows users registered only for passwordless authentication methods to change their password through My Sign-ins.
