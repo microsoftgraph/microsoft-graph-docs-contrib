@@ -3,6 +3,32 @@
     {
       "ChangeList": [
         {
+          "Id": "99e420e4-c0fb-4ce6-8576-812ae7633962",
+          "ApiChange": "Resource",
+          "ChangedApiName": "passwordAuthenticationMethodConfiguration",
+          "ChangeType": "Addition",
+          "Description": "Exposed the existing [passwordAuthenticationMethodConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta) resource for public preview. Use its GET and PATCH operations to read and update tenant-wide password authentication settings.",
+          "Target": "passwordAuthenticationMethodConfiguration"
+        },
+        {
+          "Id": "99e420e4-c0fb-4ce6-8576-812ae7633962",
+          "ApiChange": "Property",
+          "ChangedApiName": "allowPasswordChangeAfterSecureSignIn",
+          "ChangeType": "Addition",
+          "Description": "Exposed the existing **allowPasswordChangeAfterSecureSignIn** property on the [passwordAuthenticationMethodConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta) resource for public preview. When enabled, users registered only for passwordless authentication methods can change their password through My Sign-ins. The setting applies tenant-wide, defaults to false, and is supported in workforce tenants only.",
+          "Target": "passwordAuthenticationMethodConfiguration"
+        }
+      ],
+      "Id": "99e420e4-c0fb-4ce6-8576-812ae7633962",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-23T00:00:00.0000000Z",
+      "WorkloadArea": "Identity and access",
+      "SubArea": "Identity and sign-in"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "d656018f-dc64-4d27-b611-42eba6663dd9",
           "ApiChange": "ComplexType",
           "ChangedApiName": "telecomProviderSettings",

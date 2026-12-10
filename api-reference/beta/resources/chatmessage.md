@@ -101,6 +101,14 @@ The [targetedChatMessage](targetedchatmessage.md) resource is a specialized type
 |summary|string| Summary text of the chat message that could be used for push notifications and summary views or fall back views. Only applies to channel chat messages, not chat messages in a chat. |
 |webUrl|string|Read-only. Link to the message in Microsoft Teams.|
 
+### Instance attributes
+
+Instance attributes are properties with special behaviors. These properties are temporary and either define behavior the service should perform or provide short-term property values.
+
+| Property name | Type | Description |
+|:--------------|:-----|:------------|
+| @microsoft.graph.hasReplies | Boolean | Read-only. Indicates whether the message is known to have replies. Returns `true` or `false` when reply existence is known and is omitted when unknown. The annotation can be returned for messages in chats and channels, including replies, and in rich change notifications. Known values are returned automatically; the `Prefer: odata.include-annotations` header and expansion of the **replies** relationship aren't required. The annotation doesn't support `$select`, `$filter`, `$orderby`, or `$search`. |
+
 ## Relationships
 
 | Relationship   | Type    | Description |
@@ -115,6 +123,7 @@ The following JSON representation shows the resource type.
 <!-- {
   "blockType": "resource",
   "optionalProperties": [
+    "@microsoft.graph.hasReplies",
     "replyToId",
     "lastEditedDateTime",
     "deletedDateTime",
@@ -134,6 +143,7 @@ The following JSON representation shows the resource type.
 
 ```json
 {
+  "@microsoft.graph.hasReplies": "Boolean",
   "attachments": [{"@odata.type": "microsoft.graph.chatMessageAttachment"}],
   "body": {"@odata.type": "microsoft.graph.chatMessageBody"},
   "channelIdentity": {"@odata.type": "microsoft.graph.channelIdentity"},
