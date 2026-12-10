@@ -1,16 +1,20 @@
 ---
 title: "Get delegationSettings"
+toc.title: "Get delegationSettings (deprecated)"
+ROBOTS: NOINDEX
 description: "Read the properties and relationships of a delegationSettings object."
 author: "garchiro7"
-ms.date: 02/01/2025
+ms.date: 12/04/2026
 ms.localizationpriority: medium
 ms.subservice: "cloud-communications"
 doc_type: apiPageType
 ---
 
-# Get delegationSettings
+# Get delegationSettings (deprecated)
 
 Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 

@@ -3886,7 +3886,7 @@
               ]
             },
             {
-              "name": "Call delegation",
+              "name": "Call delegation (deprecated)",
               "overview": "../../resources/calldelegation-api-overview.md",
               "resources": [
                 "callSettings",
