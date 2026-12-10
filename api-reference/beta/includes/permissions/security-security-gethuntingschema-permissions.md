@@ -9,3 +9,4 @@ ms.localizationpriority: medium
 |Delegated (work or school account)|ThreatHunting.Read.All|Not available.|
 |Delegated (personal Microsoft account)|Not supported.|Not supported.|
 |Application|ThreatHunting.Read.All|Not available.|
+
