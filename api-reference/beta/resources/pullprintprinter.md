@@ -30,6 +30,8 @@ Inherits from [printerBase](../resources/printerbase.md).
 |[Remove printer](../api/pullprintprinter-delete-printers.md)|None|Remove a [printer](../resources/printer.md) from the **printers** relationship of a [pullPrintPrinter](../resources/pullprintprinter.md). This operation removes only the membership; it doesn't delete the **printer** or the **pullPrintPrinter**.|
 |[Restore factory defaults](../api/pullprintprinter-restorefactorydefaults.md)|None|Restore the default settings of a [pullPrintPrinter](../resources/pullprintprinter.md) to the values specified by the manufacturer.|
 |[Member suggestions](../api/pullprintprinter-membersuggestions.md)|[printer](../resources/printer.md) collection|Get a list of [printer](../resources/printer.md) objects that are eligible candidates to become member printers of a [pullPrintPrinter](../resources/pullprintprinter.md).|
+|[List jobs](../api/pullprintprinter-list-jobs.md)|[printJob](../resources/printjob.md) collection|Get a list of the [print jobs](../resources/printjob.md) that are queued for a [pullPrintPrinter](../resources/pullprintprinter.md).|
+|[Get job](../api/printjob-get.md)|[printJob](../resources/printjob.md)|Read the properties and relationships of a [print job](../resources/printjob.md) that's submitted to a [pullPrintPrinter](../resources/pullprintprinter.md).|
 
 ## Properties
 |Property|Type|Description|

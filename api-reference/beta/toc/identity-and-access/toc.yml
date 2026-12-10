@@ -2508,6 +2508,14 @@ items:
         href: ../../api/microsoftauthenticatorauthenticationmethodconfiguration-update.md
       - name: Delete
         href: ../../api/microsoftauthenticatorauthenticationmethodconfiguration-delete.md
+    - name: Password authentication method configuration
+      items:
+      - name: Password authentication method configuration
+        href: ../../resources/passwordauthenticationmethodconfiguration.md
+      - name: Get
+        href: ../../api/passwordauthenticationmethodconfiguration-get.md
+      - name: Update
+        href: ../../api/passwordauthenticationmethodconfiguration-update.md
     - name: QR Code authentication
       items:
       - name: QR Code authentication
