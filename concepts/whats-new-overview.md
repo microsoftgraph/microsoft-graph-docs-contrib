@@ -32,6 +32,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/graph/api/security-security-runhuntingquery) is available only in the global service. This guidance also applies to the [beta action](/graph/api/security-security-runhuntingquery?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
 
+### Teamwork and communications | Messaging
+
+- Added private-channel support to the [add teamsApp](/graph/api/channel-post-enabledapps) and [remove teamsApp](/graph/api/channel-delete-enabledapps) operations.
+
 ## December 2026: New in preview only
 
 ### Applications
