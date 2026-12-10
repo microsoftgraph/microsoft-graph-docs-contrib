@@ -5,7 +5,7 @@ author: Licantrop0
 ms.author: lucaspol
 ms.subservice: ent-mcp-server
 ms.topic: how-to
-ms.date: 11/17/2026
+ms.date: 12/09/2026
 
 #customer intent: As an IT administrator or developer, I want to see example prompts that show me how to query and manage my tenant's identity, security, and device data with natural language through Microsoft MCP Server for IT Admins.
 ---
@@ -20,7 +20,7 @@ Microsoft MCP Server for IT Admins translates natural language questions and req
 ## Prerequisites
 
 - Complete the setup in [Get started with Microsoft MCP Server for IT Admins](get-started.md).
-- Your MCP client's app registration needs the three [required permissions](get-started.md#required-permissions), plus the Microsoft Graph delegated permissions that each prompt lists, with admin consent.
+- Your MCP client needs the two [required permissions](get-started.md#required-permissions), plus the Microsoft Graph delegated permissions that each prompt lists, with admin consent.
 - The signed-in user needs the Microsoft Entra roles for each operation. The MCP server runs every request with that user's permissions.
 - To show user names and emails in results, such as group members, owners, or role assignees, the app also needs `User.ReadBasic.All` or `User.Read.All`. Without it, Microsoft Graph returns only the object IDs of users.
 

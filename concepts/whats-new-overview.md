@@ -24,6 +24,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs) and [Get printJob](/graph/api/printjob-get) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter) and held until they're released at a member printer.
 
+### Microsoft MCP Server for IT Admins
+
+- Updated the [Microsoft MCP Server for IT Admins](/graph/mcp-server/get-started) setup. The server now requires only the `MCP.Server.Access` and `User.Read` delegated permissions, and `EntitlementMgmt-SubjectAccess.ReadWrite` is no longer needed. MCP clients that support Client ID Metadata Documents (CIMD), such as Claude Code, can connect without an app registration.
+
 ### Security | Advanced hunting
 
 Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/graph/api/security-security-runhuntingquery) is available only in the global service. This guidance also applies to the [beta action](/graph/api/security-security-runhuntingquery?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
