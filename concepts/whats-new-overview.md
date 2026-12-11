@@ -3,7 +3,7 @@ title: "What's new in Microsoft Graph"
 description: "Find out what's new in Microsoft Graph APIs, SDKs, documentation, and other resources."
 author: "lauragra"
 ms.localizationpriority: high
-ms.date: 12/04/2026
+ms.date: 12/11/2026
 ms.topic: whats-new
 ---
 
@@ -41,6 +41,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 ### Applications
 
 - Added **extendRefreshTokenLifetime** property on the [authenticationBehaviors](/graph/api/resources/authenticationbehaviors?view=graph-rest-beta&preserve-view=true) resource to extend or shorten the maximum refresh token lifetime.
+
+### Calendars
+
+- The [List calendars](/graph/api/user-list-calendars?view=graph-rest-beta&preserve-view=true) API can also return all shared calendars.
 
 ### Device and app management | Cloud printing
 
