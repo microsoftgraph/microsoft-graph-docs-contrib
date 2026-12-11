@@ -1,16 +1,20 @@
 ---
 title: "delegationSettings resource type"
+toc.title: "Delegation settings (deprecated)"
+ROBOTS: NOINDEX
 description: "Represents the settings for a delegator or delegate."
 author: "garchiro7"
 ms.localizationpriority: medium
 ms.subservice: "cloud-communications"
 doc_type: resourcePageType
-ms.date: 02/01/2025
+ms.date: 12/04/2026
 ---
 
-# delegationSettings resource type
+# delegationSettings resource type (deprecated)
 
 Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 

@@ -1084,6 +1084,10 @@ items:
       href: ../../api/pullprintprinter-restorefactorydefaults.md
     - name: Member suggestions
       href: ../../api/pullprintprinter-membersuggestions.md
+    - name: List jobs
+      href: ../../api/pullprintprinter-list-jobs.md
+    - name: Get job
+      href: ../../api/printjob-get.md
   - name: Pull print printer create operation
     items:
     - name: Pull print printer create operation

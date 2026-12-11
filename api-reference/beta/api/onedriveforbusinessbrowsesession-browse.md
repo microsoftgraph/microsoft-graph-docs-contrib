@@ -52,7 +52,7 @@ To browse a specific scope, in the request body, supply a JSON representation of
 |browseLocationItemKey|String|The item key of the location that you want to browse. Optional.|
 |browseResourceType|[browsableResourceType](../resources/enums.md#browsableresourcetype-values)|The type of the browsable location. The possible values are: `none`, `site`, `documentLibrary`, `folder`, `unknownFutureValue`. Optional.|
 |filter|String|The search expression. Optional.|
-|optimizedBrowse|Boolean|Indicates whether to use the optimized browse flow to directly retrieve files and folders when the artifact has a single site and single document library. Optional. Returns `409 Conflict` if multiple sites or document libraries exist.|
+|optimizedBrowse|Boolean|Indicates whether to use the optimized browse flow to directly retrieve files and folders when the artifact has a single site and single document library. Optional.|
 |orderBy|[browseQueryOrder](../resources/enums.md#browsequeryorder-values)|Specifies the order in which the response is returned. Optional.|
 
 The following table shows examples of possible formats for the **filter** expression. The filter is supported only on the **name** property.

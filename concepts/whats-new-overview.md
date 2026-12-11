@@ -3,7 +3,7 @@ title: "What's new in Microsoft Graph"
 description: "Find out what's new in Microsoft Graph APIs, SDKs, documentation, and other resources."
 author: "lauragra"
 ms.localizationpriority: high
-ms.date: 11/17/2026
+ms.date: 12/04/2026
 ms.topic: whats-new
 ---
 
@@ -18,7 +18,61 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 > [!IMPORTANT]
 > Features in _preview_ status are subject to change without notice, and might not be promoted to generally available (GA) status. Don't use preview features in production apps.
 
+## December 2026: New and generally available
+
+### Device and app management | Cloud printing
+
+- Use the [List jobs](/graph/api/pullprintprinter-list-jobs) and [Get printJob](/graph/api/printjob-get) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter) and held until they're released at a member printer.
+
+### Microsoft MCP Server for IT Admins
+
+- Updated the [Microsoft MCP Server for IT Admins](/graph/mcp-server/get-started) setup. The server now requires only the `MCP.Server.Access` and `User.Read` delegated permissions, and `EntitlementMgmt-SubjectAccess.ReadWrite` is no longer needed. MCP clients that support Client ID Metadata Documents (CIMD), such as Claude Code, can connect without an app registration.
+
+### Security | Advanced hunting
+
+Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/graph/api/security-security-runhuntingquery) is available only in the global service. This guidance also applies to the [beta action](/graph/api/security-security-runhuntingquery?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
+
+### Teamwork and communications | Messaging
+
+- Added private-channel support to the [add teamsApp](/graph/api/channel-post-enabledapps) and [remove teamsApp](/graph/api/channel-delete-enabledapps) operations.
+
 ## December 2026: New in preview only
+
+### Applications
+
+- Added **extendRefreshTokenLifetime** property on the [authenticationBehaviors](/graph/api/resources/authenticationbehaviors?view=graph-rest-beta&preserve-view=true) resource to extend or shorten the maximum refresh token lifetime.
+
+### Device and app management | Cloud printing
+
+- Use the [List jobs](/graph/api/pullprintprinter-list-jobs?view=graph-rest-beta&preserve-view=true) and [Get printJob](/graph/api/printjob-get?view=graph-rest-beta&preserve-view=true) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter?view=graph-rest-beta&preserve-view=true) and held until they're released at a member printer.
+
+### Groups
+
+- Added guidance that **disableNesting** can be set only when you [create a security group](/graph/api/group-post-groups?view=graph-rest-beta&preserve-view=true). Apps setting this property also need the `Group-NestingSupport.ReadWrite.All` permission.
+
+### Identity and access | Identity and sign-in
+
+- Added public-preview documentation for the existing [passwordAuthenticationMethodConfiguration](/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta&preserve-view=true) resource and related methods. Administrators in workforce tenants can read and update a tenant-wide setting that, when enabled, allows users registered only for passwordless authentication methods to change their password through My Sign-ins.
+
+### Mailbox import and export
+
+- Updated the [archive mailbox documentation](/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
+
+### Security | Advanced hunting
+
+- Added the [huntingSavedFunction](/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta&preserve-view=true) resource type and related methods to list, create, get, update, and delete saved Microsoft Defender XDR hunting functions. Use caller-provided IDs and PATCH upsert for repeatable deployments. Application-only callers can manage shared organizational functions.
+
+### Security | Content management
+
+- Added the `defenderAutomationRule`, `defenderAutomationPlaybook`, and `defenderAutomationIntegration` members to the **repositoryContentType** enumeration. Use them in the **contentTypes** property of [contentManagementRepository](/graph/api/resources/security-contentmanagement-contentmanagementrepository?view=graph-rest-beta&preserve-view=true) to deploy Defender automation content as code.
+
+### Teamwork and communications | Calls and online meetings
+
+- Deprecated the [call delegation APIs](/graph/api/resources/calldelegation-api-overview?view=graph-rest-beta&preserve-view=true). The APIs will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view delegates and delegators. This cmdlet isn't a drop-in replacement for applications that require a Microsoft Graph REST API. Call delegation in Microsoft Teams isn't deprecated.
+
+### Teamwork and communications | Messaging
+
+- Removed the **hasReplies** property of the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource in favor of the **@microsoft.graph.hasReplies** instance annotation. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.
 
 ### Tenants | Tenant governance
 
@@ -28,6 +82,7 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 ### Backup and recovery | Microsoft 365 backup and storage
 
+- Added support for retrieving files and folders directly from a single-site, single-document-library artifact with the [sharePointBrowseSession: browse](/graph/api/sharepointbrowsesession-browse) and [oneDriveForBusinessBrowseSession: browse](/graph/api/onedriveforbusinessbrowsesession-browse) methods. Set **optimizedBrowse** to `true` to skip browsing sites and document libraries.
 - Added support for in-place granular restore when you create [SharePoint](/graph/api/backuprestoreroot-post-sharepointrestoresessions) and [OneDrive for Business](/graph/api/backuprestoreroot-post-onedriveforbusinessrestoresessions) restore sessions. Use the **@microsoft.graph.conflictBehavior** instance annotation to fail, replace, or rename restored items when items with the same name exist.
 - Added request guidance and examples for using **retentionSettings** when you create or update [Exchange](/graph/api/resources/exchangeprotectionpolicy), [OneDrive for Business](/graph/api/resources/onedriveforbusinessprotectionpolicy), and [SharePoint](/graph/api/resources/sharepointprotectionpolicy) protection policies to configure how long backups are retained.
 - Added the **error** property to the [granularRestoreArtifactBase](/graph/api/resources/granularrestoreartifactbase) resource and its derived types. Use this property to get error details when a granular restore operation for an individual artifact fails or completes with an error.
@@ -36,6 +91,7 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 ### Device and app management | Cloud printing
 
+- Added change notifications support for print jobs on a [pullPrintPrinter](/graph/api/resources/pullprintprinter). Subscribe to `print/pullPrintPrinters/{id}/jobs` to get notified when a print job is submitted to the pull print printer and is held for release. For more information, see [Subscribe to change notifications from cloud printing APIs](/graph/universal-print-webhook-notifications).
 - Added the [pullPrintPrinter](/graph/api/resources/pullprintprinter) resource type and related methods to create and manage virtual printers. Users can submit print jobs to a pull print printer and release them at a member printer.
 - Added support for secure release of print jobs. Set **holdJobsForSecureRelease** on a [printerShare](/graph/api/resources/printershare) to hold submitted jobs, then use [release](/graph/api/printjob-release) to release a job at a printer.
 
@@ -120,10 +176,12 @@ Added the **sharingLevel** property to the [calendar](/graph/api/resources/calen
 - Added the **isSingleInstance** property to the [application](/graph/api/resources/application?view=graph-rest-beta&preserve-view=true) resource, inherited by [agentIdentityBlueprint](/graph/api/resources/agentidentityblueprint?view=graph-rest-beta&preserve-view=true). Set it when creating a blueprint to support at most one active agent identity per tenant without an agent identity blueprint principal.
 - Added the **instanceMode** property to the [agentIdentity](/graph/api/resources/agentidentity?view=graph-rest-beta&preserve-view=true) resource and the **instanceMode** enumeration to identify the single-instance or multi-instance topology.
 - Devices now support soft-deletion and restoration. When a device is deleted, it's moved to the [deleted items container](/graph/api/resources/directory?view=graph-rest-beta&preserve-view=true) and can be restored within 30 days. After 30 days, it's permanently deleted.
+- Added the **sponsorOf** relationship to the [group](/graph/api/resources/group?view=graph-rest-beta&preserve-view=true) resource. Use it to discover the directory objects that a group directly sponsors and filter the results by resource type.
 - Added the **isHardDeleteProtectionEnabled** property to the [user](/graph/api/resources/user?view=graph-rest-beta&preserve-view=true) (excluding on-premises synchronized users), [group](/graph/api/resources/group?view=graph-rest-beta&preserve-view=true), [application](/graph/api/resources/application?view=graph-rest-beta&preserve-view=true), and [servicePrincipal](/graph/api/resources/serviceprincipal?view=graph-rest-beta&preserve-view=true) resources. Enable hard deletion protection on existing objects to block permanent deletion for seven days after soft deletion. Once enabled, protection can't be disabled.
 
 ### Identity and access | Governance
 
+- Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration type used by [lifecyclePolicySubjectCompliance](/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance?view=graph-rest-beta&preserve-view=true) in lifecycle policy subject reports. Use the `Prefer: include-unknown-enum-members` request header to retrieve this value.
 - Added the **resourceRoleRiskAnalysisResults** property to the [accessPackageAssignmentRequest](/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-beta&preserve-view=true) resource to read separation of duties (SoD) findings for requested resource roles. Use eligible [caller-specific request views](/graph/api/accesspackageassignmentrequest-filterbycurrentuser?view=graph-rest-beta&preserve-view=true) to retrieve findings, subject to caller authorization and feature availability.
 - Added three predefined tasks to the [Lifecycle Workflows task catalog](/graph/api/resources/identitygovernance-lifecycleworkflows-overview?view=graph-rest-beta&preserve-view=true) to send identity-verification links, request Verified ID presentation, and email verification status to a manager.
 - Added the **Pre-hire identity verification initiation (Preview)** and **New Hire employee onboarding with identity verification (Preview)** Joiner templates to the [Lifecycle Workflows template catalog](/graph/api/resources/identitygovernance-workflowtemplate?view=graph-rest-beta&preserve-view=true).
@@ -149,11 +207,19 @@ Added the **sharingLevel** property to the [calendar](/graph/api/resources/calen
 - [Use the mailbox import and export APIs with archive mailboxes](/graph/work-with-archive-mailboxes). Learn how to discover an archive mailbox, manage its folders, and export and import archive mailbox items by using Microsoft Graph.
 - [Use mail APIs with Exchange archive mailboxes](/graph/archive-mailbox-mail-api). Learn how to access Exchange archive folders and messages, follow redirects, create folders, and synchronize changes with Microsoft Graph beta mail APIs.
 
+### Reports | Identity and access reports
+
+- Added the [resourcePolicyEvaluationEvent](/graph/api/resources/resourcepolicyevaluationevent?view=graph-rest-beta&preserve-view=true) resource type and related read-only methods to audit Entra Resource Policy evaluations for Microsoft Graph requests. Use it to inspect net policy decisions and opt in to per-policy evaluation results for troubleshooting.
+
 ### Security
 
 - Added the **lookback** property to the [ruleSchedule](/graph/api/resources/security-ruleschedule?view=graph-rest-beta&preserve-view=true) resource to control the time window evaluated by each scheduled custom detection rule run.
 - Added the **eventGroupingKind** property to the [alertTemplate](/graph/api/resources/security-alerttemplate?view=graph-rest-beta&preserve-view=true) resource and the **eventGroupingKind** enumeration type. Use `singleAlert` to group matching events from one scheduled execution into a single alert, or `alertPerEvent` to create a separate alert for each matching event.
 - Added the [resourceQuota](/graph/api/resources/resourcequota?view=graph-rest-beta&preserve-view=true) resource type and the **resourceQuotas** property on the [organization](/graph/api/resources/organization?view=graph-rest-beta&preserve-view=true) resource to let administrators monitor and configure quota allocations for resource types in their Microsoft Entra organization.
+
+### Security | Advanced hunting
+
+- Updated the [getHuntingSchema](/graph/api/security-security-gethuntingschema?view=graph-rest-beta&preserve-view=true) documentation and permission mapping as part of its migration to the dedicated Hunting workload. Continue using the same API to retrieve the tables and functions available to the caller; the request URL and response format are unchanged.
 
 ### Security | Case management
 
@@ -168,10 +234,6 @@ Added the **sharingLevel** property to the [calendar](/graph/api/resources/calen
 ### Security | Data security and compliance
 
 Added the [classificationGradingJobResponse](/graph/api/resources/classificationgradingjobresponse?view=graph-rest-beta&preserve-view=true) resource type and [classificationGradingContentLocation](/graph/api/resources/classificationgradingcontentlocation?view=graph-rest-beta&preserve-view=true) complex type to return matched text and surrounding context through the optional **contextText** property in classification grading results.
-
-### Reports | Identity and access reports
-
-- Added the [resourcePolicyEvaluationEvent](/graph/api/resources/resourcepolicyevaluationevent?view=graph-rest-beta&preserve-view=true) resource type and related read-only methods to audit Entra Resource Policy evaluations for Microsoft Graph requests. Use it to inspect net policy decisions and opt in to per-policy evaluation results for troubleshooting.
 
 ### Teamwork and communications | Calls and online meetings
 

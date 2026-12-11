@@ -12,6 +12,16 @@ ms.date: 01/08/2026
 
 Namespace: microsoft.graph.security
 
+### huntingFunctionType values
+
+|Member|
+|:---|
+|defenderBuiltinFunction|
+|logAnalyticsBuiltinFunction|
+|defenderSavedFunction|
+|logAnalyticsSavedFunction|
+|unknownFutureValue|
+
 ### antispamDirectionality values
 
 |Member|

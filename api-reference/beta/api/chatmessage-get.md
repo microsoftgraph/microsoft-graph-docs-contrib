@@ -179,6 +179,7 @@ Content-type: application/json
     "onBehalfOf": null,
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -278,6 +279,7 @@ Content-type: application/json
     "webUrl": "https://teams.microsoft.com/l/message/19%3A4a95f7d8db4c4e7fae857bcebe0623e6%40thread.tacv2/1614618259349?groupId=fbe2bf47-16c8-47cf-b4a5-4b9b187c508b&tenantId=2432b57b-0abd-43db-aa7b-16eadd115d34&createdTime=1614618259349&parentMessageId=1614618259349",
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -383,6 +385,7 @@ Content-type: application/json
     "webUrl": "https://teams.microsoft.com/l/message/19%3A4a95f7d8db4c4e7fae857bcebe0623e6%40thread.tacv2/1613671348387?groupId=fbe2bf47-16c8-47cf-b4a5-4b9b187c508b&tenantId=2432b57b-0abd-43db-aa7b-16eadd115d34&createdTime=1613671348387&parentMessageId=1612509044972",
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -493,6 +496,7 @@ Content-type: application/json
     "onBehalfOf": null,
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -631,6 +635,7 @@ Content-type: application/json
     "onBehalfOf": null,
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -752,6 +757,7 @@ Content-type: application/json
     "onBehalfOf": null,
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -869,6 +875,7 @@ Content-type: application/json
     "onBehalfOf": null,
     "policyViolation": null,
     "eventDetail": null,
+    "@microsoft.graph.hasReplies": false,
     "from": {
         "application": null,
         "device": null,
@@ -993,6 +1000,7 @@ Content-type: application/json
   "onBehalfOf": null,
   "policyViolation": null,
   "eventDetail": null,
+  "@microsoft.graph.hasReplies": false,
   "from": {
     "application": null,
     "device": null,

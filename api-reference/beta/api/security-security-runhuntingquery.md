@@ -55,7 +55,7 @@ POST /security/runHuntingQuery
 
 ## Request body
 
-In the request body, provide a JSON object for the `query` parameter, and optionally include a `timespan` parameter and a `workspaceId` parameter.
+In the request body, provide **query** and optionally **timespan**. You can also specify **workspaceId** in the [global service](/graph/deployments). Omit **workspaceId** when you call this API in a [national cloud](/graph/deployments).
 
 | Parameter    | Type            | Description                                                                                                                      | Example                                                            |
 |:-------------|:----------------|:---------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------|
@@ -273,7 +273,7 @@ Content-type: application/json
 
 #### Request
 
-The following example specifies a KQL query and targets a specific Log Analytics workspace by passing the optional **workspaceId** parameter.
+The following example targets a specific Log Analytics workspace in the [global service](/graph/deployments) by passing the optional **workspaceId** parameter.
 
 # [HTTP](#tab/http)
 <!-- {
