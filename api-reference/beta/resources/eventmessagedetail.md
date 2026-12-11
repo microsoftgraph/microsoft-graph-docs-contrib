@@ -34,6 +34,7 @@ The following table lists the supported events.
 | [channelSharingUpdatedEventMessageDetail](../resources/channelsharingupdatedeventmessagedetail.md) | A **channel** is shared. |
 | [channelUnsetAsFavoriteByDefaultEventMessageDetail](../resources/channelunsetasfavoritebydefaulteventmessagedetail.md) | A **channel** has been unset as favorite by default. |
 | [chatRenamedEventMessageDetail](../resources/chatrenamedeventmessagedetail.md) | A chat has been renamed. |
+| [chatToChannelMigrationEventMessageDetail](../resources/chattochannelmigrationeventmessagedetail.md) | A chat has been migrated to a channel. |
 | [conversationMemberRoleUpdatedEventMessageDetail](../resources/conversationmemberroleupdatedeventmessagedetail.md) | Role has been updated for a **member**. |
 | [meetingPolicyUpdatedEventMessageDetail](../resources/meetingpolicyupdatedeventmessagedetail.md) | Meeting policy has been updated. |
 | [membersAddedEventMessageDetail](../resources/membersaddedeventmessagedetail.md) | **Members** have been added. |

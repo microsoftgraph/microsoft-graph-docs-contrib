@@ -73,6 +73,7 @@ Represents a chat that is a collection of [chatMessages](chatmessage.md) between
 
 | Property   | Type |Description|
 |:---------------|:--------|:----------|
+| channelMigrationDetails | [chatToChannelMigrationDetails](../resources/chattochannelmigrationdetails.md) | Details about the migration of the chat to a channel, including the destination channel and team, when the migration occurred, and who initiated it. `null` if the chat wasn't migrated. Read-only. Returned by the [Get chat](../api/chat-get.md) and [List chats](../api/chat-list.md) operations. Supports `$select`. Doesn't support `$filter`. |
 | chatType| [chatType](../resources/chat.md#chattype-values) | Specifies the type of chat. The possible values are: `group`, `oneOnOne`, `meeting`, `unknownFutureValue`.|
 | createdBy | [identitySet](../resources/identityset.md) | The user or application that created the chat. Read-only. |
 | createdDateTime| dateTimeOffset|  Date and time at which the chat was created. Read-only.|
@@ -130,6 +131,7 @@ The following JSON representation shows the resource type.
 
 ```json
 {
+  "channelMigrationDetails": {"@odata.type": "microsoft.graph.chatToChannelMigrationDetails"},
   "chatType": "String",
   "createdBy": {"@odata.type": "microsoft.graph.identitySet"},
   "createdDateTime": "String (timestamp)",
@@ -164,5 +166,4 @@ The following JSON representation shows the resource type.
   "tocPath": ""
 }
 -->
-
 

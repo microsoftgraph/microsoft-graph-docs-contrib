@@ -1423,8 +1423,18 @@ items:
     items:
     - name: Chat message body
       href: ../../resources/chatmessagebody.md
+    - name: Chat migration source
+      href: ../../resources/chatmigrationsource.md
+    - name: Chat-to-channel migration details
+      href: ../../resources/chattochannelmigrationdetails.md
+    - name: Chat-to-channel migration event message detail
+      href: ../../resources/chattochannelmigrationeventmessagedetail.md
     - name: Forward to chat result
       href: ../../resources/forwardtochatresult.md
+    - name: Migration details
+      href: ../../resources/migrationdetails.md
+    - name: Migration source
+      href: ../../resources/migrationsource.md
 - name: Shift management
   items:
   - name: Day note

@@ -82,6 +82,9 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 ### Teamwork and communications | Messaging
 
 - Removed the **hasReplies** property of the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource in favor of the **@microsoft.graph.hasReplies** instance annotation. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.
+- Added the **channelMigrationDetails** property to the [chat](/graph/api/resources/chat?view=graph-rest-beta&preserve-view=true) resource. Use it to identify the channel and team that a chat was migrated to, when the migration occurred, and who initiated it.
+- Added the **migrationDetails** property to the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource to identify messages that were copied to a channel when their chat was converted to a channel.
+- Added the [chatToChannelMigrationEventMessageDetail](/graph/api/resources/chattochannelmigrationeventmessagedetail?view=graph-rest-beta&preserve-view=true) resource type to represent the system event messages that record the migration.
 
 ### Tenants | Tenant governance
 
