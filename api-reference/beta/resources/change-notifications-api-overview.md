@@ -30,7 +30,7 @@ In general, subscription operations require read permission to the resource. For
 | :------------------------------------- | :------------------------------------------------------------------------------------ |
 | Delegated - work or school account     | [aiInsights][], [aiInteraction][], [alert][], [callRecording][], [callTranscript][], [channel][], [chat][], [chatMessage][] (preview), [contact][], [conversation][], [conversationMember][], [driveItem][], [event][], [group][], [list][], [message][], [offerShiftRequest][], [openShiftChangeRequest][], [presence][], [shift][], [swapShiftsChangeRequest][], [team][], [timeOffRequest][], [todoTask][], [user][], [baseTask][] (deprecated) |
 | Delegated - personal Microsoft account | [contact][], [driveItem][], [event][], [list][], [message][], [todoTask][], [baseTask][] (deprecated) |
-| Application                            | [aiInsights][], [aiInteraction][], [alert][], [callRecord][], [approvals][], [callRecording][], [callTranscript][], [channel][], [chat][], [chatMessage][], [contact][],  [conversationMember][], [driveItem][], [event][], [group][], [list][], [message][], [offerShiftRequest][], [onlineMeeting][], [openShiftChangeRequest][], [printer][], [printTaskDefinition][], [shift][], [swapShiftsChangeRequest][], [team][], [timeOffRequest][], [user][] |
+| Application                            | [aiInsights][], [aiInteraction][], [alert][], [callRecord][], [approvals][], [callRecording][], [callTranscript][], [channel][], [chat][], [chatMessage][], [contact][],  [conversationMember][], [driveItem][], [event][], [group][], [list][], [message][], [offerShiftRequest][], [onlineMeeting][], [openShiftChangeRequest][], [printer][], [printTaskDefinition][], [pullPrintPrinter][], [shift][], [swapShiftsChangeRequest][], [team][], [timeOffRequest][], [user][] |
 
 ## Related content
 
@@ -62,6 +62,7 @@ In general, subscription operations require read permission to the resource. For
 [presence]: ./presence.md
 [printer]: ./printer.md
 [printTaskDefinition]: ./printtaskdefinition.md
+[pullPrintPrinter]: ./pullprintprinter.md
 [shift]: ./shift.md
 [swapShiftsChangeRequest]: ./swapshiftschangerequest.md
 [team]: ./team.md

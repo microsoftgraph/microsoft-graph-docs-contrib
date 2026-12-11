@@ -61,6 +61,56 @@
     {
       "ChangeList": [
         {
+          "Id": "5d9b516a-aa65-46e7-918d-c374cd114ad5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "entity",
+          "ChangeType": "Addition",
+          "Description": "Added the existing [entity](https://learn.microsoft.com/en-us/graph/api/resources/entity?view=graph-rest-beta) base-type declaration to the advanced hunting workload schema for the [huntingSavedFunction](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta) resource. The existing Microsoft Graph entity resource is unchanged.",
+          "Target": "entity"
+        },
+        {
+          "Id": "5d9b516a-aa65-46e7-918d-c374cd114ad5",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "huntingSavedFunctions",
+          "ChangeType": "Addition",
+          "Description": "Added the **huntingSavedFunctions** relationship to the [security](https://learn.microsoft.com/en-us/graph/api/resources/security?view=graph-rest-beta) resource.",
+          "Target": "security"
+        },
+        {
+          "Id": "5d9b516a-aa65-46e7-918d-c374cd114ad5",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "huntingFunctionType",
+          "ChangeType": "Addition",
+          "Description": "Added the **huntingFunctionType** enumeration type.",
+          "Target": "huntingFunctionType"
+        },
+        {
+          "Id": "5d9b516a-aa65-46e7-918d-c374cd114ad5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "huntingSchemaFunctionParameter",
+          "ChangeType": "Addition",
+          "Description": "Added the existing [huntingSchemaFunctionParameter](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingschemafunctionparameter?view=graph-rest-beta) declaration to the advanced hunting workload schema for the inputParameters property of [huntingSavedFunction](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta). The existing parameter resource is unchanged.",
+          "Target": "huntingSchemaFunctionParameter"
+        },
+        {
+          "Id": "5d9b516a-aa65-46e7-918d-c374cd114ad5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "huntingSavedFunction",
+          "ChangeType": "Addition",
+          "Description": "Added the [huntingSavedFunction](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta) resource and methods to list, create, get, update, and delete saved Microsoft Defender XDR hunting functions.",
+          "Target": "huntingSavedFunction"
+        }
+      ],
+      "Id": "5d9b516a-aa65-46e7-918d-c374cd114ad5",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-06T07:47:21.129982Z",
+      "WorkloadArea": "Security",
+      "SubArea": "Advanced hunting"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "8a54c31b-e184-40d7-9f07-17150b344e07",
           "ApiChange": "Method",
           "ChangedApiName": "getHuntingSchemaTables",

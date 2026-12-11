@@ -3,6 +3,24 @@
     {
       "ChangeList": [
         {
+          "Id": "fdff6993-310d-45cb-a0a9-e640d3182637",
+          "ApiChange": "Member",
+          "ChangedApiName": "warning",
+          "ChangeType": "Addition",
+          "Description": "Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration used by the [lifecyclePolicySubjectCompliance](https://learn.microsoft.com/en-us/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance?view=graph-rest-beta) resource.",
+          "Target": "lifecyclePolicyComplianceStatus"
+        }
+      ],
+      "Id": "fdff6993-310d-45cb-a0a9-e640d3182637",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-30T17:56:52.23231Z",
+      "WorkloadArea": "Identity and access",
+      "SubArea": "Governance"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "61df0a88-0a76-465a-80e5-dbd62f6585f6",
           "ApiChange": "Resource",
           "ChangedApiName": "taskDefinition",
