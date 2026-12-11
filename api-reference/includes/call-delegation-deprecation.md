@@ -1,0 +1,2 @@
+> [!CAUTION]
+> The call delegation APIs in Microsoft Graph beta are deprecated and will stop returning data on December 31, 2026. Don't use these APIs in new applications. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view a user's delegates and delegators. This cmdlet isn't a drop-in replacement for applications that require a Microsoft Graph REST API. This deprecation applies to the Microsoft Graph APIs, not to the call delegation feature in Microsoft Teams.

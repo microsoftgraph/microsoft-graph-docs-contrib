@@ -1,18 +1,23 @@
 ---
-title: "Working with the call delegation APIs in Microsoft Graph (preview)"
+title: "Working with the call delegation APIs in Microsoft Graph (deprecated)"
+ROBOTS: NOINDEX
 description: "Learn how to use the call delegation APIs to streamline communication workflows into custom applications."
 author: "garchiro7"
 ms.localizationpriority: medium
 doc_type: conceptualPageType
 ms.subservice: "cloud-communications"
-ms.date: 02/01/2025
+ms.date: 12/04/2026
 ---
 
-# Working with the call delegation APIs in Microsoft Graph (preview)
+# Working with the call delegation APIs in Microsoft Graph (deprecated)
+
+Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Learn how to use the call delegation APIs to streamline communication workflows into custom applications. These APIs enable querying and managing delegates and delegators to enhance collaborative call scenarios, such as shared line appearances and proxy calling.
+The deprecated call delegation APIs enable querying delegates and delegators in Microsoft Teams. The following reference information is retained for existing applications.
 
 ## Prerequisites
 
@@ -52,17 +57,27 @@ A delegate is a user who is assigned responsibilities by a delegator. Delegates 
 
 | Operation                                          |  Return type                                                 |  Description                              |
 |--------------------------                          |--------------------------------------------------------------|-------------------------------------------|
-| [List all delegates](../api/callsettings-list-delegates.md)  |  [delegationSettings](../resources/delegationsettings.md) collection   | Get a list of all delegates for a user.  |
-| [Get delegate by ID](../api/delegationsettings-get.md)   |  [delegationSettings](../resources/delegationsettings.md)              | Get details about a specific delegate.       |
-| [List all delegators](../api/callsettings-list-delegators.md)|  [delegationSettings](../resources/delegationsettings.md) collection  | Get a list of all delegators for a user. |
-| [Get delegator by ID](../api/delegationsettings-get.md) |  [delegationSettings](../resources/delegationsettings.md)             | Get details about a specific delegator.       |
+| [Get delegate by ID (deprecated)](../api/delegationsettings-get.md) | [delegationSettings](../resources/delegationsettings.md) | Get details about a specific delegate. |
+| [Get delegator by ID (deprecated)](../api/delegationsettings-get.md) | [delegationSettings](../resources/delegationsettings.md) | Get details about a specific delegator. |
+| [List all delegates (deprecated)](../api/callsettings-list-delegates.md) | [delegationSettings](../resources/delegationsettings.md) collection | Get a list of all delegates for a user. |
+| [List all delegators (deprecated)](../api/callsettings-list-delegators.md) | [delegationSettings](../resources/delegationsettings.md) collection | Get a list of all delegators for a user. |
 
-## Next steps
+## Migration guidance
 
-Use the call delegation API in Microsoft Graph to query and manage delegates and delegators in Teams. To learn more:
+Don't build new integrations with these APIs. The APIs stop returning data on December 31, 2026.
 
-- Explore the resources and methods that are most helpful to your scenario.
-- Try the API in the Graph Explorer.
+For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view a user's delegation settings. The **Delegates** and **Delegators** properties expose the corresponding settings:
+
+```powershell
+Get-CsUserCallingSettings -Identity user@contoso.com
+(Get-CsUserCallingSettings -Identity user@contoso.com).Delegates
+(Get-CsUserCallingSettings -Identity user@contoso.com).Delegators
+```
+
+
+This cmdlet is an administrative alternative, not a drop-in replacement for a Microsoft Graph REST API. Follow its documented authentication and permission requirements.
+
+Users can continue to [share a phone line with a delegate in Microsoft Teams](https://support.microsoft.com/office/share-a-phone-line-with-a-delegate-in-microsoft-teams-16307929-a51f-43fc-8323-3b1bf115e5a8).
 
 ## Related content
 

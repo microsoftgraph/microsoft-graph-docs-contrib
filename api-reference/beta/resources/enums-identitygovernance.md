@@ -82,6 +82,7 @@ Namespace: microsoft.graph.identityGovernance
 |compliant|
 |nonCompliant|
 |unknownFutureValue|
+|warning|
 
 ### lifecyclePolicyEnforcementActionState values
 

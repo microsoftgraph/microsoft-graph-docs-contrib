@@ -434,21 +434,21 @@ items:
         href: ../../resources/syntheticmediadetectioninfo.md
       - name: Video metadata
         href: ../../resources/videometadata.md
-  - name: Call delegation
+  - name: Call delegation (deprecated)
     items:
     - name: Overview
       href: ../../resources/calldelegation-api-overview.md
-    - name: Call settings
+    - name: Call settings (deprecated)
       items:
-      - name: Call settings
+      - name: Call settings (deprecated)
         href: ../../resources/callsettings.md
       - name: List delegates
         href: ../../api/callsettings-list-delegates.md
       - name: List delegators
         href: ../../api/callsettings-list-delegators.md
-    - name: Delegation settings
+    - name: Delegation settings (deprecated)
       items:
-      - name: Delegation settings
+      - name: Delegation settings (deprecated)
         href: ../../resources/delegationsettings.md
       - name: Get
         href: ../../api/delegationsettings-get.md
@@ -458,9 +458,9 @@ items:
         href: ../../api/callsettings-list-delegators.md
     - name: Complex types
       items:
-      - name: Delegate allowed actions
+      - name: Delegate allowed actions (deprecated)
         href: ../../resources/delegateallowedactions.md
-      - name: User cloud communication
+      - name: User cloud communication (deprecated)
         href: ../../resources/usercloudcommunication.md
   - name: Call events
     items:

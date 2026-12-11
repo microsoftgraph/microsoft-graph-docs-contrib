@@ -1,16 +1,20 @@
 ---
 title: "delegateAllowedActions resource type"
+toc.title: "Delegate allowed actions (deprecated)"
+ROBOTS: NOINDEX
 description: "Represents the allowed actions for a delegate and delegator."
 author: "garchiro7"
 ms.localizationpriority: medium
 ms.subservice: "cloud-communications"
 doc_type: resourcePageType
-ms.date: 02/01/2025
+ms.date: 12/04/2026
 ---
 
-# delegateAllowedActions resource type
+# delegateAllowedActions resource type (deprecated)
 
 Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
