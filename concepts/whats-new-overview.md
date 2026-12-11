@@ -24,6 +24,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs) and [Get printJob](/graph/api/printjob-get) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter) and held until they're released at a member printer.
 
+### Identity and access | Governance
+
+- Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration used by the [lifecyclePolicySubjectCompliance](/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance) resource to report warning compliance outcomes.
+
 ### Microsoft MCP Server for IT Admins
 
 - Updated the [Microsoft MCP Server for IT Admins](/graph/mcp-server/get-started) setup. The server now requires only the `MCP.Server.Access` and `User.Read` delegated permissions, and `EntitlementMgmt-SubjectAccess.ReadWrite` is no longer needed. MCP clients that support Client ID Metadata Documents (CIMD), such as Claude Code, can connect without an app registration.
