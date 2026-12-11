@@ -61,7 +61,7 @@ You need to set the correct API permissions for your application. Expand **Manag
 
 ### Step 4: Set up a service principal
 
-1. Permission assignments for your app come in two parts - Microsoft Graph-level permissions, which you have already granted, and Purview-level case and role permissions. To do this, you need the object ID of your application. This value is different from the **appId** (named **client ID** in the Microsoft Entra admin center). To retrieve the app object ID, open the Azure portal > in the **Microsoft Entra ID** section > select **Enterprise applications** > search for your application by name and get the **Object ID** associated with your application from the list.
+1. Permission assignments for your app come in two parts - Microsoft Graph-level permissions, which you have already granted, and Purview-level case and role permissions. To do this, you need the object ID of your application's service principal. This value is different from the **appId** (named **client ID** in the Microsoft Entra admin center). To retrieve the service principal object ID, open the Azure portal > in the **Microsoft Entra ID** section > select **Enterprise applications** > search for your application by name > select your application and get the **Object ID** associated with your application from the list.
 
 ![Screenshot of the enterprise applications page.](images/security-ediscovery-appauthsetup-step4_1.png)
 
@@ -81,6 +81,9 @@ You need to set the correct API permissions for your application. Expand **Manag
     New-ServicePrincipal -AppId "0969a7fc-3e17-424f-92a4-54e583b2142a" -ObjectId "a8c1aaec-d18a-47fa-aec5-8651d755223c" -DisplayName "Graph App Auth"
     Get-ServicePrincipal
     ```
+
+    > [!IMPORTANT]
+    > For `-ObjectId`, use the **Object ID** from **Enterprise applications** (the service principal), not the Object ID from **App registrations** or the **Application (client) ID**.
 
 4. Add the Service Principal Object ID to the eDiscoveryManager role by using the [Add-RoleGroupMember](/powershell/module/exchange/add-rolegroupmember) cmdlet and verify by using the [Get-RoleGroupMember](/powershell/module/exchange/get-rolegroupmember) cmdlet.
 
