@@ -14,7 +14,7 @@ Namespace: microsoft.graph.security
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Represents an advanced hunting table accessible to the user. Part of the [huntingSchemaResult](../resources/security-huntingschemaresult.md) returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) function, and returned as a collection by the [getHuntingSchemaTables](../api/security-security-gethuntingschematables.md) function.
+Represents an advanced hunting table accessible to the user. Appears in the **tables** property of [huntingSchemaResult](../resources/security-huntingschemaresult.md), returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) function. The [getHuntingSchemaTables](../api/security-security-gethuntingschematables.md) function returns a collection of the same table type without the function metadata.
 
 ## Properties
 

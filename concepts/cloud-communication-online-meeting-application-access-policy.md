@@ -4,7 +4,7 @@ description: "Use the cloud communications API in Microsoft Graph to configure a
 author: "awang119"
 ms.localizationpriority: medium
 ms.subservice: "cloud-communications"
-ms.date: 11/07/2024
+ms.date: 11/30/2026
 ms.topic: how-to
 ---
 
@@ -90,6 +90,9 @@ Administrators can use ApplicationAccessPolicy cmdlets to control online meeting
 - OnlineMeetingTranscript.Read.All
 - OnlineMeetingRecording.Read.All
 - VirtualEvent.Read.All
+
+> [!NOTE]
+> Application access policies apply only to online meetings and virtual events. They don't apply to [ad hoc calls](/graph/api/resources/adhoccall), which aren't online meetings. An app that's granted the `CallTranscripts.Read.All` or `CallRecordings.Read.All` application permission can read the ad hoc call transcripts and recordings of any user in the tenant, one user per request, regardless of any application access policy assigned to those users. Each request returns only the transcripts or recordings that the user specified in the request started.
 
 For more information about configuring application access policy, see the [PowerShell cmdlet reference for New-ApplicationAccessPolicy](/powershell/module/skype/new-csapplicationaccesspolicy).
 

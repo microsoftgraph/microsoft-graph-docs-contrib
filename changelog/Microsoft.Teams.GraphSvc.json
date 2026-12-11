@@ -3,6 +3,58 @@
     {
       "ChangeList": [
         {
+          "Id": "06f489f9-02ce-49e6-b327-13402ac96a58",
+          "ApiChange": "Method",
+          "ChangedApiName": "teamsApp",
+          "ChangeType": "Change",
+          "Description": "Added support for private channels to the [Add teamsApp](https://learn.microsoft.com/en-us/graph/api/channel-post-enabledapps?view=graph-rest-1.0) operation.",
+          "Target": "teamsApp"
+        },
+        {
+          "Id": "06f489f9-02ce-49e6-b327-13402ac96a58",
+          "ApiChange": "Method",
+          "ChangedApiName": "teamsApp",
+          "ChangeType": "Change",
+          "Description": "Added support for private channels to the [Remove teamsApp](https://learn.microsoft.com/en-us/graph/api/channel-delete-enabledapps?view=graph-rest-1.0) operation.",
+          "Target": "teamsApp"
+        }
+      ],
+      "Id": "06f489f9-02ce-49e6-b327-13402ac96a58",
+      "Cloud": "Prod",
+      "Version": "v1.0",
+      "CreatedDateTime": "2026-12-08T20:31:31.7502678Z",
+      "WorkloadArea": "Teamwork and communications",
+      "SubArea": "Apps"
+    },
+    {
+      "ChangeList": [
+        {
+          "Id": "4a1fd5e3-181c-4e97-a3d5-3aeb84c54ee5",
+          "ApiChange": "Property",
+          "ChangedApiName": "hasReplies",
+          "ChangeType": "Deletion",
+          "Description": "Removed the **hasReplies** property from the [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-beta) resource. Going forward, use the **@microsoft.graph.hasReplies** instance annotation.",
+          "Target": "chatMessage"
+        },
+        {
+          "Id": "4a1fd5e3-181c-4e97-a3d5-3aeb84c54ee5",
+          "ApiChange": "Term",
+          "ChangedApiName": "hasReplies",
+          "ChangeType": "Addition",
+          "Description": "Added the **@microsoft.graph.hasReplies** instance annotation to the [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-beta) resource. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.",
+          "Target": "chatMessage"
+        }
+      ],
+      "Id": "4a1fd5e3-181c-4e97-a3d5-3aeb84c54ee5",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-04T20:30:38.6200951Z",
+      "WorkloadArea": "Teamwork and communications",
+      "SubArea": "Messaging"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "fcfc8f70-b328-44c4-9e71-ce7266bcabd0",
           "ApiChange": "Relationship",
           "ChangedApiName": "tags",

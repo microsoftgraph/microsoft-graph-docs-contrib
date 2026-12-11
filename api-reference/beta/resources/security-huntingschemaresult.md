@@ -1,6 +1,6 @@
 ---
 title: "huntingSchemaResult resource type"
-description: "Contains the advanced hunting schema accessible to the signed-in user, including tables and functions."
+description: "Contains the advanced hunting schema accessible to the caller, including tables and functions."
 author: "nitzanfrogel"
 ms.localizationpriority: medium
 ms.subservice: "security"
@@ -14,14 +14,16 @@ Namespace: microsoft.graph.security
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Contains the advanced hunting schema accessible to the signed-in user, including tables and functions. Returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) function.
+Contains the advanced hunting schema accessible to the caller, including tables and functions. Returned by the [getHuntingSchema](../api/security-security-gethuntingschema.md) function. Delegated results reflect the signed-in user's access; application-only results reflect the tenant's application authorization context.
+
+The **tables** property contains table metadata, and the **functions** property groups built-in and saved function metadata in the same response.
 
 ## Properties
 
 |Property|Type|Description|
 |:---|:---|:---|
-|functions|[microsoft.graph.security.huntingSchemaFunctions](../resources/security-huntingschemafunctions.md)|Object containing the built-in functions and saved functions available to the user.|
-|tables|[microsoft.graph.security.huntingSchemaTable](../resources/security-huntingschematable.md) collection|Collection of advanced hunting tables the user is authorized to query.|
+|functions|[microsoft.graph.security.huntingSchemaFunctions](../resources/security-huntingschemafunctions.md)|Object containing the built-in functions and saved functions available to the caller.|
+|tables|[microsoft.graph.security.huntingSchemaTable](../resources/security-huntingschematable.md) collection|Collection of advanced hunting tables the caller is authorized to query.|
 
 ## Relationships
 

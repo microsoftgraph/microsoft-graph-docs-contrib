@@ -198,7 +198,6 @@ The following example shows how to get detailed usage category reports for indiv
 
 The following example shows a request.
 
-# [HTTP](#tab/http)
 <!-- {
   "blockType": "request",
   "name": "cloudpcreport_retrievecloudpcrecommendationreports_detailed"
@@ -218,44 +217,14 @@ Content-Type: application/json
     "ServicePlanId",
     "ServicePlanName",
     "UsageInsight",
-    "RecommendedPlanId",
-    "RecommendedPlanName"
+    "RecommendedServicePlanId",
+    "RecommendedServicePlanName"
   ],
   "search": "",
   "skip": 0,
   "top": 15
 }
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/cloudpcreport-retrievecloudpcrecommendationreports-detailed-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/cloudpcreport-retrievecloudpcrecommendationreports-detailed-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/cloudpcreport-retrievecloudpcrecommendationreports-detailed-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/cloudpcreport-retrievecloudpcrecommendationreports-detailed-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/cloudpcreport-retrievecloudpcrecommendationreports-detailed-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PowerShell](#tab/powershell)
-[!INCLUDE [sample-code](../includes/snippets/powershell/cloudpcreport-retrievecloudpcrecommendationreports-detailed-powershell-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/cloudpcreport-retrievecloudpcrecommendationreports-detailed-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 
@@ -300,11 +269,11 @@ Content-Type: application/octet-stream
       "PropertyType": "String"
     },
     {
-      "Column": "RecommendedPlanId",
+      "Column": "RecommendedServicePlanId",
       "PropertyType": "String"
     },
     {
-      "Column": "RecommendedPlanName",
+      "Column": "RecommendedServicePlanName",
       "PropertyType": "String"
     }
   ],
