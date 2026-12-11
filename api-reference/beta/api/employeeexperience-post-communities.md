@@ -51,7 +51,7 @@ You can specify the following properties when you create a **community**.
 |Property|Type|Description|
 |:---|:---|:---|
 | description | String | The description of the community. Maximum length is 1024 characters. |
-| displayName | String | The name of the community. Maximum length is 255 characters. |
+| displayName | String | The name of the community. Maximum length is 255 characters. For more information about community naming requirements, see [Viva Engage and Microsoft 365 Groups]([engage-microsoft-365-groups.md#community-naming-requirements-and-microsoft-365-groups](/viva/engage/engage-microsoft-365-groups#email-and-microsoft-365-connected-groups). |
 | privacy | [communityPrivacy](../resources/community.md#communityprivacy-values) | Defines the privacy level of the community. The possible values are: `public`, `private`, `unknownFutureValue`. |
 
 ## Response
