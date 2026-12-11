@@ -68,6 +68,7 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 ### Security | Advanced hunting
 
+- Clarified how to pass optional parameters to [getRunHuntingQuery](/graph/api/security-security-getrunhuntingquery?view=graph-rest-beta&preserve-view=true) and interpret the rows and column metadata in [huntingQueryResults](/graph/api/resources/security-huntingqueryresults?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
 - Added the [huntingSavedFunction](/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta&preserve-view=true) resource type and related methods to list, create, get, update, and delete saved Microsoft Defender XDR hunting functions. Use caller-provided IDs and PATCH upsert for repeatable deployments. Application-only callers can manage shared organizational functions.
 
 ### Security | Content management

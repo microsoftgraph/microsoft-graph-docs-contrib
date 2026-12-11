@@ -19,8 +19,8 @@ The results of running an advanced hunting query, returned by either the [runHun
 ## Properties
 |Property|Type|Description|
 |:---|:---|:---|
-|schema|[microsoft.graph.security.singlePropertySchema](../resources/security-singlepropertyschema.md) collection|The schema for the response.|
-|results|[microsoft.graph.security.huntingRowResult](../resources/security-huntingrowresult.md) collection|The results of the hunting query.|
+|results|[microsoft.graph.security.huntingRowResult](../resources/security-huntingrowresult.md) collection|The rows returned by the query.|
+|schema|[microsoft.graph.security.singlePropertySchema](../resources/security-singlepropertyschema.md) collection|The name and data type of each result column.|
 
 ## Relationships
 None.
