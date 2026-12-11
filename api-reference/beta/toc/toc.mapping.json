@@ -2975,6 +2975,7 @@
             "security",
             "microsoft.graph.security.huntingQueryResults",
             "microsoft.graph.security.huntingRowResult",
+            "microsoft.graph.security.huntingSavedFunction",
             "microsoft.graph.security.singlePropertySchema"
           ]
         },
@@ -3885,7 +3886,7 @@
               ]
             },
             {
-              "name": "Call delegation",
+              "name": "Call delegation (deprecated)",
               "overview": "../../resources/calldelegation-api-overview.md",
               "resources": [
                 "callSettings",

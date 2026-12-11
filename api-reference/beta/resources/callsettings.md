@@ -1,16 +1,20 @@
 ---
 title: "callSettings resource type"
+toc.title: "Call settings (deprecated)"
+ROBOTS: NOINDEX
 description: "Contains information about a call settings resource."
 author: "garchiro7"
 ms.localizationpriority: medium
 doc_type: resourcePageType
 ms.subservice: "cloud-communications"
-ms.date: 02/01/2025
+ms.date: 12/04/2026
 ---
 
-# callSettings resource type
+# callSettings resource type (deprecated)
 
 Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 

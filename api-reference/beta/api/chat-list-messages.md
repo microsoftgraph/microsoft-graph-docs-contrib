@@ -19,6 +19,7 @@ Retrieve the list of [messages](../resources/chatmessage.md) in a [chat](../reso
 This method supports federation. To list chat messages in application context, the request must be made from the tenant that the channel owner belongs to (represented by the **tenantId** property on the channel).
 
 > **Notes**: 
+> - For threaded (conversational) chats, this method returns root messages rather than individual replies. To retrieve the replies to a root message, use [List replies](../api/chatmessage-list-replies.md).
 > - This API supports subscribing to changes (create, update, and delete) using [change notifications](../resources/change-notifications-api-overview.md). This allows callers to subscribe and get changes in real time. For details, see [Get notifications for messages](/graph/teams-changenotifications-chatmessage).
 > - This API works differently in one or more national clouds. For details, see [Implementation differences in national clouds](/graph/teamwork-national-cloud-differences).
 
@@ -72,16 +73,6 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and a collection of [chatMessage](../resources/chatmessage.md) objects in the response body.
 
-Each message can include the read-only **@microsoft.graph.hasReplies** instance annotation, which indicates whether the message is known to have replies. The annotation is omitted when reply existence is unknown. The `Prefer: odata.include-annotations` header isn't required. For details, see [Instance attributes](../resources/chatmessage.md#instance-attributes).
-
-For threaded (conversational) chats, this method returns root messages rather than individual replies. To retrieve the replies to a root message, use [List replies](../api/chatmessage-list-replies.md).
-
-When you order or filter threaded chat messages by **lastModifiedDateTime**, a change to a reply can cause its parent root message to be returned. The **lastModifiedDateTime** value of the root message doesn't necessarily fall within the requested filter range.
-
-If the response includes an **@odata.nextLink** property, use the complete URL to retrieve the next page. Continue until **@odata.nextLink** is absent, even if an intermediate page contains an empty **value** collection. Treat continuation tokens as opaque; don't parse or modify the `$skiptoken` value. An existing pagination sequence retains its original retrieval behavior when the chat is converted to a threaded chat. For a conversion-aware pagination sequence that started in a non-threaded chat, the service starts a fixed seven-day grace period when it first detects the conversion during pagination. Continuation tokens for that sequence expire at the end of the grace period; retrieving another page doesn't extend it. This isn't a general seven-day expiration policy for all continuation tokens.
-
-If a request returns `400 Bad Request` with an error that indicates the continuation token is invalid or expired, restart the operation from the initial request without a continuation token. Don't retry the rejected **@odata.nextLink** URL.
-
 ## Examples
 
 ### Example 1: List chat messages sorted by creation date
@@ -134,8 +125,6 @@ GET https://graph.microsoft.com/beta/chats/19:2da4c29f6d7041eca70b638b43d45437@t
 
 #### Response
 The following example shows the response.
-
-The first message has a known `false` value for **@microsoft.graph.hasReplies**. Reply existence for the second message is unknown, and the annotation is omitted.
 
 <!-- {
   "blockType": "response",
@@ -285,8 +274,6 @@ GET https://graph.microsoft.com/beta/chats/19:2da4c29f6d7041eca70b638b43d45437@t
 #### Response
 
 The following example shows the response.
-
-The first message has a known `false` value for **@microsoft.graph.hasReplies**. The second message has known replies, and its annotation is `true`.
 
 <!-- {
   "blockType": "response",
