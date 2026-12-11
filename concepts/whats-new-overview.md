@@ -13,7 +13,7 @@ Microsoft Graph provides a unified programmability model that you can use to acc
 
 For more detailed API-level updates, see the [Microsoft Graph API changelog](https://developer.microsoft.com/graph/changelog/).
 
-For details about previous updates to Microsoft Graph, see [Microsoft Graph what's new history](whats-new-earlier.md).
+For details about previous updates to Microsoft Graph, see [Microsoft Graph what's new history](../concepts/whats-new-earlier.md).
 
 > [!IMPORTANT]
 > Features in _preview_ status are subject to change without notice, and might not be promoted to generally available (GA) status. Don't use preview features in production apps.
@@ -61,6 +61,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 ### Identity and access | Identity and sign-in
 
 - Added public-preview documentation for the existing [passwordAuthenticationMethodConfiguration](/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta&preserve-view=true) resource and related methods. Administrators in workforce tenants can read and update a tenant-wide setting that, when enabled, allows users registered only for passwordless authentication methods to change their password through My Sign-ins.
+
+### Identity and access | Partner customer administration
+
+- Added the [filterByCurrentUser](/graph/api/delegatedadmincustomer-filterbycurrentuser?view=graph-rest-beta&preserve-view=true) function to the [delegatedAdminCustomer](/graph/api/resources/delegatedadmincustomer?view=graph-rest-beta&preserve-view=true) resource to discover the customers the signed-in user can administer through GDAP. Select the new **viewpoint** property, of type [delegatedAdminCustomerViewpoint](/graph/api/resources/delegatedadmincustomerviewpoint?view=graph-rest-beta&preserve-view=true), to retrieve the user's distinct assigned role definition IDs, or filter customers by an assigned role.
 
 ### Mailbox import and export
 

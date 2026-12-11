@@ -36,6 +36,8 @@ GET /tenantRelationships/delegatedAdminCustomers/{delegatedAdminCustomerId}
 ## Optional query parameters
 This method supports the `$select` OData query parameter to retrieve specific user properties, including those that are not returned by default.
 
+The **viewpoint** property is omitted unless explicitly selected and is `null` when selected on this method. To discover the signed-in user's assigned GDAP customers and roles, use [filterByCurrentUser](../api/delegatedadmincustomer-filterbycurrentuser.md).
+
 ## Request headers
 |Name|Description|
 |:---|:---|
@@ -113,4 +115,3 @@ Content-Type: application/json
   "displayName": "Contoso Inc"
 }
 ```
-
