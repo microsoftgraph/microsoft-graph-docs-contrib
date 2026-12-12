@@ -1,6 +1,6 @@
 ---
-title: "Update user"
-description: "Update the properties of a user object."
+title: "Update user (Microsoft Entra ID)"
+description: "Update a Microsoft Entra user's properties, including their cloud password, profile details, and account settings, by using Microsoft Graph."
 author: "yyuank"
 ms.reviewer: "iamut"
 ms.localizationpriority: high
@@ -9,7 +9,7 @@ doc_type: apiPageType
 ms.date: 01/10/2025
 ---
 
-# Update user
+# Update user (Microsoft Entra ID)
 
 Namespace: microsoft.graph
 
@@ -103,7 +103,7 @@ To use this API to update an [agentUser](../resources/agentUser.md), you must sp
 |onPremisesImmutableId|String|This property is used to associate an on-premises Active Directory user account to their Microsoft Entra user object. This property must be specified when creating a new user account in the Graph if you're using a federated domain for the user's **userPrincipalName** (UPN) property. **Important:** The **$** and **_** characters can't be used when specifying this property.                            |
 |otherMails|String collection|A list of additional email addresses for the user; for example: `["bob@contoso.com", "Robert@fabrikam.com"]`. To update this property, pass in all the email addresses that you want the user to have; otherwise, existing values get overwritten by the values you specify. Can store up to 250 values, each with a limit of 250 characters. <br/><br/> <li>*User-Mail.ReadWrite.All* is the least privileged permission to update this property. <li> In delegated scenarios, *Privileged Authentication Administrator* is the least privileged role that's allowed to update this property for *all* administrators in the tenant. In general, the signed-in user must have a higher privileged administrator role as indicated in [Who can perform sensitive actions](../resources/users.md#who-can-perform-sensitive-actions).|
 |passwordPolicies|String|Specifies password policies for the user. This value is an enumeration with one possible value being `DisableStrongPassword`, which allows weaker passwords than the default policy to be specified. `DisablePasswordExpiration` can also be specified. The two can be specified together; for example: `DisablePasswordExpiration, DisableStrongPassword`.|
-|passwordProfile|[passwordProfile](../resources/passwordprofile.md)|Specifies the password profile for the user. The profile contains the user's password. The password in the profile must satisfy minimum requirements as specified by the **passwordPolicies** property. By default, a strong password is required. As a best practice, always set the **forceChangePasswordNextSignIn** to `true`. This can't be used for federated users. <br><li> *User-PasswordProfile.ReadWrite.All* is the least privileged permission to update this property. <li> In delegated scenarios, the *User Administrator* [Microsoft Entra role](/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json) is the least privileged admin role supported to update this property for nonadmin users. *Privileged Authentication Administrator* is the least privileged role that's allowed to update this property for *all* administrators in the tenant. In general, the signed-in user must have a higher privileged administrator role as indicated in [Who can reset passwords](../resources/users.md#who-can-reset-passwords).<li> In app-only scenarios, the calling app must be assigned a supported permission *and* at least the *User Administrator* [Microsoft Entra role](/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json).|
+|passwordProfile|[passwordProfile](../resources/passwordprofile.md)|Specifies the password profile for the user. The profile contains the user's password. Updating this property updates only the cloud password in Microsoft Entra ID and doesn't trigger password writeback to on-premises Active Directory, even when password writeback is enabled. The password in the profile must satisfy minimum requirements as specified by the **passwordPolicies** property. By default, a strong password is required. As a best practice, always set the **forceChangePasswordNextSignIn** to `true`. This can't be used for federated users. <br><li> *User-PasswordProfile.ReadWrite.All* is the least privileged permission to update this property. <li> In delegated scenarios, the *User Administrator* [Microsoft Entra role](/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json) is the least privileged admin role supported to update this property for nonadmin users. *Privileged Authentication Administrator* is the least privileged role that's allowed to update this property for *all* administrators in the tenant. In general, the signed-in user must have a higher privileged administrator role as indicated in [Who can reset passwords](../resources/users.md#who-can-reset-passwords).<li> In app-only scenarios, the calling app must be assigned a supported permission *and* at least the *User Administrator* [Microsoft Entra role](/entra/identity/role-based-access-control/permissions-reference?toc=%2Fgraph%2Ftoc.json).|
 |pastProjects|String collection|A list for the user to enumerate their past projects.|
 |postalCode|String|The postal code for the user's postal address. The postal code is specific to the user's country/region. In the United States of America, this attribute contains the ZIP code.|
 |preferredLanguage|String|The preferred language for the user. Should follow ISO 639-1 Code; for example, `en-US`.|
@@ -263,7 +263,10 @@ HTTP/1.1 204 No Content
 
 ### Example 3: Update the passwordProfile of a user and reset their password
 
-The following example shows a request to reset the password of another user. As a best practice, always set the **forceChangePasswordNextSignIn** to `true`.
+The following example shows a request to reset the cloud password of another user. As a best practice, always set the **forceChangePasswordNextSignIn** to `true`.
+
+> [!IMPORTANT]
+> This request doesn't trigger password writeback to on-premises Active Directory, even when password writeback is enabled. For synchronized users, this can leave the cloud and on-premises passwords out of sync. When password writeback is configured, use [self-service password reset (SSPR) or the Microsoft Entra admin center](/entra/identity/authentication/concept-sspr-writeback#supported-writeback-operations), or the [resetPassword API](../api/authenticationmethod-resetpassword.md) to reset a synchronized user's password in both directories.
 
 [!INCLUDE [users-passwordprofile-permissions](../includes/users-passwordprofile-permissions.md)]
 
