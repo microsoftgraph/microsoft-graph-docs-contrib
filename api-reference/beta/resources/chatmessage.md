@@ -93,6 +93,7 @@ The [targetedChatMessage](targetedchatmessage.md) resource is a specialized type
 |mentions|[chatMessageMention](chatmessagemention.md) collection| List of entities mentioned in the chat message. Supported entities are: user, bot, team, channel, chat, and tag.|
 |messageHistory|[chatMessageHistoryItem](../resources/chatmessagehistoryitem.md) collection|List of activity history of a message item, including modification time and actions, such as reactionAdded, reactionRemoved, or reaction changes, on the message.
 |messageType|chatMessageType|The type of chat message. The possible values are: `message`, `chatEvent`, `typing`, `unknownFutureValue`, `systemEventMessage`. Use the `Prefer: include-unknown-enum-members` request header to get the following members in this [evolvable enum](/graph/best-practices-concept#handling-future-members-in-evolvable-enumerations): `systemEventMessage`.|
+|migrationDetails|[migrationDetails](../resources/migrationdetails.md)|Details of a migration that this message took part in, such as when the message was copied to a channel because the chat that contained it was converted to a channel. `null` if the message wasn't migrated. Read-only.|
 |onBehalfOf|[chatMessageFromIdentitySet](chatmessagefromidentityset.md)| User attribution of the message when [bot](/microsoftteams/platform/messaging-extensions/how-to/action-commands/respond-to-task-module-submit?tabs=dotnet%2Cdotnet-1#user-attribution-for-bots-messages) sends a message on behalf of a user.|
 |policyViolation | [chatMessagePolicyViolation](chatmessagepolicyviolation.md) |Defines the properties of a policy violation set by a data loss prevention (DLP) application.|
 |reactions| [chatMessageReaction](chatmessagereaction.md) collection | Reactions for this chat message (for example, Like).|
@@ -162,6 +163,7 @@ The following JSON representation shows the resource type.
   "mentions": [{"@odata.type": "microsoft.graph.chatMessageMention"}],
   "messageHistory": [{"@odata.type": "microsoft.graph.chatMessageHistoryItem"}],
   "messageType": "String",
+  "migrationDetails": {"@odata.type": "microsoft.graph.migrationDetails"},
   "onBehalfOf": {"@odata.type": "microsoft.graph.chatMessageFromIdentitySet"},
   "policyViolation": {"@odata.type": "microsoft.graph.chatMessagePolicyViolation"},
   "reactions": [{"@odata.type": "microsoft.graph.chatMessageReaction"}],

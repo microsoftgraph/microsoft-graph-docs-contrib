@@ -4085,7 +4085,12 @@
           ],
           "complexTypes": [
             "chatMessageBody",
-            "forwardToChatResult"
+            "chatMigrationSource",
+            "chatToChannelMigrationDetails",
+            "chatToChannelMigrationEventMessageDetail",
+            "forwardToChatResult",
+            "migrationDetails",
+            "migrationSource"
           ]
         },
         {
