@@ -3,6 +3,96 @@
     {
       "ChangeList": [
         {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Parameter",
+          "ChangedApiName": "chat",
+          "ChangeType": "Addition",
+          "Description": "Enabled the `$select` query parameter for the [List chat](https://learn.microsoft.com/en-us/graph/api/chat-list?view=graph-rest-beta) method.",
+          "Target": "chat"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Parameter",
+          "ChangedApiName": "chat",
+          "ChangeType": "Addition",
+          "Description": "Enabled the `$select` query parameter for the [Get chat](https://learn.microsoft.com/en-us/graph/api/chat-get?view=graph-rest-beta) method.",
+          "Target": "chat"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Resource",
+          "ChangedApiName": "chatToChannelMigrationDetails",
+          "ChangeType": "Addition",
+          "Description": "Added the [chatToChannelMigrationDetails](https://learn.microsoft.com/en-us/graph/api/resources/chattochannelmigrationdetails?view=graph-rest-beta) complex type to represent a chat migration to a channel, including the destination channel and team, migration time, and initiator.",
+          "Target": "chatToChannelMigrationDetails"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Property",
+          "ChangedApiName": "channelMigrationDetails",
+          "ChangeType": "Addition",
+          "Description": "Added the read-only **channelMigrationDetails** property to the [chat](https://learn.microsoft.com/en-us/graph/api/resources/chat?view=graph-rest-beta) resource to identify migration of a chat to a channel.",
+          "Target": "chat"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Resource",
+          "ChangedApiName": "migrationDetails",
+          "ChangeType": "Addition",
+          "Description": "Added the [migrationDetails](https://learn.microsoft.com/en-us/graph/api/resources/migrationdetails?view=graph-rest-beta) complex type to represent details of a migration that a chat message took part in.",
+          "Target": "migrationDetails"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Resource",
+          "ChangedApiName": "migrationSource",
+          "ChangeType": "Addition",
+          "Description": "Added the [migrationSource](https://learn.microsoft.com/en-us/graph/api/resources/migrationsource?view=graph-rest-beta) abstract complex type to represent the source of a migration.",
+          "Target": "migrationSource"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Resource",
+          "ChangedApiName": "chatMigrationSource",
+          "ChangeType": "Addition",
+          "Description": "Added the [chatMigrationSource](https://learn.microsoft.com/en-us/graph/api/resources/chatmigrationsource?view=graph-rest-beta) complex type to represent a chat that is the source of a migration.",
+          "Target": "chatMigrationSource"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Resource",
+          "ChangedApiName": "chatToChannelMigrationEventMessageDetail",
+          "ChangeType": "Addition",
+          "Description": "Added the [chatToChannelMigrationEventMessageDetail](https://learn.microsoft.com/en-us/graph/api/resources/chattochannelmigrationeventmessagedetail?view=graph-rest-beta) complex type to represent details of a chat-to-channel migration event.",
+          "Target": "chatToChannelMigrationEventMessageDetail"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "chatMessageMigrationReason",
+          "ChangeType": "Addition",
+          "Description": "Added the **chatMessageMigrationReason** enumeration type.",
+          "Target": "chatMessageMigrationReason"
+        },
+        {
+          "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+          "ApiChange": "Property",
+          "ChangedApiName": "migrationDetails",
+          "ChangeType": "Addition",
+          "Description": "Added the read-only **migrationDetails** property to the [chatMessage](https://learn.microsoft.com/en-us/graph/api/resources/chatmessage?view=graph-rest-beta) resource to identify a message that was migrated, such as a message copied to a channel when its chat was converted to a channel.",
+          "Target": "chatMessage"
+        }
+      ],
+      "Id": "606a3990-a4e7-4810-b420-2cd78743bf15",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-09T19:40:37.6720696Z",
+      "WorkloadArea": "Teamwork and communications",
+      "SubArea": "Messaging"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "06f489f9-02ce-49e6-b327-13402ac96a58",
           "ApiChange": "Method",
           "ChangedApiName": "teamsApp",

@@ -183,6 +183,7 @@ The **subjectType** enumeration is an evolvable enumeration marked with the `IsF
 |compliant|
 |nonCompliant|
 |unknownFutureValue|
+|warning|
 
 ### lifecyclePolicyEnforcementStatus values
 

@@ -3,6 +3,40 @@
     {
       "ChangeList": [
         {
+          "Id": "8140f092-d21e-4243-b5c1-39edd9291c44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "delegatedAdminCustomerViewpoint",
+          "ChangeType": "Addition",
+          "Description": "Added the [delegatedAdminCustomerViewpoint](https://learn.microsoft.com/en-us/graph/api/resources/delegatedadmincustomerviewpoint?view=graph-rest-beta) resource.",
+          "Target": "delegatedAdminCustomerViewpoint"
+        },
+        {
+          "Id": "8140f092-d21e-4243-b5c1-39edd9291c44",
+          "ApiChange": "Property",
+          "ChangedApiName": "viewpoint",
+          "ChangeType": "Addition",
+          "Description": "Added the **viewpoint** property to the [delegatedAdminCustomer](https://learn.microsoft.com/en-us/graph/api/resources/delegatedadmincustomer?view=graph-rest-beta) resource.",
+          "Target": "delegatedAdminCustomer"
+        },
+        {
+          "Id": "8140f092-d21e-4243-b5c1-39edd9291c44",
+          "ApiChange": "Method",
+          "ChangedApiName": "filterByCurrentUser",
+          "ChangeType": "Addition",
+          "Description": "Added the [filterByCurrentUser](https://learn.microsoft.com/en-us/graph/api/delegatedadmincustomer-filterbycurrentuser?view=graph-rest-beta) method to the [delegatedAdminCustomer](https://learn.microsoft.com/en-us/graph/api/resources/delegatedadmincustomer?view=graph-rest-beta) resource.",
+          "Target": "delegatedAdminCustomer"
+        }
+      ],
+      "Id": "8140f092-d21e-4243-b5c1-39edd9291c44",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-16T00:00:00.0000000Z",
+      "WorkloadArea": "Identity and access",
+      "SubArea": "Partner customer administration"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "5d5b7898-ffc8-45bd-9f1a-4ed62481cabd",
           "ApiChange": "Enum type",
           "ChangedApiName": "securityAlertConfidence",

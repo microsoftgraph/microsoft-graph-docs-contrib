@@ -3,6 +3,48 @@
     {
       "ChangeList": [
         {
+          "Id": "0b8f5273-a1ec-45f4-8f80-7f22d1a40b8b",
+          "ApiChange": "Resource",
+          "ChangedApiName": "huntingQueryResults",
+          "ChangeType": "Change",
+          "Description": "Clarified how the [huntingQueryResults](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingqueryresults?view=graph-rest-beta) resource describes result rows and column metadata.",
+          "Target": "huntingQueryResults"
+        },
+        {
+          "Id": "0b8f5273-a1ec-45f4-8f80-7f22d1a40b8b",
+          "ApiChange": "Resource",
+          "ChangedApiName": "huntingRowResult",
+          "ChangeType": "Change",
+          "Description": "Clarified how the [huntingRowResult](https://learn.microsoft.com/en-us/graph/api/resources/security-huntingrowresult?view=graph-rest-beta) resource represents the values in one query result row.",
+          "Target": "huntingRowResult"
+        },
+        {
+          "Id": "0b8f5273-a1ec-45f4-8f80-7f22d1a40b8b",
+          "ApiChange": "Resource",
+          "ChangedApiName": "singlePropertySchema",
+          "ChangeType": "Change",
+          "Description": "Clarified how the [singlePropertySchema](https://learn.microsoft.com/en-us/graph/api/resources/security-singlepropertyschema?view=graph-rest-beta) resource describes one query result column.",
+          "Target": "singlePropertySchema"
+        },
+        {
+          "Id": "0b8f5273-a1ec-45f4-8f80-7f22d1a40b8b",
+          "ApiChange": "Method",
+          "ChangedApiName": "getRunHuntingQuery",
+          "ChangeType": "Change",
+          "Description": "Clarified how to specify optional parameters when calling [getRunHuntingQuery](https://learn.microsoft.com/en-us/graph/api/security-security-getrunhuntingquery?view=graph-rest-beta). The request and response contracts are unchanged.",
+          "Target": "security"
+        }
+      ],
+      "Id": "0b8f5273-a1ec-45f4-8f80-7f22d1a40b8b",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-01T09:04:11.111713Z",
+      "WorkloadArea": "Security",
+      "SubArea": "Advanced hunting"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "1bc56d6a-4f0c-421d-8b3b-9be45b9ef74c",
           "ApiChange": "Resource",
           "ChangedApiName": "huntingSchemaBuiltInFunction",

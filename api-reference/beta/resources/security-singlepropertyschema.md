@@ -14,7 +14,7 @@ Namespace: microsoft.graph.security
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-The schema of one property in the results of running an [advanced hunting query](../api/security-security-runhuntingquery.md).
+Describes one column in the [huntingQueryResults](../resources/security-huntingqueryresults.md) schema, including the column name and data type.
 
 ## Properties
 |Property|Type|Description|

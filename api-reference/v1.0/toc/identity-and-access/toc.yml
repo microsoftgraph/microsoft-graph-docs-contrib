@@ -922,6 +922,12 @@ items:
         href: ../../resources/externalsapacconnectioninfo.md
       - name: External token based sap iag connection info
         href: ../../resources/externaltokenbasedsapiagconnectioninfo.md
+      - name: Resource role risk analysis result
+        href: ../../resources/resourceroleriskanalysisresult.md
+      - name: Risk analysis result
+        href: ../../resources/riskanalysisresult.md
+      - name: Risk analysis violation
+        href: ../../resources/riskanalysisviolation.md
   - name: Lifecycle workflows
     displayName: LCW, Identity Governance, Joiner, Mover, Leaver
     items:

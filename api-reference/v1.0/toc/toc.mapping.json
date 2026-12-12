@@ -950,7 +950,10 @@
                 "authenticationInfo",
                 "clientCredentialAuthenticationInfo",
                 "externalSapAcConnectionInfo",
-                "externalTokenBasedSapIagConnectionInfo"
+                "externalTokenBasedSapIagConnectionInfo",
+                "resourceRoleRiskAnalysisResult",
+                "riskAnalysisResult",
+                "riskAnalysisViolation"
               ]
             },
             {

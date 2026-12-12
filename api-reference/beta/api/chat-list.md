@@ -65,10 +65,11 @@ This method supports the following [OData query parameters](/graph/query-paramet
 |:----------|:---------------------|
 | [$expand](/graph/query-parameters#expand-parameter)| Currently supports **members** and **lastMessagePreview** properties. |
 | [$top](/graph/query-parameters#top-parameter)| Controls the number of items per response. Maximum allowed `$top` value is 50. |
-| [$filter](/graph/query-parameters#filter-parameter)| Filters results. |
+| [$filter](/graph/query-parameters#filter-parameter)| Filters results. The **channelMigrationDetails** property doesn't support filtering. |
 | [$orderby](/graph/query-parameters#orderby-parameter)  | Currently supports **lastMessagePreview/createdDateTime** in descending order. Ascending order is currently not supported.|
+| [$select](/graph/query-parameters#select-parameter) | Includes selected properties in the response. Use `$select=id,topic,channelMigrationDetails` to identify chats that were migrated to a channel and retrieve their destination channel and team, migration time, and initiator. The **channelMigrationDetails** property is read-only and is `null` for chats that weren't migrated. |
 
-The other [OData query parameters](/graph/query-parameters) are not currently supported.
+The other [OData query parameters](/graph/query-parameters) aren't currently supported.
 
 > [!NOTE]
 > The `$top` query parameter might not return all chats within a single response object. If the result set for all chats spans multiple pages, the response object includes an **@odata.nextLink** property that contains a URL to the next page of results. If that property is present, continue making additional requests with the **@odata.nextLink** URL in each response, until all the results are returned.
@@ -1080,4 +1081,3 @@ Content-type: application/json
     ]
 }
 ```
-
