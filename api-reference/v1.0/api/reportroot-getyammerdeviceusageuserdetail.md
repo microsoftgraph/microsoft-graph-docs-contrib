@@ -14,7 +14,7 @@ Namespace: microsoft.graph
 
 Get details about Yammer device usage by user.
 
-> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer device usage](https://support.office.com/client/Yammer-device-usage-b793ffdd-effa-43d0-849a-b1ca2e899f38).
+> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer device usage](/microsoft-365/admin/activity-reports/viva-engage-device-usage-report-ww).
 
 [!INCLUDE [national-cloud-support](../../includes/global-only.md)]
 
@@ -78,7 +78,11 @@ The CSV file has the following headers for columns.
 - Report Period
 
 ## Examples
-### Example 1: getYammerDeviceUsageUserDetail by period
+
+### Example 1: Get Yammer device usage details by user for a specified period
+
+The following example shows how to get the Yammer device usage details by user for a specified period.
+
 #### Request
 
 The following example shows a request.
@@ -151,50 +155,23 @@ Content-Type: application/octet-stream
 
 Report Refresh Date,User Principal Name,Display Name,User State,State Change Date,Last Activity Date,Used Web,Used Windows Phone,Used Android Phone,Used iPhone,Used iPad,Used Others,Report Period
 ```
-### Example 2: getYammerDeviceUsageUserDetail by date
+
+### Example 2: Get Yammer device usage details by user for a specific date
+
+The following example shows how to get the Yammer device usage details by user for a specific date.
+
 #### Request
 
-If called with the `date` parameter, the report is scoped to usage on the given date.
+If called with the **date** parameter, the report is scoped to usage on the given date.
 
-# [HTTP](#tab/http)
 <!--{
   "blockType": "request",
   "name": "reportroot_getyammerdeviceusageuserdetail_date"
 }-->
 
 ```msgraph-interactive
-GET https://graph.microsoft.com/v1.0/reports/getYammerDeviceUsageUserDetail(date='2018-03-05')
+GET https://graph.microsoft.com/v1.0/reports/getYammerDeviceUsageUserDetail(date=2018-03-05)
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/reportroot-getyammerdeviceusageuserdetail-date-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/reportroot-getyammerdeviceusageuserdetail-date-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/reportroot-getyammerdeviceusageuserdetail-date-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/reportroot-getyammerdeviceusageuserdetail-date-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PowerShell](#tab/powershell)
-[!INCLUDE [sample-code](../includes/snippets/powershell/reportroot-getyammerdeviceusageuserdetail-date-powershell-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/reportroot-getyammerdeviceusageuserdetail-date-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 

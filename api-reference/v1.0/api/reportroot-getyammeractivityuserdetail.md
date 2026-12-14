@@ -14,7 +14,7 @@ Namespace: microsoft.graph
 
 Get details about Yammer activity by user.
 
-> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer Activity](https://support.office.com/client/Yammer-activity-c7c9f938-5b8e-4d52-b1a2-c7c32cb2312a).
+> **Note:** For details about different report views and names, see [Microsoft 365 reports - Yammer Activity](/microsoft-365/admin/activity-reports/viva-engage-activity-report-ww).
 
 [!INCLUDE [national-cloud-support](../../includes/global-only.md)]
 
@@ -75,7 +75,11 @@ The CSV file has the following headers for columns.
 - Assigned Products
 - Report Period
 
-## Example
+## Examples
+
+### Example 1: Get Yammer activity user detail by period
+
+The following example shows how to get the Yammer activity user detail by period.
 
 #### Request
 
@@ -146,49 +150,22 @@ Content-Type: application/octet-stream
 Report Refresh Date,User Principal Name,Display Name,User State,State Change Date,Last Activity Date,Posted Count,Read Count,Liked Count,Assigned Products,Report Period
 ```
 
+### Example 2: Get Yammer activity user detail by date
+
+The following example shows how to get the Yammer activity user detail by date.
+
 #### Request
 
 If the `date` parameter is specified, the report is scoped to activities that took place on the given date.
 
-# [HTTP](#tab/http)
 <!--{
   "blockType": "request",
   "name": "reportroot_getyammeractivityuserdetail_date"
 }-->
 
 ```msgraph-interactive
-GET https://graph.microsoft.com/v1.0/reports/getYammerActivityUserDetail(date='2018-03-05')
+GET https://graph.microsoft.com/v1.0/reports/getYammerActivityUserDetail(date=2018-03-05)
 ```
-
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/reportroot-getyammeractivityuserdetail-date-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/reportroot-getyammeractivityuserdetail-date-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/reportroot-getyammeractivityuserdetail-date-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [snippet-not-available](../includes/snippets/snippet-not-available.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/reportroot-getyammeractivityuserdetail-date-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PowerShell](#tab/powershell)
-[!INCLUDE [sample-code](../includes/snippets/powershell/reportroot-getyammeractivityuserdetail-date-powershell-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/reportroot-getyammeractivityuserdetail-date-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
 
 #### Response
 
