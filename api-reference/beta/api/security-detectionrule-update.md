@@ -58,7 +58,9 @@ PATCH /security/rules/detectionRules/{detectionRuleId}
 |schedule|[microsoft.graph.security.ruleSchedule](../resources/security-ruleschedule.md)|The triggering schedule of this rule.|
 |status|[microsoft.graph.security.detectionRuleStatus](../resources/enums-security.md#detectionrulestatus-values)|The current run status of the rule. The possible values are: `enabled`, `disabled`, `autoDisabled`, `unknownFutureValue`.|
 
-To update the incident correlation setting, specify `true` or `false` for **detectionAction**/**incidentConfiguration**/**isExcludedFromIncidentCorrelation**. A `null` or omitted value leaves the existing setting unchanged.
+To update the automatic incident correlation setting, specify `true` or `false` for **detectionAction**/**incidentConfiguration**/**isExcludedFromIncidentCorrelation**. A `null` or omitted value leaves the existing setting unchanged.
+
+To update custom alert grouping, specify the complete **detectionAction**/**incidentConfiguration**/**alertGroupingConfiguration** object. Omitting this object preserves the existing custom grouping settings. Custom alert grouping and automatic incident correlation can be updated independently.
 
 To change the lookback window, update **schedule**/**lookback** with an ISO 8601 duration that is at least **schedule**/**frequency**. To change event grouping, update **detectionAction**/**alertTemplate**/**eventGroupingKind** with `alertPerEvent` or `singleAlert`. The `singleAlert` setting groups matching events within one scheduled execution, not across executions.
 
@@ -70,7 +72,7 @@ If successful, this method returns a `200 OK` response code and a [microsoft.gra
 
 ### Request
 
-The following example updates the lookback window to four hours, groups matching events from each scheduled execution into a single alert, and excludes the rule's alerts from incident correlation.
+The following example updates the scheduled-query lookback window and event grouping, and enables custom alert grouping without changing the automatic incident correlation setting.
 
 # [HTTP](#tab/http)
 <!-- {
@@ -92,7 +94,14 @@ Content-Type: application/json
       "eventGroupingKind": "singleAlert"
     },
     "incidentConfiguration": {
-      "isExcludedFromIncidentCorrelation": true
+      "alertGroupingConfiguration": {
+        "isEnabled": true,
+        "lookbackDuration": "P1D",
+        "matchingMethod": "allEntities",
+        "groupByEntities": "none",
+        "groupByAlertFields": "none",
+        "groupByCustomFields": []
+      }
     }
   }
 }
@@ -201,7 +210,15 @@ Content-Type: application/json
       ]
     },
     "incidentConfiguration": {
-      "isExcludedFromIncidentCorrelation": true
+      "isExcludedFromIncidentCorrelation": true,
+      "alertGroupingConfiguration": {
+        "isEnabled": true,
+        "lookbackDuration": "P1D",
+        "matchingMethod": "allEntities",
+        "groupByEntities": "none",
+        "groupByAlertFields": "none",
+        "groupByCustomFields": []
+      }
     }
   }
 }

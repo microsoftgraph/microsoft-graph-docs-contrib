@@ -760,6 +760,8 @@ items:
       href: ../../resources/security-accountsidaction.md
     - name: Alert custom details
       href: ../../resources/security-alertcustomdetails.md
+    - name: Alert grouping configuration
+      href: ../../resources/security-alertgroupingconfiguration.md
     - name: Alert template
       href: ../../resources/security-alerttemplate.md
     - name: Amazon resource entity mapping
