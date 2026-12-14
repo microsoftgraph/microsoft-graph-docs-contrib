@@ -32,7 +32,7 @@ Currently, subscriptions are enabled for the following resources.
 - An [online meeting][] in Microsoft Teams.*
 - The [presence][] of a user in Microsoft Teams.
 - A [team][team] in Microsoft Teams.
-- A [printer][] (when a print job for the printer gets to JobFetchable state - ready to be fetched for printing) and a [printTaskDefinition][] in Universal Print. For more information, see [Subscribe to change notifications from cloud printing APIs](/graph/universal-print-webhook-notifications).
+- A [printer][] (when a print job for the printer gets to JobFetchable state - ready to be fetched for printing), a [pullPrintPrinter][] (when a print job is submitted to the pull print printer and is held for release), and a [printTaskDefinition][] in Universal Print. For more information, see [Subscribe to change notifications from cloud printing APIs](/graph/universal-print-webhook-notifications).
 - A [todoTask][] of a user in Microsoft To-Do (webhooks are only available in the worldwide endpoint and no other national clouds).
 - A [user][] in Microsoft Entra ID.
 
@@ -54,6 +54,7 @@ Currently, subscriptions are enabled for the following resources.
 [presence]: /graph/api/resources/presence
 [printer]: /graph/api/resources/printer
 [printTaskDefinition]: /graph/api/resources/printtaskdefinition
+[pullPrintPrinter]: /graph/api/resources/pullprintprinter
 [team]: /graph/api/resources/team
 [todoTask]: /graph/api/resources/todotask
 [online meeting]: /graph/api/resources/onlinemeeting

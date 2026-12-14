@@ -3,6 +3,48 @@
     {
       "ChangeList": [
         {
+          "Id": "1eb4f6ba-b218-4d95-8697-f94861a4da95",
+          "ApiChange": "Resource",
+          "ChangedApiName": "callSettings",
+          "ChangeType": "Deprecation",
+          "Description": "Deprecated the [callSettings](https://learn.microsoft.com/en-us/graph/api/resources/callsettings?view=graph-rest-beta&preserve-view=true) resource and associated operations and methods. This resource will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](https://learn.microsoft.com/powershell/module/microsoftteams/get-csusercallingsettings) instead. For migration guidance, see the [call delegation API overview](https://learn.microsoft.com/en-us/graph/api/resources/calldelegation-api-overview?view=graph-rest-beta&preserve-view=true).",
+          "Target": "callSettings"
+        },
+        {
+          "Id": "1eb4f6ba-b218-4d95-8697-f94861a4da95",
+          "ApiChange": "Resource",
+          "ChangedApiName": "delegationSettings",
+          "ChangeType": "Deprecation",
+          "Description": "Deprecated the [delegationSettings](https://learn.microsoft.com/en-us/graph/api/resources/delegationsettings?view=graph-rest-beta&preserve-view=true) resource and associated operations and methods. This resource will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](https://learn.microsoft.com/powershell/module/microsoftteams/get-csusercallingsettings) instead.",
+          "Target": "delegationSettings"
+        },
+        {
+          "Id": "1eb4f6ba-b218-4d95-8697-f94861a4da95",
+          "ApiChange": "Resource",
+          "ChangedApiName": "delegateAllowedActions",
+          "ChangeType": "Deprecation",
+          "Description": "Deprecated the [delegateAllowedActions](https://learn.microsoft.com/en-us/graph/api/resources/delegateallowedactions?view=graph-rest-beta&preserve-view=true) resource. This resource will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](https://learn.microsoft.com/powershell/module/microsoftteams/get-csusercallingsettings) instead.",
+          "Target": "delegateAllowedActions"
+        },
+        {
+          "Id": "1eb4f6ba-b218-4d95-8697-f94861a4da95",
+          "ApiChange": "Resource",
+          "ChangedApiName": "userCloudCommunication",
+          "ChangeType": "Deprecation",
+          "Description": "Deprecated the [userCloudCommunication](https://learn.microsoft.com/en-us/graph/api/resources/usercloudcommunication?view=graph-rest-beta&preserve-view=true) resource and associated operations and methods. This resource will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](https://learn.microsoft.com/powershell/module/microsoftteams/get-csusercallingsettings) instead.",
+          "Target": "userCloudCommunication"
+        }
+      ],
+      "Id": "1eb4f6ba-b218-4d95-8697-f94861a4da95",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-04T00:00:00Z",
+      "WorkloadArea": "Teamwork and communications",
+      "SubArea": "Calls and online meetings"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "c01695ac-f54e-48cd-b640-825bd81c83d4",
           "ApiChange": "Enumeration",
           "ChangedApiName": "meetingEngagementType",

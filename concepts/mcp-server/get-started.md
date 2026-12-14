@@ -218,7 +218,7 @@ Microsoft MCP Server for Enterprise (`https://mcp.svc.cloud.microsoft/enterprise
 | `AADSTS65001`: consent required | [Grant admin consent](#register-and-configure-an-mcp-client) for `MCP.Server.Access` and the other permissions that require it. |
 | `AADSTS50105`: user not assigned | **Assignment required?** is set to **Yes** and the user isn't assigned. Assign the user, or one of their groups, to the app. |
 | Invalid scope error | The client still uses the Microsoft MCP Server for Enterprise configuration (the `api://e8c77dc2-69b3-43f4-bc51-3213c9d915b4/.default` scope or `MCP.*` scopes such as `MCP.User.Read.All`). Remove the server, add it again with the `/admin` URL, and sign in again. |
-| Microsoft Graph returns `403 Forbidden` | The app lacks the Graph permission, or the user lacks the role. Add the permission and grant consent, activate the role in PIM, or let the agent call `request_access`. |
+| Microsoft Graph returns `403 Forbidden` | The app lacks the Graph permission, or the user lacks the role. Add the permission and grant consent, or let the agent call [`request_access`](overview.md#request-missing-permissions) to request it. |
 | Write action denied, or no confirmation prompt | The client doesn't support elicitation on MCP protocol version 2026-07-28. Use a client that supports write actions from the [Supported clients](#supported-clients) table. |
 | Write action denied in a client that supports write actions | The client fell back to an earlier MCP protocol version when it connected, so elicitation isn't available. Check the client's MCP logs for the negotiated protocol version, update the client to its latest version, and restart the server connection. |
 

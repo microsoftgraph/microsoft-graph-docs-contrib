@@ -19,6 +19,8 @@ Connects Microsoft security products, services, and partners to streamline secur
 ## Methods
 |Method|Return type|Description|
 |:---|:---|:---|
+|[List hunting saved functions](../api/security-list-huntingsavedfunctions.md)|[microsoft.graph.security.huntingSavedFunction](../resources/security-huntingsavedfunction.md) collection|Get saved-function metadata without the KQL body.|
+|[Create hunting saved function](../api/security-post-huntingsavedfunctions.md)|[microsoft.graph.security.huntingSavedFunction](../resources/security-huntingsavedfunction.md)|Create a saved function with a caller-provided ID.|
 |[List workbooks](../api/security-list-workbooks.md)|[microsoft.graph.security.workbook](../resources/security-workbook.md) collection|Get the workbooks in the tenant.|
 |[Create workbook](../api/security-post-workbooks.md)|[microsoft.graph.security.workbook](../resources/security-workbook.md)|Create a workbook with a server-generated ID.|
 |[Run hunting query](../api/security-security-runhuntingquery.md)|[microsoft.graph.security.huntingQueryResults](../resources/security-huntingqueryresults.md)|Queries a specified set of event, activity, or entity data supported by Microsoft 365 Defender to proactively look for specific threats in your environment.|
@@ -39,6 +41,7 @@ None.
 |caseManagement|[microsoft.graph.security.caseManagementRoot](../resources/security-casemanagementroot.md)|The entry point for security case management APIs, including cases, tasks, activities, relations, and attachments.|
 |collaboration|[microsoft.graph.security.collaborationRoot](../resources/security-collaborationroot.md)|Enables read and other actions on collaborative entities in Microsoft Defender.|
 |contentManagement|[contentManagementRoot](../resources/contentmanagementroot.md)|The entry point for Microsoft Security content management APIs, including connected source-control repositories, the published security content catalog, and the tenant's installed content.|
+|huntingSavedFunctions|[microsoft.graph.security.huntingSavedFunction](../resources/security-huntingsavedfunction.md) collection|Saved advanced hunting functions accessible to the caller. Application-only callers can access only shared organizational functions.|
 |identities|[microsoft.graph.security.identityContainer](../resources/security-identityContainer.md)|A container for security identities APIs.|
 |incidentTasks|[microsoft.graph.security.incidentTask](../resources/security-incidenttask.md) collection|A collection of tasks associated with security incidents.|
 |incidents | [microsoft.graph.security.incident](../resources/security-incident.md) collection | A collection of incidents in Microsoft 365 Defender, each of which is a set of correlated alerts and associated metadata that reflects the story of an attack.|

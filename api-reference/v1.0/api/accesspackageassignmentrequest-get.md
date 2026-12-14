@@ -5,7 +5,7 @@ author: "markwahl-msft"
 ms.localizationpriority: medium
 ms.subservice: "entra-id-governance"
 doc_type: apiPageType
-ms.date: 04/04/2024
+ms.date: 11/20/2026
 ---
 # Get accessPackageAssignmentRequest
 
@@ -52,11 +52,16 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and the requested [accessPackageAssignmentRequest](../resources/accesspackageassignmentrequest.md) object in the response body.
 
+Detailed **resourceRoleRiskAnalysisResults** are included only when the signed-in user's object ID matches the request's stored requestor, subject to normal authorization, tenant feature availability, licensing, and available analysis data. An administrator who submitted the request can qualify as its stored requestor, but administrator or approver status alone doesn't enable detail inclusion through this method. Application permission to read the request doesn't guarantee access to detailed results.
+
+Approvers should use [filterByCurrentUser](../api/accesspackageassignmentrequest-filterbycurrentuser.md) with `on='approver'` to retrieve details through the approver view. A filter or expansion doesn't override the caller and read-path checks. Missing, empty, reduced, or withheld results don't establish that access is free of separation-of-duties (SoD) conflicts.
+
 ## Examples
 
-### Request
+### Example 1: Get an assignment request
 
-# [HTTP](#tab/http)
+#### Request
+
 <!-- {
   "blockType": "request",
   "name": "get_accesspackageassignmentrequest"
@@ -66,37 +71,7 @@ If successful, this method returns a `200 OK` response code and the requested [a
 GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/{accessPackageAssignmentRequestId}
 ```
 
-# [C#](#tab/csharp)
-[!INCLUDE [sample-code](../includes/snippets/csharp/get-accesspackageassignmentrequest-csharp-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Go](#tab/go)
-[!INCLUDE [sample-code](../includes/snippets/go/get-accesspackageassignmentrequest-go-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Java](#tab/java)
-[!INCLUDE [sample-code](../includes/snippets/java/get-accesspackageassignmentrequest-java-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [JavaScript](#tab/javascript)
-[!INCLUDE [sample-code](../includes/snippets/javascript/get-accesspackageassignmentrequest-javascript-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PHP](#tab/php)
-[!INCLUDE [sample-code](../includes/snippets/php/get-accesspackageassignmentrequest-php-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [PowerShell](#tab/powershell)
-[!INCLUDE [sample-code](../includes/snippets/powershell/get-accesspackageassignmentrequest-powershell-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
-# [Python](#tab/python)
-[!INCLUDE [sample-code](../includes/snippets/python/get-accesspackageassignmentrequest-python-snippets.md)]
-[!INCLUDE [sdk-documentation](../includes/snippets/snippets-sdk-documentation-link.md)]
-
----
-
-### Response
+#### Response
 >**Note:** The response object shown here might be shortened for readability.
 <!-- {
   "blockType": "response",
@@ -118,5 +93,89 @@ Content-Type: application/json
   "schedule": {
     "@odata.type": "microsoft.graph.entitlementManagementSchedule"
   }
+}
+```
+
+### Example 2: Get SoD results as the stored requestor
+
+The signed-in user is the request's stored requestor and satisfies the authorization and tenant requirements for detailed results. The service returns a single request object.
+
+#### Request
+
+<!-- {
+  "blockType": "request",
+  "name": "get_accesspackageassignmentrequest_sod_requestor"
+}
+-->
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/e2332990-c64f-4596-ae27-fd394b2e9296
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+<!-- {
+  "blockType": "response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.accessPackageAssignmentRequest"
+}
+-->
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+  "resourceRoleRiskAnalysisResults": [
+    {
+      "riskAnalysisResults": [
+        {
+          "externalReferenceUrl": null,
+          "violations": [
+            {
+              "description": "Role maintenance and role assignment permissions conflict.",
+              "level": "High"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Example 3: Get a request with an empty SoD collection
+
+An eligible stored requestor can receive an empty collection when no results are stored. Empty results can also reflect withheld or reduced information and must not be interpreted as confirmation that there are no SoD conflicts.
+
+#### Request
+
+<!-- {
+  "blockType": "request",
+  "name": "get_accesspackageassignmentrequest_sod_empty"
+}
+-->
+```http
+GET https://graph.microsoft.com/v1.0/identityGovernance/entitlementManagement/assignmentRequests/e2332990-c64f-4596-ae27-fd394b2e9296
+```
+
+#### Response
+
+The response is shortened to show the relevant properties.
+
+<!-- {
+  "blockType": "response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.accessPackageAssignmentRequest"
+}
+-->
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "id": "e2332990-c64f-4596-ae27-fd394b2e9296",
+  "resourceRoleRiskAnalysisResults": []
 }
 ```

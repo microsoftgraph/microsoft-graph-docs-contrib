@@ -6,7 +6,7 @@ ms.reviewer: "iamut"
 ms.localizationpriority: high
 ms.subservice: entra-users
 doc_type: resourcePageType
-ms.date: 10/15/2026
+ms.date: 12/04/2026
 ms.custom: sfi-ga-blocked
 ---
 
@@ -66,10 +66,6 @@ The [agentUser](../resources/agentuser.md) resource inherits from this resource.
 | [Get free/busy schedule](../api/calendar-getschedule.md) | [scheduleInformation](scheduleinformation.md) | Get the free/busy availability information for a collection of users, distributions lists, or resources (rooms or equipment) for a specified period. |
 | [List calendar view](../api/user-list-calendarview.md) | [event](event.md) collection | Get an event object collection. |
 | [Reminder view](../api/user-reminderview.md) | [Reminder](reminder.md) collection | Return a list of calendar reminders within the start and end times specified.|
-| **Call delegation**|||
-|[Get delegation settings](../api/delegationsettings-get.md)|[delegationSettings](../resources/delegationsettings.md)|Read the properties and relationships of a [delegationSettings](../resources/delegationsettings.md) object.|
-|[List delegates](../api/callsettings-list-delegates.md)|[delegationSettings](../resources/delegationsettings.md) collection|Get a list of all delegates for a user.    |
-|[List delegators](../api/callsettings-list-delegators.md)|[delegationSettings](../resources/delegationsettings.md) collection|Get a list of all delegators for a user. |
 | **Cloud licensing**|||
 |[List usage rights](../api/cloudlicensing-usercloudlicensing-list-usagerights.md)|[microsoft.graph.cloudLicensing.usageRight](../resources/cloudlicensing-usageright.md) collection|Get a list of the [usageRight](../resources/cloudlicensing-usageright.md) objects granted to a user.|
 |[Get usage right](../api/cloudlicensing-usageright-get.md)|[microsoft.graph.cloudLicensing.usageRight](../resources/cloudlicensing-usageright.md)|Get the properties and relationships of a [usageRight](../resources/cloudlicensing-usageright.md) object granted to a user.|
@@ -205,6 +201,10 @@ The [agentUser](../resources/agentuser.md) resource inherits from this resource.
 | **User settings** |||
 | [Get](../api/usersettings-get.md) | [userSettings](usersettings.md) | Read the user and organization settings object. |
 | [Update](../api/usersettings-update.md) | [userSettings](usersettings.md) | Update the properties of the settings object. |
+| **Call delegation (deprecated)**|||
+|[Get delegation settings](../api/delegationsettings-get.md)|[delegationSettings](../resources/delegationsettings.md)|Read the properties and relationships of a [delegationSettings](../resources/delegationsettings.md) object. This API is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) instead.|
+|[List delegates](../api/callsettings-list-delegates.md)|[delegationSettings](../resources/delegationsettings.md) collection|Get a list of all delegates for a user. This API is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) instead.|
+|[List delegators](../api/callsettings-list-delegators.md)|[delegationSettings](../resources/delegationsettings.md) collection|Get a list of all delegators for a user. This API is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) instead.|
 
 ## Properties
 
@@ -379,7 +379,6 @@ For example, Cameron is an administrator of a directory for an elementary school
 |calendars|[calendar](calendar.md) collection|The user's calendars. Read-only. Nullable.|
 |cloudPCs|[cloudPC](../resources/cloudpc.md) collection|The user's Cloud PCs. Read-only. Nullable.|
 |cloudPcPools|[cloudPcPool](../resources/cloudpcpool.md) collection|The user's Cloud PC pools. Read-only. Nullable.|
-|communications|[userCloudCommunication](../resources/usercloudcommunication.md)|The user's communications settings on Teams.|
 |contactFolders|[contactFolder](contactfolder.md) collection|The user's contacts folders. Read-only. Nullable.|
 |contacts|[contact](contact.md) collection|The user's contacts. Read-only. Nullable.|
 |createdObjects|[directoryObject](directoryobject.md) collection|Directory objects that the user created. Read-only. Nullable.|
@@ -421,13 +420,14 @@ For example, Cameron is an administrator of a directory for an elementary school
 |security|[security](security.md) |Nullable.|
 |settings|[userSettings](usersettings.md) | Read-only. Nullable.|
 |solutions|[userSolutionRoot](../resources/usersolutionroot.md)| Represents a user's custom solution entity. Read-Only. Nullable.|
-|sponsorOf|[directoryObject](../resources/directoryobject.md) collection|Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports `$filter`, `$count`, `$select`, `$expand`, `$top`, and `$skip`.|
+|sponsorOf|[directoryObject](../resources/directoryobject.md) collection|Directory objects that this user sponsors, such as guest users, agent users, agent blueprints, agent blueprint principals, and agent identities. If the user is a member of a group that's a sponsor, the objects sponsored by that group are also included. Read-only. Nullable. Supports `$filter`, `$count`, `$select`, `$expand`, and `$top`.|
 |sponsors|[directoryObject](../resources/directoryobject.md) collection|The users and groups responsible for this guest user's privileges in the tenant and keep the guest user's information and access updated. (HTTP Methods: GET, POST, DELETE.). Supports `$expand`.|
 |teamwork|[userTeamwork](userteamwork.md)| A container for Microsoft Teams features available for the user. Read-only. Nullable.|
 |todo|[todo](todo.md)|Represents the To Do services available to a user. |
 |transitiveMemberOf| [directoryObject](directoryobject.md) collection |  The groups, including nested groups and directory roles that a user is a member of. Nullable.|
 |transitiveReports|[directoryObject](directoryobject.md) collection | The transitive reports for a user. Read-only.|
 |usageRights|[usageRight](usageright.md) collection|Represents the usage rights a user has been granted. |
+|communications (deprecated)|[userCloudCommunication](../resources/usercloudcommunication.md)|The user's communications settings on Teams. The **userCloudCommunication** resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) to view delegates and delegators instead.|
 
 ## JSON representation
 
@@ -441,6 +441,7 @@ The following JSON representation shows the resource type.
     "calendarGroups",
     "calendarView",
     "calendars",
+    "communications",
     "contactFolders",
     "contacts",
     "createdObjects",
@@ -569,6 +570,7 @@ The following JSON representation shows the resource type.
   "calendarGroups": [{"@odata.type": "microsoft.graph.calendarGroup"}],
   "calendarView": [{"@odata.type": "microsoft.graph.event"}],
   "calendars": [{"@odata.type": "microsoft.graph.calendar"}],
+  "communications": {"@odata.type": "microsoft.graph.userCloudCommunication"},
   "contacts": [{"@odata.type": "microsoft.graph.contact"}],
   "contactFolders": [{"@odata.type": "microsoft.graph.contactFolder"}],
   "createdObjects": [{"@odata.type": "microsoft.graph.directoryObject"}],

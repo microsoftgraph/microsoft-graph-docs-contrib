@@ -20,6 +20,7 @@ An app can subscribe to changes on the Microsoft Graph resources listed in the t
 > |---|---|---|
 > | Cloud printing [printer][] | Changes when a print job is ready to be downloaded (jobFetchable event): `/print/printers/{id}/jobs` | - |
 > | Cloud printing [printTaskDefinition][] | Changes when there's a valid job in the queue (jobStarted event): `/print/printtaskdefinition/{id}/tasks` | - |
+> | Cloud printing [pullPrintPrinter][] | Changes when a print job is submitted to the pull print printer and is held for release (releaseWait event): `/print/pullPrintPrinters/{id}/jobs` | - |
  > | Copilot [aiInsights][] | Copilot AI insights from meetings that a particular user is part of: `/copilot/users/{userId}/onlineMeetings/getAllAiInsights` <br><br> Copilot AI insights for a particular meeting: `/copilot/users/{userId}/onlineMeetings/{onlineMeetingId}/aiInsights` | Maximum subscription quotas for AI insights across all meetings for a user: <ul><li>Per app and user combination: 1</li><li>Per user (delegated): 10</li><li>Per organization: 10,000 total subscriptions.</li></ul><br><br>Maximum subscription quotas for AI insights of a specific meeting: <ul><li>Per app and user + meeting combination: 1</li><li>Per user and meeting combination (delegated): 1</li><li>Per organization: 10,000 total subscriptions (shared)</li></ul> |
 > | Copilot [aiInteraction][] | Copilot AI interactions that a particular user is part of: `copilot/users/{userId}/interactionHistory/getAllEnterpriseInteractions` <br><br> Copilot AI interactions in an organization: `copilot/interactionHistory/getAllEnterpriseInteractions` | Maximum subscription quotas: <ul><li> Per app and tenant combination (for subscriptions tracking AI interactions across a tenant): 1</li> <li> Per app and user combination (for subscriptions tracking AI interactions a particular user is part of): 1</li> <li> Per user (for subscriptions tracking AI interactions a particular user is part of): 10 subscriptions.</li> <li> Per organization: 10,000 total subscriptions.</li></ul> |
 > | [driveItem][] on OneDrive (personal) | Changes to content within the hierarchy of _any folder_: `/users/{id}/drive/root` | - |
@@ -78,6 +79,7 @@ Some of these resources support rich notifications (notifications with resource 
 [presence]: /graph/api/resources/presence
 [printer]: /graph/api/resources/printer
 [printTaskDefinition]: /graph/api/resources/printtaskdefinition
+[pullPrintPrinter]: /graph/api/resources/pullprintprinter
 [shift]: /graph/api/resources/shift
 [swapShiftsChangeRequest]: /graph/api/resources/swapshiftschangerequest
 [team]: /graph/api/resources/team

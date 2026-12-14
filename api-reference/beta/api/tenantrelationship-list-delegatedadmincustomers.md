@@ -38,6 +38,8 @@ This method supports the `$select`, `$filter`, `$top`, `$orderby`, `$count`, and
 
 `$top` supports up to 300 objects.
 
+The **viewpoint** property is omitted unless explicitly selected and is `null` when selected on this method. Caller-relative role filtering is supported only through [filterByCurrentUser](../api/delegatedadmincustomer-filterbycurrentuser.md), which discovers the signed-in user's assigned GDAP customers and roles.
+
 ## Request headers
 |Name|Description|
 |:---|:---|
@@ -128,4 +130,3 @@ Content-Type: application/json
   ]
 }
 ```
-

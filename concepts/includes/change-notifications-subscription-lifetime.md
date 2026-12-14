@@ -41,6 +41,7 @@ ms.date: 11/07/2024
 | [presence][]                                   | 60 minutes (1 hour)               |
 | Print [printer][]                              | 4,230 minutes (under three days)  |
 | Print [printTaskDefinition][]                  | 4,230 minutes (under three days)  |
+| Print [pullPrintPrinter][]                     | 4,230 minutes (under three days)  |
 | [todoTask][]                                   | 4,230 minutes (under three days) <br/><br/>Webhooks for this resource are only available in the global endpoint and not in the national clouds.  |
 | Microsoft Entra Health Monitoring [alert][health monitoring alert] | 42,300 minutes (under 30 days)    |
 | **baseTask** (deprecated)                      | 4,230 minutes (under three days)  |
@@ -64,6 +65,7 @@ ms.date: 11/07/2024
 [openShiftChangeRequest]: /graph/api/resources/openshiftchangerequest
 [printer]: /graph/api/resources/printer
 [printTaskDefinition]: /graph/api/resources/printtaskdefinition
+[pullPrintPrinter]: /graph/api/resources/pullprintprinter
 [shift]: /graph/api/resources/shift
 [swapShiftsChangeRequest]: /graph/api/resources/swapshiftschangerequest
 [todoTask]: /graph/api/resources/todotask

@@ -1,16 +1,20 @@
 ---
 title: "userCloudCommunication resource type"
+toc.title: "User cloud communication (deprecated)"
+ROBOTS: NOINDEX
 description: "Represents information about the interaction from communications and a user."
 author: "garchiro7"
-ms.date: 03/11/2025
+ms.date: 12/04/2026
 ms.localizationpriority: medium
 ms.subservice: "cloud-communications"
 doc_type: resourcePageType
 ---
 
-# userCloudCommunication resource type
+# userCloudCommunication resource type (deprecated)
 
 Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 

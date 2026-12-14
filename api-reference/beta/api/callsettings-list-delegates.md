@@ -1,16 +1,20 @@
 ---
 title: "List delegates"
+toc.title: "List delegates (deprecated)"
+ROBOTS: NOINDEX
 description: "Get a list of all delegates for a user."
 author: "garchiro7"
-ms.date: 02/01/2025
+ms.date: 12/04/2026
 ms.localizationpriority: medium
 ms.subservice: "cloud-communications"
 doc_type: apiPageType
 ---
 
-# List delegates
+# List delegates (deprecated)
 
 Namespace: microsoft.graph
+
+[!INCLUDE [call-delegation-deprecation](../../includes/call-delegation-deprecation.md)]
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 

@@ -37,7 +37,7 @@ GET /users/{id | userPrincipalName}/sponsorOf
 
 ## Optional query parameters
 
-This method supports the `$filter`, `$count`, `$select`, `$expand`, `$top`, and `$skip` [OData query parameters](/graph/query-parameters) to help customize the response.
+This method supports the `$filter`, `$count`, `$select`, `$expand`, and `$top` [OData query parameters](/graph/query-parameters) to help customize the response.
 
 ## Request headers
 

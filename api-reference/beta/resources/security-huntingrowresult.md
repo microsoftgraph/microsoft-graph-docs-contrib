@@ -14,11 +14,9 @@ Namespace: microsoft.graph.security
 
 [!INCLUDE [beta-disclaimer](../../includes/beta-disclaimer.md)]
 
-Represents a row of the [results](../resources/security-huntingqueryresults.md) from running an [advanced hunting query](../api/security-security-runhuntingquery.md).
+Represents one row in the [results](../resources/security-huntingqueryresults.md) returned by the [runHuntingQuery](../api/security-security-runhuntingquery.md) action or the [getRunHuntingQuery](../api/security-security-getrunhuntingquery.md) function.
 
-This resource is an open type that allows other properties to be passed in.
-
-The content of the results is depended on the submitted KQL query, see [KQL quick reference](/azure/data-explorer/kql-quick-reference).
+This resource is an open type. Each property contains the value of a column returned by the [KQL query](/azure/data-explorer/kql-quick-reference).
 
 ## Properties
 None.

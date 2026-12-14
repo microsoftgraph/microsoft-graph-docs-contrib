@@ -3,6 +3,48 @@
     {
       "ChangeList": [
         {
+          "Id": "00fbe984-70f6-4ba4-ab33-7b693fd669d5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "resourceRoleRiskAnalysisResult",
+          "ChangeType": "Addition",
+          "Description": "Added the [resourceRoleRiskAnalysisResult](https://learn.microsoft.com/en-us/graph/api/resources/resourceroleriskanalysisresult?view=graph-rest-1.0) resource.",
+          "Target": "resourceRoleRiskAnalysisResult"
+        },
+        {
+          "Id": "00fbe984-70f6-4ba4-ab33-7b693fd669d5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "riskAnalysisResult",
+          "ChangeType": "Addition",
+          "Description": "Added the [riskAnalysisResult](https://learn.microsoft.com/en-us/graph/api/resources/riskanalysisresult?view=graph-rest-1.0) resource.",
+          "Target": "riskAnalysisResult"
+        },
+        {
+          "Id": "00fbe984-70f6-4ba4-ab33-7b693fd669d5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "riskAnalysisViolation",
+          "ChangeType": "Addition",
+          "Description": "Added the [riskAnalysisViolation](https://learn.microsoft.com/en-us/graph/api/resources/riskanalysisviolation?view=graph-rest-1.0) resource.",
+          "Target": "riskAnalysisViolation"
+        },
+        {
+          "Id": "00fbe984-70f6-4ba4-ab33-7b693fd669d5",
+          "ApiChange": "Property",
+          "ChangedApiName": "resourceRoleRiskAnalysisResults",
+          "ChangeType": "Addition",
+          "Description": "Added the **resourceRoleRiskAnalysisResults** property to the [accessPackageAssignmentRequest](https://learn.microsoft.com/en-us/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-1.0) resource.",
+          "Target": "accessPackageAssignmentRequest"
+        }
+      ],
+      "Id": "00fbe984-70f6-4ba4-ab33-7b693fd669d5",
+      "Cloud": "Prod",
+      "Version": "v1.0",
+      "CreatedDateTime": "2026-11-20T21:16:01.8355752Z",
+      "WorkloadArea": "Identity and access",
+      "SubArea": "Governance"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "b09fe2d2-2177-4ce6-bc94-25213c30274e",
           "ApiChange": "Resource",
           "ChangedApiName": "resourceRoleRiskAnalysisResult",

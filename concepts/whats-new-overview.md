@@ -3,7 +3,7 @@ title: "What's new in Microsoft Graph"
 description: "Find out what's new in Microsoft Graph APIs, SDKs, documentation, and other resources."
 author: "lauragra"
 ms.localizationpriority: high
-ms.date: 11/17/2026
+ms.date: 12/11/2026
 ms.topic: whats-new
 ---
 
@@ -13,7 +13,7 @@ Microsoft Graph provides a unified programmability model that you can use to acc
 
 For more detailed API-level updates, see the [Microsoft Graph API changelog](https://developer.microsoft.com/graph/changelog/).
 
-For details about previous updates to Microsoft Graph, see [Microsoft Graph what's new history](whats-new-earlier.md).
+For details about previous updates to Microsoft Graph, see [Microsoft Graph what's new history](../concepts/whats-new-earlier.md).
 
 > [!IMPORTANT]
 > Features in _preview_ status are subject to change without notice, and might not be promoted to generally available (GA) status. Don't use preview features in production apps.
@@ -24,6 +24,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs) and [Get printJob](/graph/api/printjob-get) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter) and held until they're released at a member printer.
 
+### Identity and access | Governance
+
+- Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration used by the [lifecyclePolicySubjectCompliance](/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance) resource to report warning compliance outcomes.
+
 ### Microsoft MCP Server for IT Admins
 
 - Updated the [Microsoft MCP Server for IT Admins](/graph/mcp-server/get-started) setup. The server now requires only the `MCP.Server.Access` and `User.Read` delegated permissions, and `EntitlementMgmt-SubjectAccess.ReadWrite` is no longer needed. MCP clients that support Client ID Metadata Documents (CIMD), such as Claude Code, can connect without an app registration.
@@ -32,31 +36,59 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/graph/api/security-security-runhuntingquery) is available only in the global service. This guidance also applies to the [beta action](/graph/api/security-security-runhuntingquery?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
 
+### Teamwork and communications | Messaging
+
+- Added private-channel support to the [add teamsApp](/graph/api/channel-post-enabledapps) and [remove teamsApp](/graph/api/channel-delete-enabledapps) operations.
+
 ## December 2026: New in preview only
 
 ### Applications
 
 - Added **extendRefreshTokenLifetime** property on the [authenticationBehaviors](/graph/api/resources/authenticationbehaviors?view=graph-rest-beta&preserve-view=true) resource to extend or shorten the maximum refresh token lifetime.
 
+### Calendars
+
+- The [List calendars](/graph/api/user-list-calendars?view=graph-rest-beta&preserve-view=true) API can also return all shared calendars.
+
 ### Device and app management | Cloud printing
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs?view=graph-rest-beta&preserve-view=true) and [Get printJob](/graph/api/printjob-get?view=graph-rest-beta&preserve-view=true) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter?view=graph-rest-beta&preserve-view=true) and held until they're released at a member printer.
+
+### Groups
+
+- Added guidance that **disableNesting** can be set only when you [create a security group](/graph/api/group-post-groups?view=graph-rest-beta&preserve-view=true). Apps setting this property also need the `Group-NestingSupport.ReadWrite.All` permission.
 
 ### Identity and access | Identity and sign-in
 
 - Added public-preview documentation for the existing [passwordAuthenticationMethodConfiguration](/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta&preserve-view=true) resource and related methods. Administrators in workforce tenants can read and update a tenant-wide setting that, when enabled, allows users registered only for passwordless authentication methods to change their password through My Sign-ins.
 
+### Identity and access | Partner customer administration
+
+- Added the [filterByCurrentUser](/graph/api/delegatedadmincustomer-filterbycurrentuser?view=graph-rest-beta&preserve-view=true) function to the [delegatedAdminCustomer](/graph/api/resources/delegatedadmincustomer?view=graph-rest-beta&preserve-view=true) resource to discover the customers the signed-in user can administer through GDAP. Select the new **viewpoint** property, of type [delegatedAdminCustomerViewpoint](/graph/api/resources/delegatedadmincustomerviewpoint?view=graph-rest-beta&preserve-view=true), to retrieve the user's distinct assigned role definition IDs, or filter customers by an assigned role.
+
 ### Mailbox import and export
 
 - Updated the [archive mailbox documentation](/graph/work-with-archive-mailboxes?view=graph-rest-beta&preserve-view=true#are-immutable-ids-supported-in-archive-mailboxes) to clarify that immutable IDs aren't supported for archive content because items can move internally between the main and auxiliary archive mailboxes.
+
+### Security | Advanced hunting
+
+- Clarified how to pass optional parameters to [getRunHuntingQuery](/graph/api/security-security-getrunhuntingquery?view=graph-rest-beta&preserve-view=true) and interpret the rows and column metadata in [huntingQueryResults](/graph/api/resources/security-huntingqueryresults?view=graph-rest-beta&preserve-view=true). The API contract is unchanged.
+- Added the [huntingSavedFunction](/graph/api/resources/security-huntingsavedfunction?view=graph-rest-beta&preserve-view=true) resource type and related methods to list, create, get, update, and delete saved Microsoft Defender XDR hunting functions. Use caller-provided IDs and PATCH upsert for repeatable deployments. Application-only callers can manage shared organizational functions.
 
 ### Security | Content management
 
 - Added the `defenderAutomationRule`, `defenderAutomationPlaybook`, and `defenderAutomationIntegration` members to the **repositoryContentType** enumeration. Use them in the **contentTypes** property of [contentManagementRepository](/graph/api/resources/security-contentmanagement-contentmanagementrepository?view=graph-rest-beta&preserve-view=true) to deploy Defender automation content as code.
 
+### Teamwork and communications | Calls and online meetings
+
+- Deprecated the [call delegation APIs](/graph/api/resources/calldelegation-api-overview?view=graph-rest-beta&preserve-view=true). The APIs will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view delegates and delegators. This cmdlet isn't a drop-in replacement for applications that require a Microsoft Graph REST API. Call delegation in Microsoft Teams isn't deprecated.
+
 ### Teamwork and communications | Messaging
 
 - Removed the **hasReplies** property of the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource in favor of the **@microsoft.graph.hasReplies** instance annotation. The annotation returns `true` or `false` when the existence of replies is known and is omitted when unknown.
+- Added the **channelMigrationDetails** property to the [chat](/graph/api/resources/chat?view=graph-rest-beta&preserve-view=true) resource. Use it to identify the channel and team that a chat was migrated to, when the migration occurred, and who initiated it.
+- Added the **migrationDetails** property to the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource to identify messages that were copied to a channel when their chat was converted to a channel.
+- Added the [chatToChannelMigrationEventMessageDetail](/graph/api/resources/chattochannelmigrationeventmessagedetail?view=graph-rest-beta&preserve-view=true) resource type to represent the system event messages that record the migration.
 
 ### Tenants | Tenant governance
 
@@ -75,6 +107,7 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 ### Device and app management | Cloud printing
 
+- Added change notifications support for print jobs on a [pullPrintPrinter](/graph/api/resources/pullprintprinter). Subscribe to `print/pullPrintPrinters/{id}/jobs` to get notified when a print job is submitted to the pull print printer and is held for release. For more information, see [Subscribe to change notifications from cloud printing APIs](/graph/universal-print-webhook-notifications).
 - Added the [pullPrintPrinter](/graph/api/resources/pullprintprinter) resource type and related methods to create and manage virtual printers. Users can submit print jobs to a pull print printer and release them at a member printer.
 - Added support for secure release of print jobs. Set **holdJobsForSecureRelease** on a [printerShare](/graph/api/resources/printershare) to hold submitted jobs, then use [release](/graph/api/printjob-release) to release a job at a printer.
 
@@ -88,6 +121,7 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 ### Identity and access | Governance
 
+- Promoted the **resourceRoleRiskAnalysisResults** property on [accessPackageAssignmentRequest](/graph/api/resources/accesspackageassignmentrequest) from beta to v1.0 to read role-grouped separation-of-duties findings through eligible requestor and approver views. Results include provider report references and violations; empty or withheld results don't establish that access is free of conflicts.
 - Promoted SAP Access Control (SAP AC) support for [externalOriginResourceConnector](/graph/api/resources/externaloriginresourceconnector) from beta to v1.0. Use the `sapAc` connector type to configure connections to SAP AC systems for entitlement management.
 - Promoted [lifecyclePolicy](/graph/api/resources/identitygovernance-lifecyclepolicy), [agentIdentityLifecyclePolicy](/graph/api/resources/identitygovernance-agentidentitylifecyclepolicy), and [guestLifecyclePolicy](/graph/api/resources/identitygovernance-guestlifecyclepolicy) from beta to v1.0 to manage policy-based governance of agent identities and guest users. Use the **lifecyclePolicies** and **lifecyclePolicyPriorityConfigurations** relationships on [lifecycleWorkflowsContainer](/graph/api/resources/identitygovernance-lifecycleworkflowscontainer) and the [lifecyclePolicyPriorityConfiguration](/graph/api/resources/identitygovernance-lifecyclepolicypriorityconfiguration) resource to manage policies and their evaluation order.
 - Promoted the **lifecyclePolicies** relationship on [deletedItemContainer](/graph/api/resources/identitygovernance-deleteditemcontainer) and the [lifecyclePolicy: restore](/graph/api/identitygovernance-lifecyclepolicy-restore) method from beta to v1.0 to retrieve and restore soft-deleted policies.
@@ -159,10 +193,12 @@ Added the **sharingLevel** property to the [calendar](/graph/api/resources/calen
 - Added the **isSingleInstance** property to the [application](/graph/api/resources/application?view=graph-rest-beta&preserve-view=true) resource, inherited by [agentIdentityBlueprint](/graph/api/resources/agentidentityblueprint?view=graph-rest-beta&preserve-view=true). Set it when creating a blueprint to support at most one active agent identity per tenant without an agent identity blueprint principal.
 - Added the **instanceMode** property to the [agentIdentity](/graph/api/resources/agentidentity?view=graph-rest-beta&preserve-view=true) resource and the **instanceMode** enumeration to identify the single-instance or multi-instance topology.
 - Devices now support soft-deletion and restoration. When a device is deleted, it's moved to the [deleted items container](/graph/api/resources/directory?view=graph-rest-beta&preserve-view=true) and can be restored within 30 days. After 30 days, it's permanently deleted.
+- Added the **sponsorOf** relationship to the [group](/graph/api/resources/group?view=graph-rest-beta&preserve-view=true) resource. Use it to discover the directory objects that a group directly sponsors and filter the results by resource type.
 - Added the **isHardDeleteProtectionEnabled** property to the [user](/graph/api/resources/user?view=graph-rest-beta&preserve-view=true) (excluding on-premises synchronized users), [group](/graph/api/resources/group?view=graph-rest-beta&preserve-view=true), [application](/graph/api/resources/application?view=graph-rest-beta&preserve-view=true), and [servicePrincipal](/graph/api/resources/serviceprincipal?view=graph-rest-beta&preserve-view=true) resources. Enable hard deletion protection on existing objects to block permanent deletion for seven days after soft deletion. Once enabled, protection can't be disabled.
 
 ### Identity and access | Governance
 
+- Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration type used by [lifecyclePolicySubjectCompliance](/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance?view=graph-rest-beta&preserve-view=true) in lifecycle policy subject reports. Use the `Prefer: include-unknown-enum-members` request header to retrieve this value.
 - Added the **resourceRoleRiskAnalysisResults** property to the [accessPackageAssignmentRequest](/graph/api/resources/accesspackageassignmentrequest?view=graph-rest-beta&preserve-view=true) resource to read separation of duties (SoD) findings for requested resource roles. Use eligible [caller-specific request views](/graph/api/accesspackageassignmentrequest-filterbycurrentuser?view=graph-rest-beta&preserve-view=true) to retrieve findings, subject to caller authorization and feature availability.
 - Added three predefined tasks to the [Lifecycle Workflows task catalog](/graph/api/resources/identitygovernance-lifecycleworkflows-overview?view=graph-rest-beta&preserve-view=true) to send identity-verification links, request Verified ID presentation, and email verification status to a manager.
 - Added the **Pre-hire identity verification initiation (Preview)** and **New Hire employee onboarding with identity verification (Preview)** Joiner templates to the [Lifecycle Workflows template catalog](/graph/api/resources/identitygovernance-workflowtemplate?view=graph-rest-beta&preserve-view=true).

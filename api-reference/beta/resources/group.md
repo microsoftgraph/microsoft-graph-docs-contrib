@@ -6,7 +6,7 @@ author: "yuhko-msft"
 ms.reviewer: "mbhargav, khotzteam, aadgroupssg"
 ms.subservice: "entra-groups"
 doc_type: resourcePageType
-ms.date: 09/04/2026
+ms.date: 12/08/2026
 ---
 
 # group resource type
@@ -47,6 +47,7 @@ This resource supports:
 | [List owners](../api/group-list-owners.md) | [directoryObject](directoryobject.md) collection | Get the owners of the group from the **owners** navigation property. |
 | [Add owner](../api/group-post-owners.md) | [directoryObject](directoryobject.md) | Add a new owner for the group by posting to the **owners** navigation property (supported for security groups and Microsoft 365 groups only). |
 | [Remove owner](../api/group-delete-owners.md) | None | Remove an owner from a Microsoft 365 group or a security group through the **owners** navigation property. |
+| [List sponsorOf](../api/group-list-sponsorof.md) | [directoryObject](../resources/directoryobject.md) collection | Get the directory objects that a [group](../resources/group.md) directly sponsors. |
 | [List memberships](../api/group-list-memberof.md) | [directoryObject](directoryobject.md) collection | Get the groups, admin roles, and and administrative units that this group is a direct member of from the memberOf navigation property. |
 | [List transitive members](../api/group-list-transitivemembers.md) | [directoryObject](directoryobject.md) collection | Get the users, groups, devices, and service principals that are members, including nested members of this group. |
 | [List transitive memberships](../api/group-list-transitivememberof.md) | [directoryObject](directoryobject.md) collection | List the groups and administrative units that this group is a member of. This operation is transitive and includes the groups that this group is a nested member of. |
@@ -160,7 +161,7 @@ name. |
 | createdDateTime | DateTimeOffset | Timestamp of when the group was created. The value can't be modified and is automatically populated when the group is created. The Timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. <br><br>Returned by default. Read-only. |
 | deletedDateTime | DateTimeOffset | For some Microsoft Entra objects (user, group, application), if the object is deleted, it is first logically deleted, and this property is updated with the date and time when the object was deleted. Otherwise this property is null. If the object is restored, this property is updated to `null`. Inherited from [directoryObject](../resources/directoryobject.md). |
 | description | String | An optional description for the group. <br><br>Returned by default. Supports `$filter` (`eq`, `ne`, `not`, `ge`, `le`, `startsWith`) and `$search`. |
-| disableNesting | Boolean | Indicates whether other groups can be added as members of this group. The default value is `false`. When set to `true`, other groups can't be added as members. You can set this property only for security groups that have **isAssignableToRole** set to `false`. The property is read-only for Microsoft 365 groups and groups that have **isAssignableToRole** set to `true`. Not nullable. <br><br>Requires `$select` to retrieve. Supports `$filter` (`eq`). The least privileged permission to read or write this property is `Group-NestingSupport.ReadWrite.All`. |
+| disableNesting | Boolean | Indicates whether other groups can be added as members of this group. The default value is `false`. When set to `true`, other groups can't be added as members. You can set this property only when you create a security group that has **isAssignableToRole** set to `false`. After the group is created, this property is read-only. Not nullable. <br><br>Requires `$select` to retrieve. Supports `$filter` (`eq`). |
 | displayName | String | The display name for the group. Required. Maximum length is 256 characters. <br><br>Returned by default. Supports `$filter` (`eq`, `ne`, `not`, `ge`, `le`, `in`, `startsWith`, and `eq` on `null` values), `$search`, and `$orderby`. |
 | expirationDateTime | DateTimeOffset | Timestamp of when the group is set to expire. It is `null` for security groups, but for Microsoft 365 groups, it represents when the group is set to expire as defined in the [groupLifecyclePolicy](../resources/grouplifecyclepolicy.md). The Timestamp type represents date and time information using ISO 8601 format and is always in UTC. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. <br><br>Returned by default. Supports `$filter` (`eq`, `ne`, `not`, `ge`, `le`, `in`). Read-only. |
 | groupTypes | String collection | Specifies the group type and its membership. <br><br>If the collection contains `Unified`, the group is a Microsoft 365 group; otherwise, it's either a security group or a distribution group. For details, see [groups overview](groups-overview.md).<br><br>If the collection includes `DynamicMembership`, the group has dynamic membership; otherwise, membership is static. <br><br>Returned by default. Supports `$filter` (`eq`, `not`). |
@@ -246,6 +247,7 @@ name. |
 | rejectedSenders | [directoryObject](directoryobject.md) collection | The list of users or groups not allowed to create posts or calendar events in this group. Nullable |
 | settings | [directorySetting](directorysetting.md) collection | Settings that can govern this group's behavior, like whether members can invite guest users to the group. Nullable. |
 | sites | [site](site.md) collection | The list of SharePoint sites in this group. Access the default site with /sites/root. |
+| sponsorOf | [directoryObject](../resources/directoryobject.md) collection | The directory objects that the group directly sponsors. Can include applications, service principals, users, and their derived types. Doesn't include objects sponsored separately by group members. Read-only. |
 | team | [channel](channel.md) collection | The team associated with this group. |
 | threads | [conversationThread](conversationthread.md) collection | The group's conversation threads. Nullable. |
 | transitiveMemberOf | [directoryObject](directoryobject.md) collection | The groups a group is a member of, either directly or through nested membership. Nullable. |

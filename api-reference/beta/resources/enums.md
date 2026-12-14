@@ -3429,6 +3429,15 @@ Possible values for user account types (group membership), per Windows definitio
 | high |
 | urgent |
 
+### chatMessageMigrationReason values
+
+| Member |
+| ------ |
+| chatToChannelConversion |
+| import |
+| moveToChannel |
+| unknownFutureValue |
+
 ### stagedFeatureName values
 
 | Member |

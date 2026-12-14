@@ -21,7 +21,7 @@ Represents the policy-specific compliance state for a subject. Returned in the *
 | Property | Type | Description |
 |:---|:---|:---|
 | evaluatedDateTime | DateTimeOffset | The date and time when the subject's compliance was evaluated. |
-| status | [microsoft.graph.identityGovernance.lifecyclePolicyComplianceStatus](../resources/enums-identitygovernance.md#lifecyclepolicycompliancestatus-values) | The subject's compliance status. The possible values are: `notEvaluated`, `compliant`, `nonCompliant`, `unknownFutureValue`. |
+| status | microsoft.graph.identityGovernance.lifecyclePolicyComplianceStatus | The subject's compliance status. The possible values are: `notEvaluated`, `compliant`, `nonCompliant`, `unknownFutureValue`, `warning`. Use the `Prefer: include-unknown-enum-members` request header to get the following value or values in this evolvable enum: `warning`. |
 
 ## Relationships
 

@@ -2,6 +2,122 @@
   "changelog": [
     {
       "ChangeList": [
+       {
+          "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+          "ApiChange": "Method",
+          "ChangedApiName": "DELETE",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [delete](https://learn.microsoft.com/en-us/graph/api/subscription-delete?view=graph-rest-beta) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+          "ApiChange": "Method",
+          "ChangedApiName": "getVapidPublicKey",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [get the VAPID public key](https://learn.microsoft.com/en-us/graph/api/subscription-getvapidpublickey?view=graph-rest-beta) for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+          "ApiChange": "Method",
+          "ChangedApiName": "PATCH",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [update](https://learn.microsoft.com/en-us/graph/api/subscription-update?view=graph-rest-beta) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the methods to [get](https://learn.microsoft.com/en-us/graph/api/subscription-get?view=graph-rest-beta) and [list](https://learn.microsoft.com/en-us/graph/api/subscription-list?view=graph-rest-beta) subscriptions for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+          "ApiChange": "Method",
+          "ChangedApiName": "POST",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [create](https://learn.microsoft.com/en-us/graph/api/subscription-post-subscriptions?view=graph-rest-beta) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+          "ApiChange": "Method",
+          "ChangedApiName": "reauthorize",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [reauthorize](https://learn.microsoft.com/en-us/graph/api/subscription-reauthorize?view=graph-rest-beta) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-beta).",
+          "Target": "subscription"
+       }
+      ],
+      "Id": "17af7361-8352-4ced-aefc-fa105041a793",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-19T00:00:00.0000000Z",
+      "WorkloadArea": "Change notifications",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
+       {
+          "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+          "ApiChange": "Method",
+          "ChangedApiName": "DELETE",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [delete](https://learn.microsoft.com/en-us/graph/api/subscription-delete?view=graph-rest-1.0) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+          "ApiChange": "Method",
+          "ChangedApiName": "getVapidPublicKey",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [get the VAPID public key](https://learn.microsoft.com/en-us/graph/api/subscription-getvapidpublickey?view=graph-rest-1.0) for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+          "ApiChange": "Method",
+          "ChangedApiName": "PATCH",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [update](https://learn.microsoft.com/en-us/graph/api/subscription-update?view=graph-rest-1.0) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the methods to [get](https://learn.microsoft.com/en-us/graph/api/subscription-get?view=graph-rest-1.0) and [list](https://learn.microsoft.com/en-us/graph/api/subscription-list?view=graph-rest-1.0) subscriptions for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+          "ApiChange": "Method",
+          "ChangedApiName": "POST",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [create](https://learn.microsoft.com/en-us/graph/api/subscription-post-subscriptions?view=graph-rest-1.0) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+          "ApiChange": "Method",
+          "ChangedApiName": "reauthorize",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [reauthorize](https://learn.microsoft.com/en-us/graph/api/subscription-reauthorize?view=graph-rest-1.0) a subscription for [pullPrintPrinter](https://learn.microsoft.com/en-us/graph/api/resources/pullprintprinter?view=graph-rest-1.0).",
+          "Target": "subscription"
+       }
+      ],
+      "Id": "5325a573-78d1-42c9-bc4b-245912ebf2ac",
+      "Cloud": "Prod",
+      "Version": "1.0",
+      "CreatedDateTime": "2026-11-19T00:00:00.0000000Z",
+      "WorkloadArea": "Change notifications",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
         {
           "Id": "a4d5cbcc-c7f0-499c-9f30-eda3104bbf16",
           "ApiChange": "Member",

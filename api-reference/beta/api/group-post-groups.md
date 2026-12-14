@@ -6,7 +6,7 @@ ms.reviewer: "mbhargav, khotzteam, aadgroupssg"
 ms.localizationpriority: high
 ms.subservice: "entra-groups"
 doc_type: apiPageType
-ms.date: 09/12/2024
+ms.date: 12/08/2026
 ---
 
 # Create group
@@ -22,7 +22,7 @@ Create a new [group](../resources/group.md) as specified in the request body. Yo
 
 This operation returns by default only a subset of the properties for each group. These default properties are noted in the [Properties](../resources/group.md#properties) section. To get properties that are _not_ returned by default, do a [GET operation](group-get.md) and specify the properties in a `$select` OData query option.
 
-**Note**: To create a [team](../resources/team.md), first create a group then add a team to it, see [create team](../api/team-put-teams.md).
+>**Note**: To create a [team](../resources/team.md), first create a group then add a team to it, see [create team](../api/team-put-teams.md).
 
 [!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
@@ -33,11 +33,13 @@ Choose the permission or permissions marked as least privileged for this API. Us
 <!-- { "blockType": "permissions", "name": "group_post_groups" } -->
 [!INCLUDE [permissions-table](../includes/permissions/group-post-groups-permissions.md)]
 
-For an app to create a group with owners or members while it has the *Group.Create* permission, the app must have the privileges to read the object type that it wants to assign as the group owner or member. Therefore:
-+ The app can assign itself as the group's owner or member.
-+ To create the group with users as owners or members, the app must have at least the *User.Read.All* permission.
-+ To create the group with other service principals as owners or members, the app must have at least the *Application.Read.All* permission.
-+ To create the group with either users or service principals as owners or members, the app must have at least the *Directory.Read.All* permission.
+>**Note:** The following permissions apply to specific scenarios:
+> - To set the **disableNesting** property when you create a security group, the app also requires the `Group-NestingSupport.ReadWrite.All` permission.
+> - For an app to create a group with owners or members while it has the `Group.Create` permission, the app must have the privileges to read the object type that it wants to assign as the group owner or member. Therefore:
+>   - The app can assign itself as the group's owner or member.
+>   - To create the group with users as owners or members, the app must have at least the `User.Read.All` permission.
+>   - To create the group with other service principals as owners or members, the app must have at least the `Application.Read.All` permission.
+>   - To create the group with either users or service principals as owners or members, the app must have at least the `Directory.Read.All` permission.
 
 ## HTTP request
 
@@ -75,7 +77,9 @@ The following table lists the properties that are required when you create the [
 > - Creating a Microsoft 365 or security group in a delegated context, signed in as a non-admin user, and without specifying owners automatically adds the calling user as the group owner. An admin user is automatically added as the group owner of a Microsoft 365 group they create but not of a security group.
 >
 > - A non-admin user can't add themselves to the group owners collection. For more information, see the related [known issue](/graph/known-issues#non-admin-user-cant-add-self-as-group-owner-during-group-creation-or-update).
->
+> 
+> - You can set **disableNesting** only in the initial POST request for a security group that has **isAssignableToRole** set to `false`. After the group is created, **disableNesting** is read-only.
+> 
 > - The following properties can't be set in the initial POST request and must be set in a subsequent PATCH request: **accessType**, **allowExternalSenders**, **autoSubscribeNewMembers**, **hideFromAddressLists**, **hideFromOutlookClients**, **isFavorite**, **isSubscribedByMail**, **unseenConversationsCount**, **unseenCount**, **unseenMessagesCount**, **welcomeMessageEnabled**.
 
 Because the **group** resource supports [extensions](/graph/extensibility-overview), you can add custom properties with your own data to the group while creating it.
