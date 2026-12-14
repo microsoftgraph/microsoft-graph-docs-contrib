@@ -1530,7 +1530,8 @@
                 "customDataProvidedResourceUploadSession"
               ],
               "complexTypes": [
-                "accessPackageAssignmentRequestParameters"
+                "accessPackageAssignmentRequestParameters",
+                "serviceManagementReference"
               ]
             },
             {

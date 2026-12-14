@@ -43,12 +43,13 @@ PATCH /identityGovernance/entitlementManagement/accessPackageCatalogs/{accessPac
 ## Request body
 In the request body, supply a JSON representation of the [accessPackageCatalog](../resources/accesspackagecatalog.md) object.
 
-The following table shows the properties that are required when you update the [accessPackageCatalog](../resources/accesspackagecatalog.md).
+Supply only the properties that you want to update.
 
 |Property|Type|Description|
 |:---|:---|:---|
-|displayName|String|The access package catalog name.|
 |description|String|The description of the access package catalog.|
+|displayName|String|The access package catalog name.|
+|serviceManagementReference|[serviceManagementReference](../resources/servicemanagementreference.md)|The reference to the Service Tree object associated with the catalog.|
 
 ## Response
 If successful, this method returns a `204 No Content` response code.

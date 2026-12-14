@@ -46,13 +46,17 @@ POST /identityGovernance/entitlementManagement/accessPackageCatalogs
 
 In the request body, supply a JSON representation of an [accessPackageCatalog](../resources/accesspackagecatalog.md) object.  Include the **displayname**, **description**, and **isExternallyVisible** properties.
 
+To associate the catalog with a Service Tree object, optionally include the **serviceManagementReference** property of type [serviceManagementReference](../resources/servicemanagementreference.md).
+
 ## Response
 
 If successful, this method returns a 200-series response code and a new [accessPackageCatalog](../resources/accesspackagecatalog.md) object in the response body.
 
 ## Examples
 
-### Request
+### Example 1: Create a catalog
+
+#### Request
 
 The following example shows a request.
 
@@ -103,7 +107,7 @@ Content-type: application/json
 
 ---
 
-### Response
+#### Response
 
 The following example shows the response.
 
@@ -126,6 +130,59 @@ Content-type: application/json
   "catalogType": "UserManaged",
   "catalogStatus": "Published",
   "isExternallyVisible": true
+}
+```
+
+### Example 2: Create a catalog with a service management reference
+
+#### Request
+
+The following example creates a catalog associated with a Service Tree service. Set **id** to the service's identifier and **type** to `service`.
+
+<!-- {
+  "blockType": "request",
+  "name": "create_accesspackagecatalog_with_service_management_reference"
+} -->
+
+```http
+POST https://graph.microsoft.com/beta/identityGovernance/entitlementManagement/accessPackageCatalogs
+Content-Type: application/json
+
+{
+  "displayName": "Sales service catalog",
+  "description": "Access packages for the sales service",
+  "isExternallyVisible": false,
+  "serviceManagementReference": {
+    "id": "11111111-2222-4333-8444-555555555555",
+    "type": "service"
+  }
+}
+```
+
+#### Response
+
+<!-- {
+  "blockType": "response",
+  "name": "create_accesspackagecatalog_with_service_management_reference_response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.accessPackageCatalog"
+} -->
+
+```http
+HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "id": "cc30dc98-6d3c-4fa0-bed8-fd76d0efd993",
+  "displayName": "Sales service catalog",
+  "description": "Access packages for the sales service",
+  "catalogType": "UserManaged",
+  "catalogStatus": "Published",
+  "isExternallyVisible": false,
+  "serviceManagementReference": {
+    "id": "11111111-2222-4333-8444-555555555555",
+    "type": "service"
+  }
 }
 ```
 

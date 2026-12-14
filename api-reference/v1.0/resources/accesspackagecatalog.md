@@ -41,6 +41,7 @@ An access package catalog might also have linked resources that are used in thos
 |id|String|Read-only.|
 |isExternallyVisible|Boolean|Whether the access packages in this catalog can be requested by users outside of the tenant.|
 |modifiedDateTime|DateTimeOffset|The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. Read-only. |
+|serviceManagementReference|[serviceManagementReference](../resources/servicemanagementreference.md)|The reference to the Service Tree object associated with the catalog.|
 |state|accessPackageCatalogState|Has the value `published` if the access packages are available for management. The possible values are: `unpublished`, `published`, `unknownFutureValue`.|
 
 ## Relationships
@@ -68,6 +69,9 @@ The following JSON representation shows the resource type.
   "id": "String (identifier)",
   "isExternallyVisible": "Boolean",
   "modifiedDateTime": "String (timestamp)",
-  "state": "String",
+  "serviceManagementReference": {
+    "@odata.type": "microsoft.graph.serviceManagementReference"
+  },
+  "state": "String"
 }
 ```

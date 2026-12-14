@@ -26,6 +26,7 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 ### Identity and access | Governance
 
+- Added the **serviceManagementReference** property to the [accessPackageCatalog](/graph/api/resources/accesspackagecatalog) resource to associate a catalog with a Service Tree object.
 - Added the `warning` member to the **lifecyclePolicyComplianceStatus** enumeration used by the [lifecyclePolicySubjectCompliance](/graph/api/resources/identitygovernance-lifecyclepolicysubjectcompliance) resource to report warning compliance outcomes.
 
 ### Microsoft MCP Server for IT Admins
