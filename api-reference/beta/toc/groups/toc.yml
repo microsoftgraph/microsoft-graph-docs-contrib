@@ -36,6 +36,8 @@ items:
       href: ../../api/group-post-owners.md
     - name: Remove owner
       href: ../../api/group-delete-owners.md
+    - name: List sponsorOf
+      href: ../../api/group-list-sponsorof.md
     - name: List memberships
       href: ../../api/group-list-memberof.md
     - name: List transitive members

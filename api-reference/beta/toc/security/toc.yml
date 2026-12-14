@@ -12,6 +12,10 @@ items:
     items:
     - name: Security
       href: ../../resources/security.md
+    - name: List hunting saved functions
+      href: ../../api/security-list-huntingsavedfunctions.md
+    - name: Create hunting saved function
+      href: ../../api/security-post-huntingsavedfunctions.md
     - name: List workbooks
       href: ../../api/security-list-workbooks.md
     - name: Create workbook
@@ -26,6 +30,20 @@ items:
     href: ../../resources/security-huntingqueryresults.md
   - name: Hunting row result
     href: ../../resources/security-huntingrowresult.md
+  - name: Hunting saved function
+    items:
+    - name: Hunting saved function
+      href: ../../resources/security-huntingsavedfunction.md
+    - name: List
+      href: ../../api/security-list-huntingsavedfunctions.md
+    - name: Create
+      href: ../../api/security-post-huntingsavedfunctions.md
+    - name: Get
+      href: ../../api/security-huntingsavedfunction-get.md
+    - name: Update
+      href: ../../api/security-huntingsavedfunction-update.md
+    - name: Delete
+      href: ../../api/security-delete-huntingsavedfunctions.md
   - name: Single property schema
     href: ../../resources/security-singlepropertyschema.md
 - name: Agentic security
