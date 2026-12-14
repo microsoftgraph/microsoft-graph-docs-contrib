@@ -86,6 +86,7 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 ### Teamwork and communications | Calls and online meetings
 
 - Deprecated the [call delegation APIs](/graph/api/resources/calldelegation-api-overview?view=graph-rest-beta&preserve-view=true). The APIs will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view delegates and delegators. This cmdlet isn't a drop-in replacement for applications that require a Microsoft Graph REST API. Call delegation in Microsoft Teams isn't deprecated.
+- Added support to [subscribe to call events](/graph/changenotifications-for-onlinemeeting#subscribe-to-call-events-across-meetings-channels-and-calls) scoped to a channel or a chat by using the **getAllCallEvents** function, and to [subscribe to per-participant roster changes](/graph/changenotifications-for-onlinemeeting#subscribe-to-per-participant-changes-by-using-getallcalleventsgetallmembers) by using the **getAllCallEvents/getAllMembers** resource.
 
 ### Teamwork and communications | Messaging
 
