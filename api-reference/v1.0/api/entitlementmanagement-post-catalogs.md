@@ -49,11 +49,11 @@ You can specify the following properties when creating an **accessPackageCatalog
 
 |Property|Type|Description|
 |:---|:---|:---|
-|description|String|The description of the access package catalog.|
 |displayName|String|The display name of the access package catalog.|
+|description|String|The description of the access package catalog.|
+|state|accessPackageCatalogState|Has the value `published` if the access packages are available for management. The possible values are: `unpublished` and `published`.|
 |isExternallyVisible|Boolean|Whether the access packages in this catalog can be requested by users outside of the tenant.|
 |serviceManagementReference|[serviceManagementReference](../resources/servicemanagementreference.md)|The reference to the Service Tree object associated with the catalog. Optional.|
-|state|accessPackageCatalogState|Has the value `published` if the access packages are available for management. The possible values are: `unpublished` and `published`.|
 
 ## Response
 
