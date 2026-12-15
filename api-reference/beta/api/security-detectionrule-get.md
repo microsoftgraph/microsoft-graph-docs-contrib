@@ -174,7 +174,17 @@ Content-Type: application/json
       ]
     },
     "incidentConfiguration": {
-      "isExcludedFromIncidentCorrelation": true
+      "isExcludedFromIncidentCorrelation": false,
+      "alertGroupingConfiguration": {
+        "isEnabled": true,
+        "lookbackDuration": "PT5H",
+        "matchingMethod": "selected",
+        "groupByEntities": "machine, user",
+        "groupByAlertFields": "displayName, severity",
+        "groupByCustomFields": [
+          "applicationName"
+        ]
+      }
     }
   }
 }
