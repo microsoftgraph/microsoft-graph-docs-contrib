@@ -71,7 +71,136 @@ If successful, this method returns a `201 Created` response code and a [microsof
 
 ## Examples
 
-### Request
+### Example 1: Create a rule with DNS, registry key, Teams message, and AI agent mappings
+
+The following example maps query result columns to several entity types while retaining a host mapping. Every `*Column` value names a column projected by the query. The query illustrates the mapping configuration; adjust the detection logic and the fields extracted from **AdditionalFields** for your data.
+
+#### Request
+
+<!-- {
+  "blockType": "request",
+  "name": "create_detectionrule_entity_mappings"
+}
+-->
+``` http
+POST https://graph.microsoft.com/beta/security/rules/detectionRules
+Content-Type: application/json
+
+{
+  "displayName": "Related entity investigation",
+  "status": "enabled",
+  "queryCondition": {
+    "queryText": "DeviceEvents | extend AdditionalFields = parse_json(AdditionalFields) | where isnotempty(AdditionalFields.AgentId) | project Timestamp, DeviceId, ReportId, DomainName = tostring(AdditionalFields.DomainName), ResolvedIp = tostring(AdditionalFields.ResolvedIp), RegistryHive = tostring(AdditionalFields.RegistryHive), RegistryKey = tostring(AdditionalFields.RegistryKey), SourceId = tostring(AdditionalFields.SourceId), ChatThreadId = tostring(AdditionalFields.ChatThreadId), MessageId = tostring(AdditionalFields.MessageId), Subject = tostring(AdditionalFields.Subject), DeliveryAction = tostring(AdditionalFields.DeliveryAction), DeliveryLocation = tostring(AdditionalFields.DeliveryLocation), SenderEmailAddress = tostring(AdditionalFields.SenderEmailAddress), AgentId = tostring(AdditionalFields.AgentId), Platform = tostring(AdditionalFields.Platform), AgentIdType = tostring(AdditionalFields.AgentIdType), AgentName = tostring(AdditionalFields.AgentName), TenantId = tostring(AdditionalFields.TenantId), Vendor = tostring(AdditionalFields.Vendor), Instructions = tostring(AdditionalFields.Instructions)"
+  },
+  "schedule": {
+    "frequency": "PT1H"
+  },
+  "detectionAction": {
+    "alertTemplate": {
+      "title": "Related entity investigation",
+      "description": "Investigate the entities associated with the matching event.",
+      "severity": "medium",
+      "tactics": [],
+      "entityMappings": {
+        "hosts": [
+          { "deviceIdColumn": "DeviceId" }
+        ],
+        "dns": [
+          { "domainNameColumn": "DomainName", "ipAddressColumn": "ResolvedIp" }
+        ],
+        "registryKeys": [
+          { "hiveColumn": "RegistryHive", "keyColumn": "RegistryKey" }
+        ],
+        "teamsMessages": [
+          {
+            "teamsMessageSourceIdColumn": "SourceId",
+            "threadIdColumn": "ChatThreadId",
+            "messageIdColumn": "MessageId",
+            "subjectColumn": "Subject",
+            "deliveryActionColumn": "DeliveryAction",
+            "deliveryLocationColumn": "DeliveryLocation",
+            "senderFromAddressColumn": "SenderEmailAddress"
+          }
+        ],
+        "aiAgents": [
+          {
+            "agentIdColumn": "AgentId",
+            "hostingPlatformTypeColumn": "Platform",
+            "agentIdTypeColumn": "AgentIdType",
+            "agentNameColumn": "AgentName",
+            "tenantIdColumn": "TenantId",
+            "vendorColumn": "Vendor",
+            "instructionsColumn": "Instructions"
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+#### Response
+
+The following example shows the response.
+
+> **Note:** The response object shown here is shortened for readability.
+
+<!-- {
+  "blockType": "response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.security.detectionRule"
+}
+-->
+``` http
+HTTP/1.1 201 Created
+Content-Type: application/json
+
+{
+  "@odata.type": "#microsoft.graph.security.detectionRule",
+  "id": "entity-investigation",
+  "detectionAction": {
+    "alertTemplate": {
+      "entityMappings": {
+        "hosts": [
+          { "deviceIdColumn": "DeviceId" }
+        ],
+        "dns": [
+          { "domainNameColumn": "DomainName", "ipAddressColumn": "ResolvedIp" }
+        ],
+        "registryKeys": [
+          { "hiveColumn": "RegistryHive", "keyColumn": "RegistryKey" }
+        ],
+        "teamsMessages": [
+          {
+            "teamsMessageSourceIdColumn": "SourceId",
+            "threadIdColumn": "ChatThreadId",
+            "messageIdColumn": "MessageId",
+            "subjectColumn": "Subject",
+            "deliveryActionColumn": "DeliveryAction",
+            "deliveryLocationColumn": "DeliveryLocation",
+            "senderFromAddressColumn": "SenderEmailAddress"
+          }
+        ],
+        "aiAgents": [
+          {
+            "agentIdColumn": "AgentId",
+            "hostingPlatformTypeColumn": "Platform",
+            "agentIdTypeColumn": "AgentIdType",
+            "agentNameColumn": "AgentName",
+            "tenantIdColumn": "TenantId",
+            "vendorColumn": "Vendor",
+            "instructionsColumn": "Instructions"
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+### Example 2: Create a rule with event grouping and a lookback window
+
+#### Request
 
 The following example creates a rule that runs hourly, evaluates a four-hour query lookback window, groups matching events from each execution into a single alert, and groups generated alerts by selected entities and alert fields.
 
@@ -185,7 +314,7 @@ Content-Type: application/json
 
 ---
 
-### Response
+#### Response
 
 The following example shows the response.
 

@@ -18,12 +18,15 @@ Represents a mapping from columns in a [custom detection rule](../resources/secu
 
 Base type: [entityMapping](../resources/security-entitymapping.md).
 
+Populate **domainNameColumn** to identify the DNS entity. The **ipAddressColumn** property is optional enrichment.
+
 ## Properties
 
 |Property|Type|Description|
 |:---|:---|:---|
 |domainNameColumn|String|Name of the detection query column that maps to the domain name of the alert entity.|
 |hostIpAddressColumn|String|Name of the detection query column that maps to the host IP address of the alert entity.|
+|ipAddressColumn|String|Name of the detection query column that maps to a single resolved IPv4 or IPv6 address for the DNS record, not a serialized list of addresses.|
 |serverIpColumn|String|Name of the detection query column that maps to the server IP address of the alert entity.|
 
 ## Relationships
@@ -45,6 +48,7 @@ The following JSON representation shows the resource type.
   "@odata.type": "#microsoft.graph.security.dnsEntityMapping",
   "domainNameColumn": "String",
   "hostIpAddressColumn": "String",
+  "ipAddressColumn": "String",
   "serverIpColumn": "String"
 }
 ```
