@@ -394,6 +394,24 @@ Namespace: microsoft.graph.security
 | autoDisabled       |
 | unknownFutureValue |
 
+### alertGroupingFields values
+
+| Member             |
+| :----------------- |
+| none               |
+| displayName        |
+| severity           |
+| unknownFutureValue |
+
+### alertGroupingMatchingMethod values
+
+| Member             |
+| :----------------- |
+| allEntities        |
+| ruleOnly           |
+| selected           |
+| unknownFutureValue |
+
 ### eventGroupingKind values
 
 | Member             |
@@ -585,6 +603,34 @@ Namespace: microsoft.graph.security
 | failed             |
 | partiallyFailed    |
 | unknownFutureValue |
+
+### incidentGroupingEntityTypes values
+
+| Member              |
+| :------------------ |
+| none                |
+| url                 |
+| user                |
+| file                |
+| machine             |
+| ip                  |
+| process             |
+| mailbox             |
+| mailCluster         |
+| mailMessage         |
+| securityGroup       |
+| registryValue       |
+| cloudApplication    |
+| oAuthApplication    |
+| cloudLogonSession   |
+| azureResource       |
+| amazonResource      |
+| googleCloudResource |
+| teamsMessage        |
+| iotDevice           |
+| dns                 |
+| aiAgent             |
+| unknownFutureValue  |
 
 ### isolationType values
 

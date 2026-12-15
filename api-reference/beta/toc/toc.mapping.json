@@ -3127,6 +3127,7 @@
           ],
           "complexTypes": [
             "microsoft.graph.security.detectionAction",
+            "microsoft.graph.security.alertGroupingConfiguration",
             "microsoft.graph.security.alertTemplate",
             "microsoft.graph.security.alertCustomDetails",
             "microsoft.graph.security.ruleSchedule",
