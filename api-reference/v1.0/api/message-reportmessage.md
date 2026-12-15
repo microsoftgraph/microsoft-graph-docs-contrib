@@ -2,7 +2,7 @@
 title: "message: reportMessage"
 description: "Report a message as junk, phishing, or not junk, which improves mail filtering."
 author: "evarelaMS"
-ms.date: 11/04/2026
+ms.date: 11/19/2026
 ms.localizationpriority: medium
 ms.subservice: "outlook"
 doc_type: apiPageType
