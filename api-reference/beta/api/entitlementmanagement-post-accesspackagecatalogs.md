@@ -163,7 +163,6 @@ Content-Type: application/json
 
 <!-- {
   "blockType": "response",
-  "name": "create_accesspackagecatalog_with_service_management_reference_response",
   "truncated": true,
   "@odata.type": "microsoft.graph.accessPackageCatalog"
 } -->
