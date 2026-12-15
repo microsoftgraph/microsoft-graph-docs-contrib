@@ -3,6 +3,56 @@
     {
       "ChangeList": [
         {
+          "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "alertGroupingFields",
+          "ChangeType": "Addition",
+          "Description": "Added the **alertGroupingFields** enumeration type.",
+          "Target": "alertGroupingFields"
+        },
+        {
+          "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "alertGroupingMatchingMethod",
+          "ChangeType": "Addition",
+          "Description": "Added the **alertGroupingMatchingMethod** enumeration type.",
+          "Target": "alertGroupingMatchingMethod"
+        },
+        {
+          "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "incidentGroupingEntityTypes",
+          "ChangeType": "Addition",
+          "Description": "Added the **incidentGroupingEntityTypes** enumeration type.",
+          "Target": "incidentGroupingEntityTypes"
+        },
+        {
+          "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
+          "ApiChange": "Resource",
+          "ChangedApiName": "alertGroupingConfiguration",
+          "ChangeType": "Addition",
+          "Description": "Added the [alertGroupingConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/security-alertgroupingconfiguration?view=graph-rest-beta) resource.",
+          "Target": "alertGroupingConfiguration"
+        },
+        {
+          "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
+          "ApiChange": "Property",
+          "ChangedApiName": "alertGroupingConfiguration",
+          "ChangeType": "Addition",
+          "Description": "Added the **alertGroupingConfiguration** property to the [incidentConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/security-incidentconfiguration?view=graph-rest-beta) resource.",
+          "Target": "incidentConfiguration"
+        }
+      ],
+      "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-25T00:00:00.0000000Z",
+      "WorkloadArea": "Security",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "622f95d0-66ff-4ab3-9add-d0e30d3eb9e4",
           "ApiChange": "Resource",
           "ChangedApiName": "huntingSchemaBuiltInFunction",

@@ -14,6 +14,8 @@ Namespace: microsoft.graph
 
 Get a list of the [print jobs](../resources/printjob.md) that are queued for a [pullPrintPrinter](../resources/pullprintprinter.md). Jobs sent to a pull print printer are held until a user releases them at a member printer.
 
+[!INCLUDE [national-cloud-support](../../includes/global-us.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
