@@ -14,7 +14,7 @@ Namespace: microsoft.graph
 
 Report a [message](../resources/message.md) as junk, phishing, or not junk, which improves mail filtering.
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/global-china.md)]
 
 ## Permissions
 

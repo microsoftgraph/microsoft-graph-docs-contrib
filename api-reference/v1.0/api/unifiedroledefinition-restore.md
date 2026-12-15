@@ -14,7 +14,7 @@ Namespace: microsoft.graph
 
 Restore a soft-deleted custom [unifiedRoleDefinition](../resources/unifiedroledefinition.md) object to the active role definitions collection for Microsoft Entra directory role management.
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

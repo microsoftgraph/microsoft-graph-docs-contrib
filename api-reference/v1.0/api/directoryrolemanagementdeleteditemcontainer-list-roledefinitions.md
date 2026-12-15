@@ -14,7 +14,7 @@ Namespace: microsoft.graph
 
 List custom [unifiedRoleDefinition](../resources/unifiedroledefinition.md) objects that have been soft-deleted from Microsoft Entra directory role management. Built-in role definitions can't be deleted and aren't returned.
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 
