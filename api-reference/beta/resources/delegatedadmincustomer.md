@@ -21,7 +21,7 @@ Represents a Microsoft Entra organization that is a customer of a Microsoft part
 |:---|:---|:---|
 |[List](../api/tenantrelationship-list-delegatedadmincustomers.md)|[delegatedAdminCustomer](../resources/delegatedadmincustomer.md) collection|Get a list of the **delegatedAdminCustomer** objects and their properties.|
 |[Get](../api/delegatedadmincustomer-get.md)|[delegatedAdminCustomer](../resources/delegatedadmincustomer.md)|Read the properties and relationships of a **delegatedAdminCustomer** object.|
-|[delegatedAdminCustomer: filterByCurrentUser](../api/delegatedadmincustomer-filterbycurrentuser.md)|[delegatedAdminCustomer](../resources/delegatedadmincustomer.md) collection|Get the customers the signed-in organizational user can administer through qualifying GDAP assignments.|
+|[Filter by current user](../api/delegatedadmincustomer-filterbycurrentuser.md)|[delegatedAdminCustomer](../resources/delegatedadmincustomer.md) collection|Get the customers the signed-in organizational user can administer through qualifying GDAP assignments.|
 
 ## Properties
 |Property|Type|Description|

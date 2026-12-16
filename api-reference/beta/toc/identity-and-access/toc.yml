@@ -4987,7 +4987,7 @@ items:
         href: ../../api/tenantrelationship-list-delegatedadmincustomers.md
       - name: Get
         href: ../../api/delegatedadmincustomer-get.md
-      - name: 'delegatedAdminCustomer: filterByCurrentUser'
+      - name: Filter by current user
         href: ../../api/delegatedadmincustomer-filterbycurrentuser.md
 - name: Partner Center security
   items:

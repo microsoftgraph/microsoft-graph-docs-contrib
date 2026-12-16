@@ -17,6 +17,7 @@ Namespace: microsoft.graph.security
 This type is abstract and can't be instantiated directly. It's the base type for the following entity mapping types:
 
 - [accountEntityMapping](../resources/security-accountentitymapping.md)
+- [aiAgentEntityMapping](../resources/security-aiagententitymapping.md)
 - [amazonResourceEntityMapping](../resources/security-amazonresourceentitymapping.md)
 - [azureResourceEntityMapping](../resources/security-azureresourceentitymapping.md)
 - [cloudApplicationEntityMapping](../resources/security-cloudapplicationentitymapping.md)
@@ -30,8 +31,10 @@ This type is abstract and can't be instantiated directly. It's the base type for
 - [mailMessageEntityMapping](../resources/security-mailmessageentitymapping.md)
 - [oAuthApplicationEntityMapping](../resources/security-oauthapplicationentitymapping.md)
 - [processEntityMapping](../resources/security-processentitymapping.md)
+- [registryKeyEntityMapping](../resources/security-registrykeyentitymapping.md)
 - [registryValueEntityMapping](../resources/security-registryvalueentitymapping.md)
 - [securityGroupEntityMapping](../resources/security-securitygroupentitymapping.md)
+- [teamsMessageEntityMapping](../resources/security-teamsmessageentitymapping.md)
 - [urlEntityMapping](../resources/security-urlentitymapping.md)
 
 ## Properties
