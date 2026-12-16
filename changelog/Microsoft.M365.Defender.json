@@ -3,6 +3,72 @@
     {
       "ChangeList": [
         {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Resource",
+          "ChangedApiName": "aiAgentEntityMapping",
+          "ChangeType": "Addition",
+          "Description": "Added the [aiAgentEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-aiagententitymapping?view=graph-rest-beta) resource.",
+          "Target": "aiAgentEntityMapping"
+        },
+        {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Property",
+          "ChangedApiName": "ipAddressColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the **ipAddressColumn** property to the [dnsEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-dnsentitymapping?view=graph-rest-beta) resource.",
+          "Target": "dnsEntityMapping"
+        },
+        {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Property",
+          "ChangedApiName": "aiAgents",
+          "ChangeType": "Addition",
+          "Description": "Added the **aiAgents** property to the [entityMappingConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/security-entitymappingconfiguration?view=graph-rest-beta) resource.",
+          "Target": "entityMappingConfiguration"
+        },
+        {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Property",
+          "ChangedApiName": "registryKeys",
+          "ChangeType": "Addition",
+          "Description": "Added the **registryKeys** property to the [entityMappingConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/security-entitymappingconfiguration?view=graph-rest-beta) resource.",
+          "Target": "entityMappingConfiguration"
+        },
+        {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Property",
+          "ChangedApiName": "teamsMessages",
+          "ChangeType": "Addition",
+          "Description": "Added the **teamsMessages** property to the [entityMappingConfiguration](https://learn.microsoft.com/en-us/graph/api/resources/security-entitymappingconfiguration?view=graph-rest-beta) resource.",
+          "Target": "entityMappingConfiguration"
+        },
+        {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Resource",
+          "ChangedApiName": "registryKeyEntityMapping",
+          "ChangeType": "Addition",
+          "Description": "Added the [registryKeyEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-registrykeyentitymapping?view=graph-rest-beta) resource.",
+          "Target": "registryKeyEntityMapping"
+        },
+        {
+          "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+          "ApiChange": "Resource",
+          "ChangedApiName": "teamsMessageEntityMapping",
+          "ChangeType": "Addition",
+          "Description": "Added the [teamsMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-teamsmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "teamsMessageEntityMapping"
+        }
+      ],
+      "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-09T09:00:47.7428068Z",
+      "WorkloadArea": "Security",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
           "ApiChange": "Enumeration",
           "ChangedApiName": "alertGroupingFields",

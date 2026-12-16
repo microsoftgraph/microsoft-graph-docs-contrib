@@ -50,6 +50,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 - The [List calendars](/graph/api/user-list-calendars?view=graph-rest-beta&preserve-view=true) API can also return all shared calendars.
 
+### Device and app management | Cloud PC
+
+- Deprecated the `crossRegionDisasterRecoveryReport` member of the [cloudPcDisasterRecoveryReportName](/graph/api/cloudpcreports-retrievecrossregiondisasterrecoveryreport?view=graph-rest-beta&preserve-view=true#cloudpcdisasterrecoveryreportname-values) enumeration type. This enum member is deprecated and will stop returning data on February 16, 2027. Explicit requests using `crossRegionDisasterRecoveryReport` return `400 Bad Request`. Use `disasterRecoveryReport` instead, or omit **reportName** to use its default value.
+
 ### Device and app management | Cloud printing
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs?view=graph-rest-beta&preserve-view=true) and [Get printJob](/graph/api/printjob-get?view=graph-rest-beta&preserve-view=true) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter?view=graph-rest-beta&preserve-view=true) and held until they're released at a member printer.
