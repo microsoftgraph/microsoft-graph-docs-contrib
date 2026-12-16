@@ -92,6 +92,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 - Added the `defenderAutomationRule`, `defenderAutomationPlaybook`, and `defenderAutomationIntegration` members to the **repositoryContentType** enumeration. Use them in the **contentTypes** property of [contentManagementRepository](/graph/api/resources/security-contentmanagement-contentmanagementrepository?view=graph-rest-beta&preserve-view=true) to deploy Defender automation content as code.
 
+### Tasks and plans
+
+- Added the **isFeatured** property to the [task](/graph/api/resources/task?view=graph-rest-beta&preserve-view=true) resource type to feature or unfeature a task. The featured state is shared by all users who can read the task.
+
 ### Teamwork and communications | Calls and online meetings
 
 - Deprecated the [call delegation APIs](/graph/api/resources/calldelegation-api-overview?view=graph-rest-beta&preserve-view=true). The APIs will stop returning data on December 31, 2026. For administrative scenarios, use [Get-CsUserCallingSettings](/powershell/module/microsoftteams/get-csusercallingsettings) in Microsoft Teams PowerShell to view delegates and delegators. This cmdlet isn't a drop-in replacement for applications that require a Microsoft Graph REST API. Call delegation in Microsoft Teams isn't deprecated.

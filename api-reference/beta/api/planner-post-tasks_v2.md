@@ -58,6 +58,7 @@ You can specify the following properties when creating a **task**.
 |planId|String|ID of the plan that contains the task. Required. Immutable after creation.|
 |bucketId|String|ID of the bucket that the task belongs to. Optional.|
 |goalIds|String collection|IDs of the goals that the task is associated with. Optional.|
+|isFeatured|Boolean|Indicates whether the task is featured. Set to `true` to feature the task or `false` to leave it unfeatured. Defaults to `false` when omitted. Optional.|
 |status|plannerTaskStatus|Indicates progress on the task. The possible values are: `notStarted`, `inProgress`, `completed`, `blocked`, `unknownFutureValue`. Optional.|
 |priority|Int32|Priority of the task. Supported values range from 0 (urgent) to 10 (low). Optional.|
 |percentComplete|Int32|Percentage of the task's completion, ranging from 0 to 100. Optional.|
@@ -107,6 +108,7 @@ Content-Type: application/json
 {
   "@odata.type": "#microsoft.graph.task",
   "displayName": "Prepare quarterly report",
+  "isFeatured": true,
   "planId": "b3d9f9a2-3e14-4a4b-9b2b-6b6d9e6a2f31",
   "bucketId": "9c9c7a3d-5b7f-45e9-9df9-9f8b0f7edc9a",
   "status": "notStarted",
@@ -145,6 +147,7 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.task",
   "id": "86d64a5b-109d-39c9-dd43-d7fffb6a1670",
   "displayName": "Prepare quarterly report",
+  "isFeatured": true,
   "planId": "b3d9f9a2-3e14-4a4b-9b2b-6b6d9e6a2f31",
   "bucketId": "9c9c7a3d-5b7f-45e9-9df9-9f8b0f7edc9a",
   "status": "notStarted"
