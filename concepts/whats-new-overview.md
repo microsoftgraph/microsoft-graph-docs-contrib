@@ -52,6 +52,7 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 ### Device and app management | Cloud PC
 
+- Added the [relocate](/graph/api/cloudpc-relocate?view=graph-rest-beta&preserve-view=true) action and [cloudPcBulkRelocate](/graph/api/resources/cloudpcbulkrelocate?view=graph-rest-beta&preserve-view=true) resource type to move one or more Cloud PCs to a different region or network without modifying their associated provisioning policy.
 - Deprecated the `crossRegionDisasterRecoveryReport` member of the [cloudPcDisasterRecoveryReportName](/graph/api/cloudpcreports-retrievecrossregiondisasterrecoveryreport?view=graph-rest-beta&preserve-view=true#cloudpcdisasterrecoveryreportname-values) enumeration type. This enum member is deprecated and will stop returning data on February 16, 2027. Explicit requests using `crossRegionDisasterRecoveryReport` return `400 Bad Request`. Use `disasterRecoveryReport` instead, or omit **reportName** to use its default value.
 
 ### Device and app management | Cloud printing
