@@ -37,6 +37,10 @@ This type is abstract and can't be instantiated directly. It's the base type for
 - [teamsMessageEntityMapping](../resources/security-teamsmessageentitymapping.md)
 - [urlEntityMapping](../resources/security-urlentitymapping.md)
 
+Each mapping property contains the non-empty name of a column returned by the detection query, not a literal identifier value. For example, `"deviceIdColumn": "DeviceId"` maps the query's `DeviceId` column to a host's device identifier.
+
+To map multiple identifiers to the same entity, set multiple properties on one mapping object rather than creating a separate object for each identifier. Each mapping must supply all the properties in at least one supported identifier group for its type. The groups are alternatives; properties within a group are required together. Other properties are optional enrichment and don't satisfy the identifier requirement on their own. See the derived type topics for the supported groups.
+
 ## Properties
 
 None.

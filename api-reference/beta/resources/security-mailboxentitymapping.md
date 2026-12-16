@@ -18,11 +18,17 @@ Represents a mapping from columns in a [custom detection rule](../resources/secu
 
 Base type: [entityMapping](../resources/security-entitymapping.md).
 
+Populate **primaryAddressColumn**. Other properties are optional. Multiple column mappings on the same object describe the same mailbox.
+
 ## Properties
 
 |Property|Type|Description|
 |:---|:---|:---|
+|displayNameColumn|String|Name of the detection query column that maps to the display name of the alert entity.|
+|externalDirectoryObjectIdColumn|String|Name of the detection query column that maps to the external directory object ID of the alert entity.|
 |primaryAddressColumn|String|Name of the detection query column that maps to the primary email address of the alert entity.|
+|riskLevelColumn|String|Name of the detection query column that maps to the risk level of the alert entity.|
+|upnColumn|String|Name of the detection query column that maps to the user principal name (UPN) of the alert entity.|
 
 ## Relationships
 
@@ -41,6 +47,10 @@ The following JSON representation shows the resource type.
 ``` json
 {
   "@odata.type": "#microsoft.graph.security.mailboxEntityMapping",
-  "primaryAddressColumn": "String"
+  "displayNameColumn": "String",
+  "externalDirectoryObjectIdColumn": "String",
+  "primaryAddressColumn": "String",
+  "riskLevelColumn": "String",
+  "upnColumn": "String"
 }
 ```
