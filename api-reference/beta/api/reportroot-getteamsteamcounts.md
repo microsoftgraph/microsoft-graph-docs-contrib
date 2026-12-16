@@ -16,7 +16,7 @@ Namespace: microsoft.graph
 
 Get the number of teams of a particular type in an instance of Microsoft Teams.
 
-[!INCLUDE [national-cloud-support](../../includes/global-china.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

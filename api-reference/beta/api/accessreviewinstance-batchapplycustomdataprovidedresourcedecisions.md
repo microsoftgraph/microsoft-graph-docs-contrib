@@ -20,7 +20,7 @@ Enables reviewers to set the **applyResult** and **applyDescription** on all [ac
 
 This action is part of the unified access reviews surface and is available only through the `/identityGovernance/accessReviews/unified` route. For more information, see [unifiedRoot](../resources/unifiedroot.md).
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/global-us.md)]
 
 ## Permissions
 
