@@ -19,6 +19,7 @@ Represents a collection of custom security attribute conditions that exempt spec
 - [passwordCredentialConfiguration](../resources/passwordCredentialConfiguration.md)
 - [identifierUriRestriction](../resources/identifierurirestriction.md)
 - [audienceRestriction](../resources/audienceRestriction.md)
+- [appManagementCredentialAdditionRestriction](../resources/appmanagementcredentialadditionrestriction.md)
 
 >[!NOTE]
 >Actors with attributes matching any of the defined custom security attributes in the collection are exempt. The collection in this exemption is limited to 5 attributes.

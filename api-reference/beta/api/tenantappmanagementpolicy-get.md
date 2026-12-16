@@ -235,7 +235,28 @@ Content-type: application/json
     },
     "servicePrincipalRestrictions": {
         "passwordCredentials": [],
-        "keyCredentials": []
+        "keyCredentials": [],
+        "credentials": {
+            "credentialAddition": {
+                "state": "enabled",
+                "isStateSetByMicrosoft": false,
+                "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                "excludePasswordCredentials": true,
+                "excludeKeyCredentials": false,
+                "excludeSaml": true,
+                "excludeActors": {
+                    "customSecurityAttributes": []
+                }
+            },
+            "foreignServicePrincipalCredentialAddition": {
+                "state": "enabled",
+                "isStateSetByMicrosoft": false,
+                "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                "excludeActors": {
+                    "customSecurityAttributes": []
+                }
+            }
+        }
     }
 }
 ```

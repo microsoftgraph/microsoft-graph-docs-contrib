@@ -184,6 +184,10 @@ Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled
 
 ## November 2026: New in preview only
 
+### Applications
+
+- Added support for restricting password and certificate additions to service principals through tenant-wide and custom [app management policies](/graph/api/resources/applicationauthenticationmethodpolicy?view=graph-rest-beta&preserve-view=true). Use these restrictions to target service principals regardless of where their backing application is registered, or only those whose backing application is registered in another tenant.
+
 ### Backup and recovery | Microsoft 365 backup and storage
 
 - Added request guidance and examples for using **retentionSettings** when you create or update [Exchange](/graph/api/resources/exchangeprotectionpolicy?view=graph-rest-beta&preserve-view=true), [OneDrive for Business](/graph/api/resources/onedriveforbusinessprotectionpolicy?view=graph-rest-beta&preserve-view=true), and [SharePoint](/graph/api/resources/sharepointprotectionpolicy?view=graph-rest-beta&preserve-view=true) protection policies to configure how long backups are retained.
