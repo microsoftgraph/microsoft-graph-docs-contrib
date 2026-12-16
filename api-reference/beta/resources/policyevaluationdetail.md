@@ -34,7 +34,7 @@ None.
 |isCompliant|Boolean|When `true`, the request complies with the policy. Not nullable.|
 |isEnforced|Boolean|When `true`, the policy assignment uses the `Enforce` enforcement mode. This value doesn't indicate whether the request was denied. Not nullable.|
 |policyLoadingError|String|The policy loading error, if any, truncated to 256 characters.|
-|policyMessage|String|The policy message, such as a deny reason, truncated to 256 characters.|
+|policyMessage|String|The policy message, such as a deny reason, truncated to 256 characters. <br><br> **Note**: Don't include sensitive data in deny reasons because deny reasons appear in the policy evaluation logs.|
 |policyVersion|String|The version of the policy, in `major.minor.patch` format.|
 
 ## Relationships
