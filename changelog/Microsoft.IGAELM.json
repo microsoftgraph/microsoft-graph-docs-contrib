@@ -3,6 +3,32 @@
     {
       "ChangeList": [
         {
+          "Id": "de233047-465f-4ac8-9cb5-48de50488af1",
+          "ApiChange": "Property",
+          "ChangedApiName": "uniqueName",
+          "ChangeType": "Addition",
+          "Description": "Added documentation for the existing **uniqueName** property on the [accessPackage](https://learn.microsoft.com/en-us/graph/api/resources/accesspackage?view=graph-rest-beta&preserve-view=true) resource.",
+          "Target": "accessPackage"
+        },
+        {
+          "Id": "de233047-465f-4ac8-9cb5-48de50488af1",
+          "ApiChange": "Property",
+          "ChangedApiName": "uniqueName",
+          "ChangeType": "Addition",
+          "Description": "Added documentation for the existing **uniqueName** property on the [accessPackageCatalog](https://learn.microsoft.com/en-us/graph/api/resources/accesspackagecatalog?view=graph-rest-beta&preserve-view=true) resource.",
+          "Target": "accessPackageCatalog"
+        }
+      ],
+      "Id": "de233047-465f-4ac8-9cb5-48de50488af1",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-15T22:59:16.2181122Z",
+      "WorkloadArea": "Identity and access",
+      "SubArea": "Governance"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "00fbe984-70f6-4ba4-ab33-7b693fd669d5",
           "ApiChange": "Resource",
           "ChangedApiName": "resourceRoleRiskAnalysisResult",

@@ -56,6 +56,7 @@ To assign a user to an access package, [create an accessPackageAssignmentRequest
 |isRoleScopesVisible|Boolean|Indicates whether role scopes are visible.|
 |modifiedBy|String|The userPrincipalName of the user who last modified this resource. Read-only.|
 |modifiedDateTime|DateTimeOffset|The Timestamp type represents date and time information using ISO 8601 format and is always in UTC time. For example, midnight UTC on Jan 1, 2014 is `2014-01-01T00:00:00Z`. Read-only. |
+|uniqueName|String|A client-provided name that's unique among access packages in the tenant. Can be set during creation, or later if it hasn't already been set. Can't be changed after it's set.|
 
 ## Relationships
 
@@ -84,16 +85,18 @@ The following JSON representation shows the resource type.
 
 ```json
 {
-    "id":"360fa7de-90be-48dc-a2ce-fc40094a93dd",
-    "description":"Sample access package",
-    "displayName":"Access package for testing",
-    "isHidden":false,
-    "catalogId":"662d99e7-6ceb-4c21-9cb4-9b0bbfdefccc",
-    "isRoleScopesVisible":false,
-    "createdDateTime":"2019-01-27T18:19:50.74Z",
-    "modifiedDateTime":"2019-01-27T18:19:50.74Z",
-    "createdBy":"TestGA@example.com",
-    "modifiedBy":"TestGA@example.com"
+    "@odata.type": "#microsoft.graph.accessPackage",
+    "catalogId": "String",
+    "createdBy": "String",
+    "createdDateTime": "String (timestamp)",
+    "description": "String",
+    "displayName": "String",
+    "id": "String (identifier)",
+    "isHidden": "Boolean",
+    "isRoleScopesVisible": "Boolean",
+    "modifiedBy": "String",
+    "modifiedDateTime": "String (timestamp)",
+    "uniqueName": "String"
 }
 ```
 

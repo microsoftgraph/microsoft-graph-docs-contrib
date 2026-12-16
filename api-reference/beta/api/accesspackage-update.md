@@ -47,8 +47,9 @@ The following table shows the properties that can be supplied when you update an
 
 |Property|Type|Description|
 |:---|:---|:---|
-|displayName|String|The access package name.|
 |description|String|The description of the access package.|
+|displayName|String|The access package name.|
+|uniqueName|String|A client-provided name that's unique among access packages in the tenant. Can be set only if it hasn't already been set on this access package. An existing value can't be changed.|
 
 ## Response
 If successful, this method returns a `204 No Content` response code.

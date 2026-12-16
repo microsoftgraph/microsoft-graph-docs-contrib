@@ -62,6 +62,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 - Added guidance that **disableNesting** can be set only when you [create a security group](/graph/api/group-post-groups?view=graph-rest-beta&preserve-view=true). Apps setting this property also need the `Group-NestingSupport.ReadWrite.All` permission.
 
+### Identity and access | Governance
+
+- Added documentation for the existing **uniqueName** property on [accessPackage](/graph/api/resources/accesspackage?view=graph-rest-beta&preserve-view=true) and [accessPackageCatalog](/graph/api/resources/accesspackagecatalog?view=graph-rest-beta&preserve-view=true) to assign stable, client-provided names that are unique among resources of the same type within a tenant.
+
 ### Identity and access | Identity and sign-in
 
 - Added public-preview documentation for the existing [passwordAuthenticationMethodConfiguration](/graph/api/resources/passwordauthenticationmethodconfiguration?view=graph-rest-beta&preserve-view=true) resource and related methods. Administrators in workforce tenants can read and update a tenant-wide setting that, when enabled, allows users registered only for passwordless authentication methods to change their password through My Sign-ins.

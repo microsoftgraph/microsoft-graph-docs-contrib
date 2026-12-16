@@ -46,6 +46,8 @@ POST /identityGovernance/entitlementManagement/accessPackageCatalogs
 
 In the request body, supply a JSON representation of an [accessPackageCatalog](../resources/accesspackagecatalog.md) object.  Include the **displayname**, **description**, and **isExternallyVisible** properties.
 
+You can optionally include **uniqueName**, a client-provided name that's unique among access package catalogs in the tenant. The value can't be changed after it's set.
+
 ## Response
 
 If successful, this method returns a 200-series response code and a new [accessPackageCatalog](../resources/accesspackagecatalog.md) object in the response body.
