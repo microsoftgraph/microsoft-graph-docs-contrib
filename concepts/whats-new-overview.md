@@ -102,6 +102,8 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 - Added the **channelMigrationDetails** property to the [chat](/graph/api/resources/chat?view=graph-rest-beta&preserve-view=true) resource. Use it to identify the channel and team that a chat was migrated to, when the migration occurred, and who initiated it.
 - Added the **migrationDetails** property to the [chatMessage](/graph/api/resources/chatmessage?view=graph-rest-beta&preserve-view=true) resource to identify messages that were copied to a channel when their chat was converted to a channel.
 - Added the [chatToChannelMigrationEventMessageDetail](/graph/api/resources/chattochannelmigrationeventmessagedetail?view=graph-rest-beta&preserve-view=true) resource type to represent the system event messages that record the migration.
+- Added the [channelJoinRequest](/graph/api/resources/channeljoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for channel owners to manage pending requests to join a shared channel.
+- Added the [teamJoinRequest](/graph/api/resources/teamjoinrequest?view=graph-rest-beta&preserve-view=true) resource type and related methods for team owners to manage pending requests to join a team.
 
 ### Tenants | Tenant governance
 

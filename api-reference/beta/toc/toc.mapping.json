@@ -4034,12 +4034,14 @@
           "name": "Messaging",
           "resources": [
             "channel",
+            "channelJoinRequest",
             "chat",
             "deletedChat",
             "chatMessage",
             "pinnedChatMessageInfo",
             "targetedChatMessage",
             "team",
+            "teamJoinRequest",
             "teamworkChannelTag",
             "teamworkTag",
             "teamworkTagMember"
@@ -4088,13 +4090,15 @@
             }
           ],
           "complexTypes": [
+            "channelJoinRequestActionResult",
             "chatMessageBody",
             "chatMigrationSource",
             "chatToChannelMigrationDetails",
             "chatToChannelMigrationEventMessageDetail",
             "forwardToChatResult",
             "migrationDetails",
-            "migrationSource"
+            "migrationSource",
+            "teamJoinRequestActionResult"
           ]
         },
         {
