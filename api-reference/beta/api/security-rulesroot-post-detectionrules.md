@@ -55,7 +55,7 @@ You can specify the following properties and relationships when creating a **det
 |description|String|A user-supplied description of the detection rule. Optional.|
 |detectionAction|[microsoft.graph.security.detectionAction](../resources/security-detectionaction.md)|The actions taken when a detection is made by this rule, including the alert that is created and any automated response actions. Optional.|
 |displayName|String|The display name of the rule. Required.|
-|id|String|The client-provided unique identifier of the rule. Required.|
+|id|String|The client-provided unique identifier of the rule. Optional. If omitted, the service generates an identifier and returns it in the response.|
 |isEnabled|Boolean|**Deprecated.** Use **status** instead. The `isEnabled` property will be removed from this resource on 2026-10-01. Optional.|
 |queryCondition|[microsoft.graph.security.queryCondition](../resources/security-querycondition.md)|The advanced hunting query that defines the detection logic of this rule. Required.|
 |schedule|[microsoft.graph.security.ruleSchedule](../resources/security-ruleschedule.md)|The triggering schedule of this rule. Required.|
