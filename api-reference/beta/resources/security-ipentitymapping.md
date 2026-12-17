@@ -18,6 +18,8 @@ Represents a mapping from columns in a [custom detection rule](../resources/secu
 
 Base type: [entityMapping](../resources/security-entitymapping.md).
 
+Populate **addressColumn**. The **scopeColumn** property is optional; the address alone identifies the IP entity.
+
 ## Properties
 
 |Property|Type|Description|

@@ -64,7 +64,7 @@ To update custom alert grouping, specify the complete **detectionAction**/**inci
 
 To change the lookback window, update **schedule**/**lookback** with an ISO 8601 duration that is at least **schedule**/**frequency**. To change event grouping, update **detectionAction**/**alertTemplate**/**eventGroupingKind** with `alertPerEvent` or `singleAlert`. The `singleAlert` setting groups matching events within one scheduled execution, not across executions.
 
-To update entity mappings, supply **detectionAction**/**alertTemplate**/**entityMappings** with the complete configuration that you want to retain. The supplied configuration replaces the stored mappings; mapping objects aren't merged individually. Omitting **entityMappings** leaves the stored mappings unchanged. An empty configuration (`"entityMappings": {}`) clears the mappings. See [entityMappingConfiguration](../resources/security-entitymappingconfiguration.md).
+To update entity mappings, supply **detectionAction**/**alertTemplate**/**entityMappings** with the complete configuration that you want to retain; the supplied configuration replaces the stored mappings, and mapping objects aren't merged individually. Omitting **entityMappings** leaves the stored mappings unchanged. An empty configuration (`"entityMappings": {}`) clears the mappings. Each property value is a query-column name, not a literal identifier. Multiple properties on one mapping object describe the same entity, and the query must return every mapped column. Each mapping must satisfy a supported [identifier group](../resources/security-entitymapping.md) for its type. See [entityMappingConfiguration](../resources/security-entitymappingconfiguration.md).
 
 ## Response
 
@@ -143,7 +143,7 @@ Content-Type: application/json
 
 #### Request
 
-The following example updates the scheduled-query lookback window and event grouping, and enables custom alert grouping without changing the automatic incident correlation setting.
+The following example updates the lookback window to four hours, groups matching events from each scheduled execution into a single alert, enables custom alert grouping, and excludes the rule's alerts from incident correlation. It also maps multiple host and process identifiers. The existing rule query returns every mapped column.
 
 # [HTTP](#tab/http)
 <!-- {
@@ -162,9 +162,41 @@ Content-Type: application/json
   },
   "detectionAction": {
     "alertTemplate": {
-      "eventGroupingKind": "singleAlert"
+      "eventGroupingKind": "singleAlert",
+      "entityMappings": {
+        "accounts": [
+          {
+            "nameColumn": "AccountName",
+            "ntDomainColumn": "AccountDomain",
+            "sidColumn": "AccountSid"
+          }
+        ],
+        "hosts": [
+          {
+            "deviceIdColumn": "DeviceId",
+            "fullNameColumn": "DeviceName",
+            "nameColumn": "ShortHostName"
+          }
+        ],
+        "files": [
+          {
+            "directoryColumn": "FolderPath",
+            "nameColumn": "FileName",
+            "sha1Column": "SHA1",
+            "sha256Column": "SHA256"
+          }
+        ],
+        "processes": [
+          {
+            "commandLineColumn": "ProcessCommandLine",
+            "idColumn": "ProcessId",
+            "sha1Column": "SHA1"
+          }
+        ]
+      }
     },
     "incidentConfiguration": {
+      "isExcludedFromIncidentCorrelation": true,
       "alertGroupingConfiguration": {
         "isEnabled": true,
         "lookbackDuration": "P1D",
@@ -235,7 +267,7 @@ Content-Type: application/json
   "lastModifiedBy": "alice@contoso.com",
   "lastModifiedDateTime": "2026-05-28T14:30:00Z",
   "queryCondition": {
-    "queryText": "DeviceProcessEvents | where InitiatingProcessFileName in~ ('winword.exe','excel.exe','outlook.exe') | where FileName == 'powershell.exe' | where ProcessCommandLine has '-enc'"
+    "queryText": "DeviceProcessEvents | where InitiatingProcessFileName in~ ('winword.exe','excel.exe','outlook.exe') | where FileName == 'powershell.exe' | where ProcessCommandLine has '-enc' | extend ShortHostName = tostring(split(DeviceName, '.')[0]) | project Timestamp, DeviceId, ReportId, AccountName, AccountDomain, AccountSid, DeviceName, ShortHostName, FileName, FolderPath, SHA1, SHA256, ProcessId, ProcessCommandLine"
   },
   "schedule": {
     "frequency": "PT1H",
@@ -252,7 +284,30 @@ Content-Type: application/json
         "accounts": [
           {
             "nameColumn": "AccountName",
+            "ntDomainColumn": "AccountDomain",
             "sidColumn": "AccountSid"
+          }
+        ],
+        "hosts": [
+          {
+            "deviceIdColumn": "DeviceId",
+            "fullNameColumn": "DeviceName",
+            "nameColumn": "ShortHostName"
+          }
+        ],
+        "files": [
+          {
+            "directoryColumn": "FolderPath",
+            "nameColumn": "FileName",
+            "sha1Column": "SHA1",
+            "sha256Column": "SHA256"
+          }
+        ],
+        "processes": [
+          {
+            "commandLineColumn": "ProcessCommandLine",
+            "idColumn": "ProcessId",
+            "sha1Column": "SHA1"
           }
         ]
       },
