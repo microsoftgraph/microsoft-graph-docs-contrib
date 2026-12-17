@@ -26,8 +26,8 @@ The `sharePointServicePrioritizationReport` is intended for tenants that use Sha
 
 Each report type must be enabled (onboarded) for the tenant before its data is available. Use [enableApiUsageReport](../api/sharepointreportsettings-enableapiusagereport.md) to enable a report metric, [disableApiUsageReport](../api/sharepointreportsettings-disableapiusagereport.md) to disable it, and [List apiUsageReportMetrics](../api/sharepointreportsettings-list-apiusagereportmetrics.md) to check the enablement status. If you request a report type that isn't enabled for the tenant, this method returns a `403 Forbidden` response with the error code `accessDenied` and the message "Tenant is not enabled for this report type."
 
-[!NOTE]
-CSV column headers use PascalCase (for example, `BilledStandardRequestCount`), and JSON properties use camelCase (for example, `billedStandardRequestCount`) to maintain consistency with other Microsoft Graph reporting APIs.
+> [!NOTE]
+> CSV column headers use PascalCase (for example, `BilledStandardRequestCount`), and JSON properties use camelCase (for example, `billedStandardRequestCount`) to maintain consistency with other Microsoft Graph reporting APIs.
 
 [!INCLUDE [national-cloud-support](../../includes/global-only.md)]
 
