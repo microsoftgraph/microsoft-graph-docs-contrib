@@ -18,7 +18,7 @@ Represents a mapping from columns in a [custom detection rule](../resources/secu
 
 Base type: [entityMapping](../resources/security-entitymapping.md).
 
-Populate **domainNameColumn** to identify the DNS entity. The **ipAddressColumn** property is optional enrichment.
+Populate **domainNameColumn** to identify the DNS entity. The **hostIpAddressColumn**, **ipAddressColumn**, and **serverIpColumn** properties provide optional enrichment.
 
 ## Properties
 

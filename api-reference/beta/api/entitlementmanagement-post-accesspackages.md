@@ -53,9 +53,10 @@ You can specify the following properties when creating an **accessPackage**.
 |Property|Type|Description|
 |:---|:---|:---|
 |catalogId|String| Required. The ID of the catalog that's linked to this access package.|
-|displayName|String|Required. The display name of the access package.|
 |description|String|Optional. The description of the access package.|
+|displayName|String|Required. The display name of the access package.|
 |isHidden|Boolean|Optional. Whether the access package is hidden from the requestor.|
+|uniqueName|String|Optional. A client-provided name that's unique among access packages in the tenant. Can't be changed after it's set.|
 
 ## Response
 

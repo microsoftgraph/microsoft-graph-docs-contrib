@@ -29,6 +29,7 @@ Represents a cloud-managed virtual desktop. This Cloud PC is also enrolled in In
 |[Power off](../api/cloudpc-poweroff.md)|None|Power off a specific  Windows Frontline Cloud PC object. This action supports MEM admin scenarios.|
 |[Reboot](../api/cloudpc-reboot.md)|None|Reboot a specific Cloud PC object.|
 |[Rename](../api/cloudpc-rename.md)|None|Rename a specific Cloud PC object. Use this API to update the **displayName** for the Cloud PC entity.|
+|[Relocate](../api/cloudpc-relocate.md)|None|Move a [cloudPC](../resources/cloudpc.md) to a different region or network without modifying its associated provisioning policy.|
 |[Set device name](../api/cloudpc-setdevicename.md)|None|Set the operating system device name of a [Cloud PC](../resources/cloudpc.md).|
 |[Reprovision](../api/cloudpc-reprovision.md)|None|Reprovision a Cloud PC object.|
 |[Resize](../api/cloudpc-resize.md)|None|Upgrade or downgrade an existing [Cloud PC](../resources/cloudpc.md) to a configuration with a new virtual CPU (vCPU) and storage size.|

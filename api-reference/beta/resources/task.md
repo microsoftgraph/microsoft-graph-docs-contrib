@@ -53,6 +53,7 @@ Use the listed methods to create, read, update, and delete tasks. You can create
 |hasChildren|Boolean|Indicates whether the task has subtasks. Read-only.|
 |id|String|The unique identifier of the entity. Read-only. Inherited from [entity](../resources/entity.md)|
 |isCritical|Boolean|Indicates whether the task is on the critical path, as computed from its dependencies. Read-only.|
+|isFeatured|Boolean|Indicates whether the task is featured. Set to `true` to feature the task or `false` to unfeature it. Defaults to `false` when omitted during creation.|
 |lastModifiedBy|[identitySet](../resources/identityset.md)|Identity of the user (or application) who last modified the entity. Read-only.|
 |lastModifiedDateTime|DateTimeOffset|Date and time the entity was last modified. The value is represented in ISO 8601 format and is always in UTC time. Read-only.|
 |notes|[itemBody](../resources/itembody.md)|Additional details or notes about the task.|
@@ -136,6 +137,7 @@ The following JSON representation shows the resource type.
   "parentTaskId": "String",
   "hasChildren": "Boolean",
   "isCritical": "Boolean",
+  "isFeatured": "Boolean",
   "hasChat": "Boolean",
   "capabilities": {
     "@odata.type": "microsoft.graph.taskCapability"

@@ -27,10 +27,10 @@ There are two types of policy controls:
 
 A tenant default policy is a single object that always exists and is disabled by default. It's defined by the [tenantAppManagementPolicy](tenantappmanagementpolicy.md) resource and enforces restrictions on application vs service principal objects. It contains the following two properties:
 
-- **applicationRestrictions** allows targeting applications owned by the tenant (application objects).
-- **servicePrincipalRestrictions** allows targeting provisioned from another tenant (service principal objects).
+- **applicationRestrictions** allows targeting application objects owned by the tenant.
+- **servicePrincipalRestrictions** allows targeting service principal objects owned by the tenant.
 
-These properties enable an organization to separately control the configuration of apps that originate from their tenant vs. their tenant's instance of an externally owned application.
+These properties enable an organization to separately control the configuration of application objects and service principal objects in its tenant.
 
 ## App management policy for applications and service principals
 
@@ -49,7 +49,9 @@ The application authentication methods policy API offers the following restricti
 | :-------------------------- | :---------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------- |
 | asymmetricKeyLifetime       | Enforce a max lifetime range for an asymmetric key (certificate).       | Restrict all new asymmetric key credentials to a maximum of 30 days for applications created after 01/01/2019.                                |
 | audiences                   | Restricts creation or promotion of apps based on signInAudience values. | Restrict all new apps from being configured with multi-tenant audience or prevent existing apps from updating their audience to multi-tenant. |
+| credentialAddition          | Block all credential additions on service principals.                  | Block credential additions to service principals created after January 1, 2026. |
 | customPasswordAddition      | Restrict a custom password secret on application or service principal.  | Restrict all new custom (non-Azure AD generated) password secrets on applications created after 01/01/2015.                                   |
+| foreignServicePrincipalCredentialAddition | Block credential additions on service principals whose backing application is registered in another tenant. | Block credential additions to foreign-backed service principals while leaving home-tenant service principals unaffected. |
 | nonDefaultUriAddition       | Block new identifier URIs for apps except the "default" URI format.     | Block new identifier URIs for apps unless they are of the format `api://{appId}` or `api://{tenantId}/{appId}`.                               |
 | passwordAddition            | Restrict password secrets on applications altogether.                   | Block new passwords on applications created on or after '01/01/2019'.                                                                         |
 | passwordLifetime            | Enforce a max lifetime range for a password secret.                     | Restrict all new password secrets to a maximum of 30 days for applications created after 01/01/2015.                                          |

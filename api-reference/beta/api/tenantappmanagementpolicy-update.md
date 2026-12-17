@@ -42,9 +42,6 @@ PATCH /policies/defaultAppManagementPolicy
 |Authorization|Bearer {token}. Required. Learn more about [authentication and authorization](/graph/auth/auth-concepts).|
 | Content-Type  | application/json. Required. |
 
-> [!IMPORTANT]
-> Service principals with a createdDateTime `null` are treated as having being created on 01/01/2019.
-
 ## Request body
 
 In the request body, supply the values for relevant fields from the [tenantAppManagementPolicy](../resources/tenantAppManagementPolicy.md) that should be updated. Existing properties that are not included in the request body will maintain their previous values. For best performance, don't include unchanged values in the request payload.
@@ -55,7 +52,7 @@ In the request body, supply the values for relevant fields from the [tenantAppMa
 | displayName                  | String                                                                   | The display name of the default policy. Inherited from [policyBase](../resources/policybase.md). |
 | description                  | String                                                                   | The description of the default policy. Inherited from [policyBase](../resources/policybase.md).  |
 | isEnabled                    | Boolean                                                                  | Denotes if the policy is enabled. Default value is false.                                        |
-| servicePrincipalRestrictions | [appManagementConfiguration](../resources/appManagementConfiguration.md) | Restrictions that apply as default to all service principal objects in the tenant.               |
+| servicePrincipalRestrictions | [appManagementServicePrincipalConfiguration](../resources/appmanagementserviceprincipalconfiguration.md) | Restrictions that apply as default to all service principal objects in the tenant.               |
 
 > [!IMPORTANT]
 > Service principals with a createdDateTime `null` are treated as having being created on 01/01/2019.
@@ -68,7 +65,7 @@ If successful, this method returns a `204 No Content` response code. It doesn't 
 
 ### Request
 
-The following example shows a request that configures password credentials, key credentials, identifier URIs, and redirect URI restrictions.
+The following example shows a request that configures password credentials, key credentials, identifier URIs, redirect URI, credential addition, and foreign service principal credential addition restrictions.
 
 # [HTTP](#tab/http)
 
@@ -253,6 +250,34 @@ Content-Type: application/json
                 }
             }
         }
+    },
+    "servicePrincipalRestrictions": {
+        "credentials": {
+            "credentialAddition": {
+                "state": "enabled",
+                "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                "excludePasswordCredentials": true,
+                "excludeKeyCredentials": false,
+                "excludeSaml": true,
+                "excludeActors": {
+                    "customSecurityAttributes": [
+                        {
+                            "@odata.type": "#microsoft.graph.customSecurityAttributeStringValueExemption",
+                            "id": "PolicyExemptions_CredentialAddition",
+                            "operator": "equals",
+                            "value": "Exempt"
+                        }
+                    ]
+                }
+            },
+            "foreignServicePrincipalCredentialAddition": {
+                "state": "enabled",
+                "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                "excludeActors": {
+                    "customSecurityAttributes": []
+                }
+            }
+        }
     }
 }
 ```
@@ -304,4 +329,6 @@ HTTP/1.1 204 No Content
 
 - [tenantAppManagementPolicy](../resources/tenantappmanagementpolicy.md)
 - [appManagementApplicationConfiguration](../resources/appmanagementapplicationconfiguration.md)
+- [appManagementServicePrincipalConfiguration](../resources/appmanagementserviceprincipalconfiguration.md)
 - [redirectUriConfiguration](../resources/redirecturiconfiguration.md)
+- [servicePrincipalCredentialConfiguration](../resources/serviceprincipalcredentialconfiguration.md)
