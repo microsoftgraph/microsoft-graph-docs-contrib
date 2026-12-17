@@ -51,7 +51,7 @@ PATCH /policies/appManagementPolicies/{id}
 | description  | String                                                                   | The description of the policy. Inherited from [policyBase](../resources/policybase.md).  |
 | displayName  | String                                                                   | The display name of the policy. Inherited from [policyBase](../resources/policybase.md). |
 | isEnabled    | Boolean                                                                  | Denotes whether the policy is enabled.                                                   |
-| restrictions | [appManagementConfiguration](../resources/appmanagementconfiguration.md) | Restrictions that apply to an application or service principal object.                   |
+| restrictions | [customAppManagementConfiguration](../resources/customappmanagementconfiguration.md) | Restrictions that apply to an application or service principal object.                   |
 
 ## Response
 
@@ -61,7 +61,7 @@ If successful, this method returns a `204 No Content` response code.
 
 ### Request
 
-The following example shows a request.
+The following example shows a request that configures password credentials, key credentials, identifier URIs, redirect URI, credential addition, and foreign service principal credential addition restrictions.
 
 
 # [HTTP](#tab/http)
@@ -72,9 +72,211 @@ The following example shows a request.
 
 ```http
 PATCH https://graph.microsoft.com/beta/policies/appManagementPolicies/{id}
+Content-Type: application/json
 
 {
-    "isEnabled": false
+    "isEnabled": true,
+    "restrictions": {
+        "passwordCredentials": [
+            {
+                "restrictionType": "passwordAddition",
+                "maxLifetime": null,
+                "restrictForAppsCreatedAfterDateTime": "2021-01-01T10:37:00Z"
+            },
+            {
+                "restrictionType": "passwordLifetime",
+                "maxLifetime": "P90D",
+                "restrictForAppsCreatedAfterDateTime": "2017-01-01T10:37:00Z"
+            },
+            {
+                "restrictionType": "symmetricKeyAddition",
+                "maxLifetime": null,
+                "restrictForAppsCreatedAfterDateTime": "2021-01-01T10:37:00Z"
+            },
+            {
+                "restrictionType": "customPasswordAddition",
+                "maxLifetime": null,
+                "restrictForAppsCreatedAfterDateTime": "2015-01-01T10:37:00Z"
+            },
+            {
+                "restrictionType": "symmetricKeyLifetime",
+                "maxLifetime": "P30D",
+                "restrictForAppsCreatedAfterDateTime": "2015-01-01T10:37:00Z"
+            }
+        ],
+        "keyCredentials": [
+            {
+                "restrictionType": "asymmetricKeyLifetime",
+                "maxLifetime": "P30D",
+                "restrictForAppsCreatedAfterDateTime": "2015-01-01T10:37:00Z"
+            },
+            {
+                "restrictionType": "trustedCertificateAuthority",
+                "restrictForAppsCreatedAfterDateTime": "2019-10-19T10:37:00Z",
+                "certificateBasedApplicationConfigurationIds": [
+                    "eec5ba11-2fc0-4113-83a2-ed986ed13743",
+                    "bb8e164b-f9ed-4b98-bc45-65eddc14f4c1"
+                ],
+                "maxLifetime": null
+            }
+        ],
+        "applicationRestrictions": {
+            "identifierUris": {
+                "nonDefaultUriAddition": {
+                    "restrictForAppsCreatedAfterDateTime": "2024-01-01T10:37:00Z",
+                    "excludeAppsReceivingV2Tokens": true,
+                    "excludeSaml": true,
+                    "excludeActors": {
+                        "customSecurityAttributes": [
+                            {
+                                "@odata.type": "#microsoft.graph.customSecurityAttributeStringValueExemption",
+                                "id": "PolicyExemptions_AppManagementExemption",
+                                "operator": "equals",
+                                "value": "ExemptFromIdentifierUriAdditionRestriction"
+                            }
+                        ]
+                    }
+                }
+            },
+            "redirectUris": {
+                "uriWithBlockedScheme": {
+                    "state": "enabled",
+                    "blockedSchemes": [
+                        "http",
+                        "ftp"
+                    ],
+                    "exemptFormats": [
+                        "http://example.com/login"
+                    ],
+                    "web": {
+                        "blockedSchemes": [
+                            "custom-ftps"
+                        ]
+                    },
+                    "spa": {
+                        "blockedSchemes": [
+                            "myapp"
+                        ],
+                        "exemptFormats": [
+                            "https://spa.example.com/auth"
+                        ]
+                    },
+                    "publicClient": {
+                        "blockedSchemes": [
+                            "msauth"
+                        ],
+                        "exemptFormats": [
+                            "https://public.example.com/auth"
+                        ]
+                    }
+                },
+                "uriWithoutAllowedScheme": {
+                    "state": "enabled",
+                    "allowedSchemes": [
+                        "https"
+                    ],
+                    "web": {
+                        "allowedSchemes": [
+                            "https"
+                        ]
+                    },
+                    "spa": {
+                        "allowedSchemes": [
+                            "https",
+                            "msal"
+                        ]
+                    },
+                    "publicClient": {
+                        "allowedSchemes": [
+                            "myapp"
+                        ]
+                    }
+                },
+                "uriWithBlockedDomain": {
+                    "state": "enabled",
+                    "blockedDomains": [
+                        "contoso-short.com",
+                        "tempuri.org"
+                    ],
+                    "web": {
+                        "blockedDomains": [
+                            "short.contoso.com"
+                        ]
+                    },
+                    "spa": {
+                        "blockedDomains": [
+                            "contoso.dev"
+                        ]
+                    },
+                    "publicClient": {
+                        "blockedDomains": [
+                            "mspreview.contoso.com"
+                        ]
+                    }
+                },
+                "uriWithoutAllowedDomain": {
+                    "state": "enabled",
+                    "allowedDomains": [
+                        "contoso.com",
+                        "login.microsoftonline.com"
+                    ],
+                    "web": {
+                        "allowedDomains": [
+                            "app.contoso.com"
+                        ]
+                    },
+                    "spa": {
+                        "allowedDomains": [
+                            "spa.contoso.com"
+                        ]
+                    },
+                    "publicClient": {
+                        "allowedDomains": [
+                            "app://contoso"
+                        ]
+                    }
+                },
+                "uriWithWildcard": {
+                    "state": "enabled",
+                    "excludeFormats": {
+                        "excludeWildcardsInPath": true,
+                        "excludeWildcardsInPathWithDomains": [
+                            "contoso.com",
+                            "fabrikam.com"
+                        ]
+                    }
+                }
+            }
+        },
+        "servicePrincipalRestrictions": {
+            "credentials": {
+                "credentialAddition": {
+                    "state": "audit",
+                    "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                    "excludePasswordCredentials": true,
+                    "excludeKeyCredentials": false,
+                    "excludeSaml": true,
+                    "excludeActors": {
+                        "customSecurityAttributes": [
+                            {
+                                "@odata.type": "#microsoft.graph.customSecurityAttributeStringValueExemption",
+                                "id": "PolicyExemptions_CredentialAddition",
+                                "operator": "equals",
+                                "value": "Exempt"
+                            }
+                        ]
+                    }
+                },
+                "foreignServicePrincipalCredentialAddition": {
+                    "state": "enabled",
+                    "restrictForServicePrincipalsCreatedAfterDateTime": "2026-07-01T00:00:00Z",
+                    "excludeActors": {
+                        "customSecurityAttributes": []
+                    }
+                }
+            }
+        }
+    }
 }
 ```
 

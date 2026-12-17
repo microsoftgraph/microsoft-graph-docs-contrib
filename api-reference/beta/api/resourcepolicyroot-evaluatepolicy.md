@@ -30,6 +30,9 @@ Choose the permission or permissions marked as least privileged for this API. Us
 
 [!INCLUDE [rbac-resource-policy](../includes/rbac-for-apis/rbac-resource-policy-apis-evaluate.md)]
 
+> [!NOTE]
+> If the policy uses `fetchAsPolicy()` to read live Microsoft Graph data, the calling app also needs the `ResourcePolicyDefinition.ReadWrite.All` permission. For delegated access, the signed-in user also needs the [*Resource Policy Administrator*](/entra/identity/role-based-access-control/permissions-reference#resource-policy-administrator) or [*Global Administrator*](/entra/identity/role-based-access-control/permissions-reference#global-administrator) role. Live reads use the permissions of the configured [customer-owned application](../resources/privilegedreadsetting.md), so a policy might expose data that the caller can't otherwise read. To use simulated responses instead, supply a **fetchResponses** collection.
+
 ## HTTP request
 
 <!-- { "blockType": "ignored" } -->

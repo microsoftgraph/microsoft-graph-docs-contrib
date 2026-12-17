@@ -172,6 +172,8 @@ items:
       href: ../../api/cloudpc-reboot.md
     - name: Rename
       href: ../../api/cloudpc-rename.md
+    - name: Relocate
+      href: ../../api/cloudpc-relocate.md
     - name: Set device name
       href: ../../api/cloudpc-setdevicename.md
     - name: Reprovision
@@ -693,6 +695,8 @@ items:
       href: ../../resources/cloudpcbulkpoweron.md
     - name: Cloud PC bulk reinstall agent
       href: ../../resources/cloudpcbulkreinstallagent.md
+    - name: Cloud PC bulk relocate
+      href: ../../resources/cloudpcbulkrelocate.md
     - name: Cloud PC bulk remote action result
       href: ../../resources/cloudpcbulkremoteactionresult.md
     - name: Cloud PC bulk reprovision

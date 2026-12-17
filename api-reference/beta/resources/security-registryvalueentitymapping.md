@@ -18,12 +18,16 @@ Represents a mapping from columns in a [custom detection rule](../resources/secu
 
 Base type: [entityMapping](../resources/security-entitymapping.md).
 
+Populate **keyColumn** or **valueNameColumn**. Other properties are optional. Multiple column mappings on the same object describe the same registry value.
+
 ## Properties
 
 |Property|Type|Description|
 |:---|:---|:---|
 |keyColumn|String|Name of the detection query column that maps to the registry key of the alert entity.|
+|valueColumn|String|Name of the detection query column that maps to the registry value data of the alert entity.|
 |valueNameColumn|String|Name of the detection query column that maps to the value name of the alert entity.|
+|valueTypeColumn|String|Name of the detection query column that maps to the registry value type of the alert entity.|
 
 ## Relationships
 
@@ -43,6 +47,8 @@ The following JSON representation shows the resource type.
 {
   "@odata.type": "#microsoft.graph.security.registryValueEntityMapping",
   "keyColumn": "String",
-  "valueNameColumn": "String"
+  "valueColumn": "String",
+  "valueNameColumn": "String",
+  "valueTypeColumn": "String"
 }
 ```
