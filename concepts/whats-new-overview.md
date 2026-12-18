@@ -20,6 +20,10 @@ For details about previous updates to Microsoft Graph, see [Microsoft Graph what
 
 ## December 2026: New and generally available
 
+### Change notifications
+
+Use the Copilot change notifications API for meetings AI insights to subscribe to notifications for the generation of meeting AI summaries and receive a notification when the summaries are fully generated and available. For more information, see [Get change notifications for Copilot AI insights using Microsoft Graph](/microsoft-365/copilot/extensibility/api/ai-services/change-notifications/aiinsights-changenotifications).
+
 ### Device and app management | Cloud printing
 
 - Use the [List jobs](/graph/api/pullprintprinter-list-jobs) and [Get printJob](/graph/api/printjob-get) methods to view the print jobs that are submitted to a [pullPrintPrinter](/graph/api/resources/pullprintprinter) and held until they're released at a member printer.

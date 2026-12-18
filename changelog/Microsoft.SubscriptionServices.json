@@ -3,6 +3,56 @@
     {
       "ChangeList": [
        {
+          "Id": "de561a1e-cbef-454e-85a1-5942ae54017d",
+          "ApiChange": "Method",
+          "ChangedApiName": "DELETE",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [delete](https://learn.microsoft.com/en-us/graph/api/subscription-delete?view=graph-rest-1.0) a subscription for [aiInsights](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/change-notifications/aiinsights-changenotifications).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "de561a1e-cbef-454e-85a1-5942ae54017d",
+          "ApiChange": "Method",
+          "ChangedApiName": "PATCH",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [update](https://learn.microsoft.com/en-us/graph/api/subscription-update?view=graph-rest-1.0) a subscription for [aiInsights](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/change-notifications/aiinsights-changenotifications).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "de561a1e-cbef-454e-85a1-5942ae54017d",
+          "ApiChange": "Method",
+          "ChangedApiName": "GET",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the methods to [get](https://learn.microsoft.com/en-us/graph/api/subscription-get?view=graph-rest-1.0) and [list](https://learn.microsoft.com/en-us/graph/api/subscription-list?view=graph-rest-1.0) subscriptions for [aiInsights](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/change-notifications/aiinsights-changenotifications).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "de561a1e-cbef-454e-85a1-5942ae54017d",
+          "ApiChange": "Method",
+          "ChangedApiName": "POST",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [create](https://learn.microsoft.com/en-us/graph/api/subscription-post-subscriptions?view=graph-rest-1.0) a subscription for [aiInsights](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/change-notifications/aiinsights-changenotifications).",
+          "Target": "subscription"
+       },
+       {
+          "Id": "de561a1e-cbef-454e-85a1-5942ae54017d",
+          "ApiChange": "Method",
+          "ChangedApiName": "reauthorize",
+          "ChangeType": "Addition",
+          "Description": "Enabled change notifications support for the method to [reauthorize](https://learn.microsoft.com/en-us/graph/api/subscription-reauthorize?view=graph-rest-1.0) a subscription for [aiInsights](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/ai-services/change-notifications/aiinsights-changenotifications).",
+          "Target": "subscription"
+       }
+      ],
+      "Id": "de561a1e-cbef-454e-85a1-5942ae54017d",
+      "Cloud": "Prod",
+      "Version": "v1.0",
+      "CreatedDateTime": "2026-12-16T00:00:00.0000000Z",
+      "WorkloadArea": "Change notifications",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
+       {
           "Id": "17af7361-8352-4ced-aefc-fa105041a793",
           "ApiChange": "Method",
           "ChangedApiName": "DELETE",
