@@ -660,6 +660,14 @@ items:
     items:
     - name: Report root
       href: ../../resources/reportroot.md
+    - name: Clipchamp activity (preview)
+      items:
+      - name: Get user counts
+        href: ../../api/reportroot-getclipchampactivityusercounts.md
+      - name: Get user counts trend
+        href: ../../api/reportroot-getclipchampactivityusercountstrend.md
+      - name: Get user detail
+        href: ../../api/reportroot-getclipchampactivityuserdetail.md
     - name: Microsoft 365 Copilot usage
       items:
       - name: Get user detail

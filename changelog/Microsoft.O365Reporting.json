@@ -3,6 +3,40 @@
     {
       "ChangeList": [
         {
+          "Id": "652cfd60-a9bc-4721-a530-9117729898f8",
+          "ApiChange": "Method",
+          "ChangedApiName": "getClipchampActivityUserCounts",
+          "ChangeType": "Addition",
+          "Description": "Added the [getClipchampActivityUserCounts](https://learn.microsoft.com/en-us/graph/api/reportroot-getclipchampactivityusercounts?view=graph-rest-beta) method to the [reportRoot](https://learn.microsoft.com/en-us/graph/api/resources/reportroot?view=graph-rest-beta) resource.",
+          "Target": "reportRoot"
+        },
+        {
+          "Id": "652cfd60-a9bc-4721-a530-9117729898f8",
+          "ApiChange": "Method",
+          "ChangedApiName": "getClipchampActivityUserCountsTrend",
+          "ChangeType": "Addition",
+          "Description": "Added the [getClipchampActivityUserCountsTrend](https://learn.microsoft.com/en-us/graph/api/reportroot-getclipchampactivityusercountstrend?view=graph-rest-beta) method to the [reportRoot](https://learn.microsoft.com/en-us/graph/api/resources/reportroot?view=graph-rest-beta) resource.",
+          "Target": "reportRoot"
+        },
+        {
+          "Id": "652cfd60-a9bc-4721-a530-9117729898f8",
+          "ApiChange": "Method",
+          "ChangedApiName": "getClipchampActivityUserDetail",
+          "ChangeType": "Addition",
+          "Description": "Added the [getClipchampActivityUserDetail](https://learn.microsoft.com/en-us/graph/api/reportroot-getclipchampactivityuserdetail?view=graph-rest-beta) method to the [reportRoot](https://learn.microsoft.com/en-us/graph/api/resources/reportroot?view=graph-rest-beta) resource.",
+          "Target": "reportRoot"
+        }
+      ],
+      "Id": "652cfd60-a9bc-4721-a530-9117729898f8",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-04T17:24:23.1451625Z",
+      "WorkloadArea": "Reports",
+      "SubArea": "Microsoft 365 usage reports"
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "f31c6384-2660-4a91-89c2-909583fdf609",
           "ApiChange": "Resource",
           "ChangedApiName": "microsoftAppsFileStorageContainerUsage",
