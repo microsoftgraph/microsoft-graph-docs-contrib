@@ -3441,6 +3441,14 @@
           ]
         },
         {
+          "name": "Automation rules (preview)",
+          "overview": "../../resources/security-automation-rules-overview.md",
+          "resources": [
+            "microsoft.graph.security.automationRoot",
+            "microsoft.graph.security.automation.rule"
+          ]
+        },
+        {
           "name": "Case management",
           "overview": "../../resources/security-casemanagementroot.md",
           "resources": [

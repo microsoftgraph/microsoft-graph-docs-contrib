@@ -1,0 +1,430 @@
+{
+  "changelog": [
+    {
+      "ChangeList": [
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "automation",
+          "ChangeType": "Addition",
+          "Description": "Added the **automation** relationship to the [security](https://learn.microsoft.com/en-us/graph/api/resources/security?view=graph-rest-beta) resource.",
+          "Target": "security"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "automationRoot",
+          "ChangeType": "Addition",
+          "Description": "Added the [automationRoot](https://learn.microsoft.com/en-us/graph/api/resources/security-automationroot?view=graph-rest-beta) resource.",
+          "Target": "automationRoot"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "actionProviderType",
+          "ChangeType": "Addition",
+          "Description": "Added the **actionProviderType** enumeration type.",
+          "Target": "actionProviderType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "actionType",
+          "ChangeType": "Addition",
+          "Description": "Added the **actionType** enumeration type.",
+          "Target": "actionType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "booleanConditionOperator",
+          "ChangeType": "Addition",
+          "Description": "Added the **booleanConditionOperator** enumeration type.",
+          "Target": "booleanConditionOperator"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "caseClassification",
+          "ChangeType": "Addition",
+          "Description": "Added the **caseClassification** enumeration type.",
+          "Target": "caseClassification"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "caseDetermination",
+          "ChangeType": "Addition",
+          "Description": "Added the **caseDetermination** enumeration type.",
+          "Target": "caseDetermination"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "casePriority",
+          "ChangeType": "Addition",
+          "Description": "Added the **casePriority** enumeration type.",
+          "Target": "casePriority"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "caseSeverity",
+          "ChangeType": "Addition",
+          "Description": "Added the **caseSeverity** enumeration type.",
+          "Target": "caseSeverity"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "caseTaskPriority",
+          "ChangeType": "Addition",
+          "Description": "Added the **caseTaskPriority** enumeration type.",
+          "Target": "caseTaskPriority"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "caseTaskStatus",
+          "ChangeType": "Addition",
+          "Description": "Added the **caseTaskStatus** enumeration type.",
+          "Target": "caseTaskStatus"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "clientInfoType",
+          "ChangeType": "Addition",
+          "Description": "Added the **clientInfoType** enumeration type.",
+          "Target": "clientInfoType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "conditionOperator",
+          "ChangeType": "Addition",
+          "Description": "Added the **conditionOperator** enumeration type.",
+          "Target": "conditionOperator"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "propertyArrayChangedChangeType",
+          "ChangeType": "Addition",
+          "Description": "Added the **propertyArrayChangedChangeType** enumeration type.",
+          "Target": "propertyArrayChangedChangeType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "propertyChangedConditionChangeType",
+          "ChangeType": "Addition",
+          "Description": "Added the **propertyChangedConditionChangeType** enumeration type.",
+          "Target": "propertyChangedConditionChangeType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "propertyConditionSupportedProperty",
+          "ChangeType": "Addition",
+          "Description": "Added the **propertyConditionSupportedProperty** enumeration type.",
+          "Target": "propertyConditionSupportedProperty"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "resourceType",
+          "ChangeType": "Addition",
+          "Description": "Added the **resourceType** enumeration type.",
+          "Target": "resourceType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "triggerEventType",
+          "ChangeType": "Addition",
+          "Description": "Added the **triggerEventType** enumeration type.",
+          "Target": "triggerEventType"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "updateAlertClassification",
+          "ChangeType": "Addition",
+          "Description": "Added the **updateAlertClassification** enumeration type.",
+          "Target": "updateAlertClassification"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "updateAlertDetermination",
+          "ChangeType": "Addition",
+          "Description": "Added the **updateAlertDetermination** enumeration type.",
+          "Target": "updateAlertDetermination"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "updateAlertStatus",
+          "ChangeType": "Addition",
+          "Description": "Added the **updateAlertStatus** enumeration type.",
+          "Target": "updateAlertStatus"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "actionRequestPayload",
+          "ChangeType": "Addition",
+          "Description": "Added the [actionRequestPayload](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-actionrequestpayload?view=graph-rest-beta) resource.",
+          "Target": "actionRequestPayload"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "caseTask",
+          "ChangeType": "Addition",
+          "Description": "Added the [caseTask](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-casetask?view=graph-rest-beta) resource.",
+          "Target": "caseTask"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "clientInfo",
+          "ChangeType": "Addition",
+          "Description": "Added the [clientInfo](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-clientinfo?view=graph-rest-beta) resource.",
+          "Target": "clientInfo"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "createCaseTasksActionPayload",
+          "ChangeType": "Addition",
+          "Description": "Added the [createCaseTasksActionPayload](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-createcasetasksactionpayload?view=graph-rest-beta) resource.",
+          "Target": "createCaseTasksActionPayload"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "customField",
+          "ChangeType": "Addition",
+          "Description": "Added the [customField](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-customfield?view=graph-rest-beta) resource.",
+          "Target": "customField"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "customFieldDateTime",
+          "ChangeType": "Addition",
+          "Description": "Added the [customFieldDateTime](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-customfielddatetime?view=graph-rest-beta) resource.",
+          "Target": "customFieldDateTime"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "customFieldNumber",
+          "ChangeType": "Addition",
+          "Description": "Added the [customFieldNumber](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-customfieldnumber?view=graph-rest-beta) resource.",
+          "Target": "customFieldNumber"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "customFieldOptions",
+          "ChangeType": "Addition",
+          "Description": "Added the [customFieldOptions](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-customfieldoptions?view=graph-rest-beta) resource.",
+          "Target": "customFieldOptions"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "customFieldString",
+          "ChangeType": "Addition",
+          "Description": "Added the [customFieldString](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-customfieldstring?view=graph-rest-beta) resource.",
+          "Target": "customFieldString"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "groupCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [groupCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-groupcondition?view=graph-rest-beta) resource.",
+          "Target": "groupCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyArrayChangedCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyArrayChangedCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertyarraychangedcondition?view=graph-rest-beta) resource.",
+          "Target": "propertyArrayChangedCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyArrayCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyArrayCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertyarraycondition?view=graph-rest-beta) resource.",
+          "Target": "propertyArrayCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyChangedCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyChangedCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertychangedcondition?view=graph-rest-beta) resource.",
+          "Target": "propertyChangedCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertycondition?view=graph-rest-beta) resource.",
+          "Target": "propertyCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyConditionBase",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyConditionBase](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertyconditionbase?view=graph-rest-beta) resource.",
+          "Target": "propertyConditionBase"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyDynamicChangedCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyDynamicChangedCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertydynamicchangedcondition?view=graph-rest-beta) resource.",
+          "Target": "propertyDynamicChangedCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "propertyDynamicCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [propertyDynamicCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-propertydynamiccondition?view=graph-rest-beta) resource.",
+          "Target": "propertyDynamicCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "ruleAction",
+          "ChangeType": "Addition",
+          "Description": "Added the [ruleAction](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-ruleaction?view=graph-rest-beta) resource.",
+          "Target": "ruleAction"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "ruleCondition",
+          "ChangeType": "Addition",
+          "Description": "Added the [ruleCondition](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rulecondition?view=graph-rest-beta) resource.",
+          "Target": "ruleCondition"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "ruleTrigger",
+          "ChangeType": "Addition",
+          "Description": "Added the [ruleTrigger](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-ruletrigger?view=graph-rest-beta) resource.",
+          "Target": "ruleTrigger"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "runPlaybookActionPayload",
+          "ChangeType": "Addition",
+          "Description": "Added the [runPlaybookActionPayload](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-runplaybookactionpayload?view=graph-rest-beta) resource.",
+          "Target": "runPlaybookActionPayload"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "sendCaseEmailActionPayload",
+          "ChangeType": "Addition",
+          "Description": "Added the [sendCaseEmailActionPayload](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-sendcaseemailactionpayload?view=graph-rest-beta) resource.",
+          "Target": "sendCaseEmailActionPayload"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "updateAlertActionPayload",
+          "ChangeType": "Addition",
+          "Description": "Added the [updateAlertActionPayload](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-updatealertactionpayload?view=graph-rest-beta) resource.",
+          "Target": "updateAlertActionPayload"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "updateCaseActionPayload",
+          "ChangeType": "Addition",
+          "Description": "Added the [updateCaseActionPayload](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-updatecaseactionpayload?view=graph-rest-beta) resource.",
+          "Target": "updateCaseActionPayload"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Resource",
+          "ChangedApiName": "rule",
+          "ChangeType": "Addition",
+          "Description": "Added the [rule](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rule?view=graph-rest-beta) resource. You can [list rules](https://learn.microsoft.com/en-us/graph/api/security-automationroot-list-rules?view=graph-rest-beta) with filtering, sorting, counts, and paging.",
+          "Target": "rule"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "rules",
+          "ChangeType": "Addition",
+          "Description": "Added the **rules** relationship to the [automationRoot](https://learn.microsoft.com/en-us/graph/api/resources/security-automationroot?view=graph-rest-beta) resource.",
+          "Target": "automationRoot"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Method",
+          "ChangedApiName": "Delete a security automation rule",
+          "ChangeType": "Addition",
+          "Description": "Added the [Delete rule](https://learn.microsoft.com/en-us/graph/api/security-automation-rule-delete?view=graph-rest-beta) operation to the [rule](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rule?view=graph-rest-beta) resource.",
+          "Target": "rule"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Method",
+          "ChangedApiName": "Get a security automation rule",
+          "ChangeType": "Addition",
+          "Description": "Added the [Get rule](https://learn.microsoft.com/en-us/graph/api/security-automation-rule-get?view=graph-rest-beta) operation to the [rule](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rule?view=graph-rest-beta) resource.",
+          "Target": "rule"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Method",
+          "ChangedApiName": "Create or update a security automation rule",
+          "ChangeType": "Addition",
+          "Description": "Added the [Upsert rule](https://learn.microsoft.com/en-us/graph/api/security-automation-rule-update?view=graph-rest-beta) operation to the [rule](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rule?view=graph-rest-beta) resource.",
+          "Target": "rule"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Method",
+          "ChangedApiName": "List security automation rules",
+          "ChangeType": "Addition",
+          "Description": "Added the [List security automation rules](https://learn.microsoft.com/en-us/graph/api/security-automationroot-list-rules?view=graph-rest-beta) operation to the [rule](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rule?view=graph-rest-beta) resource.",
+          "Target": "rule"
+        },
+        {
+          "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+          "ApiChange": "Method",
+          "ChangedApiName": "Create a security automation rule",
+          "ChangeType": "Addition",
+          "Description": "Added the [Create rule](https://learn.microsoft.com/en-us/graph/api/security-automationroot-post-rules?view=graph-rest-beta) operation to the [rule](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-rule?view=graph-rest-beta) resource.",
+          "Target": "rule"
+        }
+      ],
+      "Id": "1e3569f6-a2c7-4dee-a7bb-f7a4f9f674be",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-03T10:53:21.0857480Z",
+      "WorkloadArea": "Security",
+      "SubArea": "Security automation"
+    }
+  ]
+}

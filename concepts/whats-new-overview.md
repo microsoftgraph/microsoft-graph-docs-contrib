@@ -101,6 +101,10 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 
 - Added the `defenderAutomationRule`, `defenderAutomationPlaybook`, and `defenderAutomationIntegration` members to the **repositoryContentType** enumeration. Use them in the **contentTypes** property of [contentManagementRepository](/graph/api/resources/security-contentmanagement-contentmanagementrepository?view=graph-rest-beta&preserve-view=true) to deploy Defender automation content as code.
 
+### Security | Security automation
+
+- Added [security automation rules](/graph/api/resources/security-automation-rules-overview?view=graph-rest-beta&preserve-view=true) in public preview to automate responses to alerts and cases. You can [list rules](/graph/api/security-automationroot-list-rules?view=graph-rest-beta&preserve-view=true) with filtering, sorting, counts, and paging.
+
 ### Tasks and plans
 
 - Added the **isFeatured** property to the [task](/graph/api/resources/task?view=graph-rest-beta&preserve-view=true) resource type to feature or unfeature a task. The featured state is shared by all users who can read the task.
