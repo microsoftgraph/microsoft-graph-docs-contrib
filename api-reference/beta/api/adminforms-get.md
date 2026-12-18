@@ -102,20 +102,17 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 
 {
-  "value": {
-    "@odata.type": "#microsoft.graph.adminForms",
-    "id": "7ef97113-d231-e67c-535d-7c051d9e22be",
+    "@odata.context": "https://graph.microsoft.com/beta/$metadata#admin/forms/$entity",
+    "@microsoft.graph.tips": "Use $select to choose only the properties your app needs, as this can lead to performance improvements. For example: GET admin/forms?$select=settings,id",
     "settings": {
-      "@odata.type": "microsoft.graph.formsSettings",
-      "isExternalSendFormEnabled": true,
-      "isExternalShareCollaborationEnabled": false,
-      "isExternalShareResultEnabled": false,
-      "isExternalShareTemplateEnabled": true,
-      "isRecordIdentityByDefaultEnabled": true,
-      "isBingImageSearchEnabled": true,
-      "isInOrgFormsPhishingScanEnabled": false
+        "isExternalSendFormEnabled": true,
+        "isExternalShareCollaborationEnabled": false,
+        "isExternalShareResultEnabled": false,
+        "isExternalShareTemplateEnabled": true,
+        "isRecordIdentityByDefaultEnabled": true,
+        "isBingImageSearchEnabled": true,
+        "isInOrgFormsPhishingScanEnabled": false
     }
-  }
 }
 ```
 
