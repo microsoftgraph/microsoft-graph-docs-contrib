@@ -69,6 +69,672 @@
     {
       "ChangeList": [
         {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "aadTenantIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **aadTenantIdColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "cloudAppAccountIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **cloudAppAccountIdColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "displayNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **displayNameColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "fullNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **fullNameColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "isDomainJoinedColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **isDomainJoinedColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "objectGuidColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **objectGuidColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "puidColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **puidColumn** property to the [accountEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-accountentitymapping?view=graph-rest-beta) resource.",
+          "Target": "accountEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "instanceNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **instanceNameColumn** property to the [cloudApplicationEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-cloudapplicationentitymapping?view=graph-rest-beta) resource.",
+          "Target": "cloudApplicationEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "saasIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **saasIdColumn** property to the [cloudApplicationEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-cloudapplicationentitymapping?view=graph-rest-beta) resource.",
+          "Target": "cloudApplicationEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "deviceIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **deviceIdColumn** property to the [fileEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-fileentitymapping?view=graph-rest-beta) resource.",
+          "Target": "fileEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "deviceNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **deviceNameColumn** property to the [fileEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-fileentitymapping?view=graph-rest-beta) resource.",
+          "Target": "fileEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "directoryColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **directoryColumn** property to the [fileEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-fileentitymapping?view=graph-rest-beta) resource.",
+          "Target": "fileEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "locationColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **locationColumn** property to the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "locationTypeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **locationTypeColumn** property to the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "projectIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **projectIdColumn** property to the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "projectNumberColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **projectNumberColumn** property to the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "resourceNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **resourceNameColumn** property to the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "resourceTypeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **resourceTypeColumn** property to the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "azureIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **azureIdColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "deviceIpColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **deviceIpColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "fullNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **fullNameColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "isDomainJoinedColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **isDomainJoinedColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "omsAgentIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **omsAgentIdColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "osFamilyColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **osFamilyColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "osVersionColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **osVersionColumn** property to the [hostEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-hostentitymapping?view=graph-rest-beta) resource.",
+          "Target": "hostEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "displayNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **displayNameColumn** property to the [mailboxEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailboxentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailboxEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "externalDirectoryObjectIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **externalDirectoryObjectIdColumn** property to the [mailboxEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailboxentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailboxEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "riskLevelColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **riskLevelColumn** property to the [mailboxEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailboxentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailboxEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "upnColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **upnColumn** property to the [mailboxEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailboxentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailboxEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "clusterGroupColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **clusterGroupColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "clusterQueryEndTimeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **clusterQueryEndTimeColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "clusterQueryStartTimeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **clusterQueryStartTimeColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "clusterSourceIdentifierColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **clusterSourceIdentifierColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "clusterSourceTypeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **clusterSourceTypeColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "countByDeliveryLocationColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **countByDeliveryLocationColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "countByDeliveryStatusColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **countByDeliveryStatusColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "countByProtectionStatusColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **countByProtectionStatusColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "countByThreatTypeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **countByThreatTypeColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "emailClusterIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **emailClusterIdColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "isVolumeAnomalyColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **isVolumeAnomalyColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "mailCountColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **mailCountColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "networkMessageIdsColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **networkMessageIdsColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "queryTimeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **queryTimeColumn** property to the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "antispamDirectionColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **antispamDirectionColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "bodyFingerprintBin1Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **bodyFingerprintBin1Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "bodyFingerprintBin2Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **bodyFingerprintBin2Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "bodyFingerprintBin3Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **bodyFingerprintBin3Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "bodyFingerprintBin4Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **bodyFingerprintBin4Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "bodyFingerprintBin5Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **bodyFingerprintBin5Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "deliveryActionColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **deliveryActionColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "deliveryLocationColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **deliveryLocationColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "internetMessageIdColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **internetMessageIdColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "languageColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **languageColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "p1SenderColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **p1SenderColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "p1SenderDisplayNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **p1SenderDisplayNameColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "p1SenderDomainColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **p1SenderDomainColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "p2SenderDisplayNameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **p2SenderDisplayNameColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "p2SenderDomainColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **p2SenderDomainColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "receivedDateColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **receivedDateColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "senderIpv4Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **senderIpv4Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "senderIpv6Column",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **senderIpv6Column** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "threatDetectionMethodsColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **threatDetectionMethodsColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "threatsColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **threatsColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "urlsColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **urlsColumn** property to the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "nameColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **nameColumn** property to the [oAuthApplicationEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-oauthapplicationentitymapping?view=graph-rest-beta) resource.",
+          "Target": "oAuthApplicationEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "commandLineColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **commandLineColumn** property to the [processEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-processentitymapping?view=graph-rest-beta) resource.",
+          "Target": "processEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "createdDateTimeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **createdDateTimeColumn** property to the [processEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-processentitymapping?view=graph-rest-beta) resource.",
+          "Target": "processEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "elevationTokenColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **elevationTokenColumn** property to the [processEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-processentitymapping?view=graph-rest-beta) resource.",
+          "Target": "processEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "idColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **idColumn** property to the [processEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-processentitymapping?view=graph-rest-beta) resource.",
+          "Target": "processEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "valueColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **valueColumn** property to the [registryValueEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-registryvalueentitymapping?view=graph-rest-beta) resource.",
+          "Target": "registryValueEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "valueTypeColumn",
+          "ChangeType": "Addition",
+          "Description": "Added the optional **valueTypeColumn** property to the [registryValueEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-registryvalueentitymapping?view=graph-rest-beta) resource.",
+          "Target": "registryValueEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "hostIpAddressColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **hostIpAddressColumn** property nullable on the [dnsEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-dnsentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "dnsEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "serverIpColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **serverIpColumn** property nullable on the [dnsEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-dnsentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "dnsEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "fullResourceNameColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **fullResourceNameColumn** property nullable on the [googleCloudResourceEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-googlecloudresourceentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "googleCloudResourceEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "queryColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **queryColumn** property nullable on the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "sourceColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **sourceColumn** property nullable on the [mailClusterEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailclusterentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "mailClusterEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "networkMessageIdColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **networkMessageIdColumn** property nullable on the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "recipientColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **recipientColumn** property nullable on the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "senderColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **senderColumn** property nullable on the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "subjectColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **subjectColumn** property nullable on the [mailMessageEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-mailmessageentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "mailMessageEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "keyColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **keyColumn** property nullable on the [registryValueEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-registryvalueentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "registryValueEntityMapping"
+        },
+        {
+          "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+          "ApiChange": "Property",
+          "ChangedApiName": "valueNameColumn",
+          "ChangeType": "Change",
+          "Description": "Made the **valueNameColumn** property nullable on the [registryValueEntityMapping](https://learn.microsoft.com/en-us/graph/api/resources/security-registryvalueentitymapping?view=graph-rest-beta) resource to support alternative identifier mappings.",
+          "Target": "registryValueEntityMapping"
+        }
+      ],
+      "Id": "f5e9ba20-7ab7-43bb-965f-56eb5203a8c6",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-11-26T11:11:58.3961880Z",
+      "WorkloadArea": "Security",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "aa4c2bfc-3181-4249-839f-7fd907b8a798",
           "ApiChange": "Enumeration",
           "ChangedApiName": "alertGroupingFields",

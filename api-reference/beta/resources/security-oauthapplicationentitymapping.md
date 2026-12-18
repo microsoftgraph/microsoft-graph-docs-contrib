@@ -18,10 +18,13 @@ Represents a mapping from columns in a [custom detection rule](../resources/secu
 
 Base type: [entityMapping](../resources/security-entitymapping.md).
 
+Populate **oAuthAppIdColumn**. The **nameColumn** property is optional and doesn't identify the application on its own.
+
 ## Properties
 
 |Property|Type|Description|
 |:---|:---|:---|
+|nameColumn|String|Name of the detection query column that maps to the name of the alert entity.|
 |oAuthAppIdColumn|String|Name of the detection query column that maps to the OAuth application ID of the alert entity.|
 
 ## Relationships
@@ -41,6 +44,7 @@ The following JSON representation shows the resource type.
 ``` json
 {
   "@odata.type": "#microsoft.graph.security.oAuthApplicationEntityMapping",
+  "nameColumn": "String",
   "oAuthAppIdColumn": "String"
 }
 ```

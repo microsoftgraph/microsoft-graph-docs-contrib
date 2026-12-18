@@ -22,6 +22,7 @@ Inherits from [appManagementConfiguration](appmanagementconfiguration.md).
 ## Properties
 | Property                                    | Type                                                                              | Description                                                                   |
 | :------------------------------------------ | :-------------------------------------------------------------------------------- | :---------------------------------------------------------------------------- |
+| credentials                                 | [servicePrincipalCredentialConfiguration](../resources/serviceprincipalcredentialconfiguration.md) | Configuration object for credential-addition restrictions for a service principal. |
 | keyCredentials                              | [keyCredentialConfiguration](keyCredentialConfiguration.md) collection            | Collection of certificate credential restrictions settings to be applied to an application or service principal. Inherited from [appManagementConfiguration](../resources/appmanagementconfiguration.md).|
 | passwordCredentials                         | [passwordCredentialConfiguration](passwordCredentialConfiguration.md) collection  | Collection of password restrictions settings to be applied to an application or service principal. Inherited from [appManagementConfiguration](../resources/appmanagementconfiguration.md).|
 
@@ -47,7 +48,9 @@ The following JSON representation shows the resource type.
     {
       "@odata.type": "microsoft.graph.keyCredentialConfiguration"
     }
-  ]
+  ],
+  "credentials": {
+    "@odata.type": "microsoft.graph.servicePrincipalCredentialConfiguration"
+  }
 }
 ```
-

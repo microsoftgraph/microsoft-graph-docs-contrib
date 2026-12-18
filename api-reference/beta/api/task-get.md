@@ -82,6 +82,7 @@ Content-Type: application/json
   "@odata.type": "#microsoft.graph.task",
   "id": "86d64a5b-109d-39c9-dd43-d7fffb6a1670",
   "displayName": "Product launch",
+  "isFeatured": true,
   "planId": "b3d9f9a2-3e14-4a4b-9b2b-6b6d9e6a2f31",
   "bucketId": "9c9c7a3d-5b7f-45e9-9df9-9f8b0f7edc9a",
   "status": "notStarted"

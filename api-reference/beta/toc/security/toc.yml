@@ -758,6 +758,8 @@ items:
       href: ../../resources/security-accountobjectidaction.md
     - name: Account sid action
       href: ../../resources/security-accountsidaction.md
+    - name: Ai agent entity mapping
+      href: ../../resources/security-aiagententitymapping.md
     - name: Alert custom details
       href: ../../resources/security-alertcustomdetails.md
     - name: Alert grouping configuration
@@ -816,6 +818,8 @@ items:
       href: ../../resources/security-processentitymapping.md
     - name: Query condition
       href: ../../resources/security-querycondition.md
+    - name: Registry key entity mapping
+      href: ../../resources/security-registrykeyentitymapping.md
     - name: Registry value entity mapping
       href: ../../resources/security-registryvalueentitymapping.md
     - name: Response action
@@ -826,6 +830,8 @@ items:
       href: ../../resources/security-securitygroupentitymapping.md
     - name: Stop and quarantine file action
       href: ../../resources/security-stopandquarantinefileaction.md
+    - name: Teams message entity mapping
+      href: ../../resources/security-teamsmessageentitymapping.md
     - name: URL entity mapping
       href: ../../resources/security-urlentitymapping.md
 - name: Data security and compliance

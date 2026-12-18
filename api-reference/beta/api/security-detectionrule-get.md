@@ -57,6 +57,8 @@ Don't supply a request body for this method.
 
 If successful, this method returns a `200 OK` response code and a [microsoft.graph.security.detectionRule](../resources/security-detectionrule.md) object in the response body.
 
+The **detectionAction**/**alertTemplate**/**entityMappings** property preserves the configured query-column names, including multiple identifiers on the same mapping object. It doesn't return identifier values extracted from query results.
+
 ## Examples
 
 ### Request
@@ -130,7 +132,7 @@ Content-Type: application/json
   "lastModifiedBy": "alice@contoso.com",
   "lastModifiedDateTime": "2026-05-25T10:15:00Z",
   "queryCondition": {
-    "queryText": "DeviceProcessEvents | where InitiatingProcessFileName in~ ('winword.exe','excel.exe','outlook.exe') | where FileName == 'powershell.exe' | where ProcessCommandLine has '-enc'"
+    "queryText": "DeviceProcessEvents | where InitiatingProcessFileName in~ ('winword.exe','excel.exe','outlook.exe') | where FileName == 'powershell.exe' | where ProcessCommandLine has '-enc' | extend ShortHostName = tostring(split(DeviceName, '.')[0]) | project Timestamp, DeviceId, ReportId, AccountName, AccountDomain, AccountSid, DeviceName, ShortHostName, FileName, FolderPath, SHA1, SHA256, ProcessId, ProcessCommandLine"
   },
   "schedule": {
     "frequency": "PT1H"
@@ -145,7 +147,30 @@ Content-Type: application/json
         "accounts": [
           {
             "nameColumn": "AccountName",
+            "ntDomainColumn": "AccountDomain",
             "sidColumn": "AccountSid"
+          }
+        ],
+        "hosts": [
+          {
+            "deviceIdColumn": "DeviceId",
+            "fullNameColumn": "DeviceName",
+            "nameColumn": "ShortHostName"
+          }
+        ],
+        "files": [
+          {
+            "directoryColumn": "FolderPath",
+            "nameColumn": "FileName",
+            "sha1Column": "SHA1",
+            "sha256Column": "SHA256"
+          }
+        ],
+        "processes": [
+          {
+            "commandLineColumn": "ProcessCommandLine",
+            "idColumn": "ProcessId",
+            "sha1Column": "SHA1"
           }
         ]
       },
