@@ -30,6 +30,10 @@ Take immediate action to defend against threats using the [securityAction](secur
 
 > **Note:** Currently security actions only support application permissions.
 
+## Automation rules (preview)
+
+Use [security automation rules](../resources/security-automation-rules-overview.md) to define what happens when an alert is created or a case is created or updated.
+
 ## Advanced hunting
 Advanced hunting is a query-based threat-hunting tool that lets you explore up to 30 days of raw data. You can proactively inspect events in your network to locate threat indicators and entities. The flexible access to data enables unconstrained hunting for both known and potential threats.
 

@@ -18,6 +18,18 @@ Represents a container for Microsoft Entra ID and Microsoft 365 reporting resour
 
 ## Methods
 
+### Clipchamp activity (preview)
+
+Get active-user counts, daily activity trends, and user-level activity for Clipchamp Editor and Player.
+
+For details about report views and names, see [Microsoft 365 reports - Clipchamp activity](/microsoft-365/admin/activity-reports/clipchamp-activity).
+
+| Method | Return type | Description |
+| :----- | :---------- | :---------- |
+| [Get user counts](../api/reportroot-getclipchampactivityusercounts.md) | Stream | Get distinct active-user counts for Clipchamp Editor, Player, and either offering from the [reportRoot](../resources/reportroot.md) resource for a selected reporting period. |
+| [Get user counts trend](../api/reportroot-getclipchampactivityusercountstrend.md) | Stream | Get daily distinct active-user counts for Clipchamp Editor, Player, and either offering from the [reportRoot](../resources/reportroot.md) resource within a selected reporting period. |
+| [Get user detail](../api/reportroot-getclipchampactivityuserdetail.md) | Stream | Get user-level Clipchamp activity from the [reportRoot](../resources/reportroot.md) resource, including active days and last activity dates for the Editor and Player offerings for a selected period. |
+
 ### Microsoft 365 Copilot usage
 
 For details about report views and names, see [Microsoft 365 reports - Microsoft 365 Copilot usage](/microsoft-365/admin/activity-reports/microsoft-365-copilot-usage). 
