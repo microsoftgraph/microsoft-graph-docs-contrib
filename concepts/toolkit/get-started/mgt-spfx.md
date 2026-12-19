@@ -130,7 +130,7 @@ export default class MgtReact extends React.Component<IMgtReactProps, {}> {
 
 To build your web part, you must update the SharePoint Framework webpack configuration to correctly handle modern JavaScript with optional chaining and nullish coalescing through additional Babel transforms.
 
-> ![IMPORTANT]
+> [!IMPORTANT]
 > If you don't configure webpack to process modern JavaScript, you won't be able to build web parts that use Microsoft Graph Toolkit. 
 
 ### Install Babel packages
