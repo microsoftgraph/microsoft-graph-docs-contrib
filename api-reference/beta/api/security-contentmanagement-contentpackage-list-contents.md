@@ -16,6 +16,8 @@ Namespace: microsoft.graph.security.contentManagement
 
 List the [contentItem](../resources/security-contentmanagement-contentitem.md) resources shipped by the latest catalog version of a [contentPackage](../resources/security-contentmanagement-contentpackage.md).
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).

@@ -16,6 +16,8 @@ Namespace: microsoft.graph.security.contentManagement
 
 List [installedContentItem](../resources/security-contentmanagement-installedcontentitem.md) resources across all installed packages in the calling tenant. This flat, query-only collection enables cross-package inventory queries; to read, update, or delete an individual installed content item, use the package-scoped route `/security/contentManagement/installedPackages/{packageId}/contents/{contentId}`.
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).

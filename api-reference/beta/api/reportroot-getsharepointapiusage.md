@@ -29,7 +29,7 @@ Each report type must be enabled (onboarded) for the tenant before its data is a
 [!NOTE]
 CSV column headers use PascalCase (for example, `BilledStandardRequestCount`), and JSON properties use camelCase (for example, `billedStandardRequestCount`) to maintain consistency with other Microsoft Graph reporting APIs.
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

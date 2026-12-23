@@ -18,6 +18,8 @@ Get distinct active-user counts for Clipchamp Editor, Player, and either offerin
 
 A user active in both offerings is counted once in **totalActiveUsers**. The total is the union of active users, not the sum of **editorActiveUsers** and **playerActiveUsers**, or the sum of daily counts.
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).

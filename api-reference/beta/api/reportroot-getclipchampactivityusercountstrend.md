@@ -18,6 +18,8 @@ Get daily distinct active-user counts for Clipchamp Editor, Player, and either o
 
 Each entry describes activity on one UTC day, not a rolling period count. A user active in both offerings on a day is counted once in **totalActiveUsers** for that day. If you add the daily counts, you don't get the distinct-user total for the reporting period.
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).

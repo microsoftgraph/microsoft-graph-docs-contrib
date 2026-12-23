@@ -30,6 +30,8 @@ For this action, the **geographicLocationType**, **regionGroup**, and **regionNa
 > - You can't change the **domainJoinType** of the Cloud PC.
 > - The action doesn't update the provisioning policy. Consequently, a later policy-based action, such as reprovisioning, can return the Cloud PC to the region and network defined by the provisioning policy.
 
+[!INCLUDE [national-cloud-support](../../includes/global-us.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).

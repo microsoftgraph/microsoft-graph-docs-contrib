@@ -21,7 +21,7 @@ The calling user must be listed in the **permissions** collection for the contai
 > [!NOTE]
 > * Guest users can't perform this operation.
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 
