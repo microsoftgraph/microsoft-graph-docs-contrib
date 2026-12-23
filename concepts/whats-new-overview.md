@@ -313,7 +313,7 @@ Don't use the **capacity**, **isWaitlistEnabled**, and **isManualApprovalEnabled
 
 ### Tenants | Tenant governance
 
-- Added the [resource policy](/graph/api/resources/entra-resource-policy-overview) APIs to define and assign Rego policies that govern Microsoft Graph resource changes. Manage customer-authored and read-only built-in definitions, definition versions, assignments, deleted items, and tenant-wide privileged-read configuration. Evaluate assigned or inline policies with simulated fetch responses and detailed diagnostics before enabling enforcement.
+- Added the [resource policy](/graph/api/resources/entra-resource-policy-overview) APIs to define and assign Rego policies that govern Microsoft Graph resource changes. Manage customer-authored and read-only built-in definitions, definition versions, assignments, deleted items, and tenant-wide privileged-read configuration. Evaluate assigned or inline policies with detailed diagnostics before enabling enforcement. Inline policy evaluations also support simulated fetch responses.
 
 ## Contribute to Microsoft Graph
 

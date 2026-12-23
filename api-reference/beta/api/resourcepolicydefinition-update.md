@@ -16,9 +16,11 @@ Namespace: microsoft.graph
 
 Update a [resourcePolicyDefinition](../resources/resourcepolicydefinition.md) object.
 
-The service extracts metadata from the updated Rego policy. Updating a definition creates a new current version and moves its previous current version into **previousVersions**. The new semantic version must be greater than the current version. For example, updating version `1.0.0` to `1.1.0` makes version `1.0.0` available at `/admin/resourcePolicy/definitions/{uniqueName}/previousVersions/1.0.0`. Existing assignments remain pinned to their referenced version. This method updates customer-authored definitions; built-in definitions are read-only.
+The service extracts metadata from the updated Rego policy. Updating a definition with changed Rego source creates a new current version and moves its previous current version into **previousVersions**. Resubmitting identical Rego source succeeds without creating a new version. For a changed policy, the new semantic version must be greater than the current version. For example, updating version `1.0.0` to `1.1.0` makes version `1.0.0` available at `/admin/resourcePolicy/definitions/{uniqueName}/previousVersions/1.0.0`. Existing assignments remain pinned to their referenced version. This method updates customer-authored definitions; built-in definitions are read-only.
 
-Retrieve the current definition and supply its ETag in the `If-Match` header. A stale ETag causes `412 Precondition Failed`; retrieve the latest definition before retrying the update.
+Changing **paramsSchema** requires an increase to the major version. For example, if the current version is `1.2.0`, a schema change requires `2.0.0` or a later major version, not `1.3.0`. You can't change `__metadata__.selector.resourceName` for an existing definition, such as from `microsoft.graph.application` to `microsoft.graph.group`.
+
+Retrieve the current definition and supply its ETag in the `If-Match` header. When changing the Rego source, a stale ETag causes `412 Precondition Failed`; retrieve the latest definition before retrying the update.
 
 For policy structure, metadata, parameters, and examples, see [Author policies with Rego](/entra/id-governance/tenant-governance/resource-policy-rego).
 
@@ -79,7 +81,7 @@ If-Match: "972dd856-91ff-4539-be09-50ea8235b76c"
 
 {
   "rule": {
-    "policy": "package graph.require_application_name[\"1.1.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\",\n      \"updateOrUpsert\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
+    "policy": "package graph.require_application_name[\"1.1.0\"]\n\n__metadata__ := {\n  \"title\": \"Require an application name\",\n  \"description\": \"Require applications to have a display name\",\n  \"category\": \"identityAndTenant\",\n  \"selector\": {\n    \"resourceName\": \"microsoft.graph.application\",\n    \"operations\": [\n      \"create\"\n    ]\n  }\n}\n\ndefault deny := {\"result\": false, \"reasons\": []}\n\ndeny := {\"result\": true, \"reasons\": [\"A display name is required.\"]} if {\n  object.get(input.resource, \"displayName\", \"\") == \"\"\n}\n"
   }
 }
 ```
@@ -111,7 +113,7 @@ __metadata__ := {
   "category": "identityAndTenant",
   "selector": {
     "resourceName": "microsoft.graph.application",
-    "operations": ["create", "updateOrUpsert"]
+    "operations": ["create"]
   }
 }
 

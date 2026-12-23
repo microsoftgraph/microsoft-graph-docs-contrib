@@ -39,6 +39,10 @@ GET /admin/resourcePolicy/assignments
 
 This method supports `$filter` on **isEnabled** (`eq`), **assignedPolicy/microsoft.graph.policyDefinitionReference/policyUniqueName** (`eq`), and **createdDateTime** and **lastModifiedDateTime** (`le`, `gt`). Cast **assignedPolicy** to [policyDefinitionReference](../resources/policydefinitionreference.md) to filter by **policyUniqueName**, which isn't declared on the [assignedPolicyReference](../resources/assignedpolicyreference.md) base type. For general information, see [OData query parameters](/graph/query-parameters).
 
+Use `$expand=assignedPolicy/microsoft.graph.policyDefinitionReference/policyDefinition` to include each assignment's referenced [policy definition](../resources/resourcepolicydefinition.md) inline. The `microsoft.graph.policyDefinitionReference` segment casts **assignedPolicy** to the type that declares the **policyDefinition** relationship.
+
+Expanding the referenced definition also requires permission to read policy definitions. The least privileged combination is `ResourcePolicyAssignment.Read.All` and `ResourcePolicyDefinition.Read.All`.
+
 ## Request headers
 
 |Name|Description|
@@ -130,6 +134,47 @@ Content-Type: application/json
         "version": "1.0.0"
       },
       "params": {}
+    }
+  ]
+}
+```
+
+### Example 3: List assignments with their policy definitions
+
+Use `$expand` to retrieve assignments and their referenced definitions in one request.
+
+#### Request
+
+<!-- {"blockType": "request", "name": "resourcepolicyroot_list_assignments_expand_definition"} -->
+```http
+GET https://graph.microsoft.com/beta/admin/resourcePolicy/assignments?$expand=assignedPolicy/microsoft.graph.policyDefinitionReference/policyDefinition
+```
+
+#### Response
+
+The response is shortened to show the assignment reference and expanded definition.
+
+<!-- {"blockType": "response", "truncated": true, "@odata.type": "microsoft.graph.resourcePolicyAssignment", "isCollection": true} -->
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "value": [
+    {
+      "@odata.type": "#microsoft.graph.resourcePolicyAssignment",
+      "uniqueName": "tenant_application_baseline",
+      "assignedPolicy": {
+        "@odata.type": "#microsoft.graph.policyDefinitionReference",
+        "policyUniqueName": "require_application_name",
+        "version": "1.0.0",
+        "policyDefinition": {
+          "@odata.type": "#microsoft.graph.resourcePolicyDefinition",
+          "uniqueName": "require_application_name",
+          "displayName": "Require an application name",
+          "version": "1.0.0"
+        }
+      }
     }
   ]
 }
