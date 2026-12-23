@@ -8,5 +8,5 @@ ms.localizationpriority: medium
 |:---|:---|:---|
 |Delegated (work or school account)|UserAuthMethod-Email.ReadWrite|UserAuthMethod-Email.ReadWrite.All, UserAuthenticationMethod.ReadWrite, UserAuthenticationMethod.ReadWrite.All|
 |Delegated (personal Microsoft account)|Not supported.|Not supported.|
-|Application|UserAuthenticationMethod.ReadWrite.All|UserAuthMethod-Email.ReadWrite.All|
+|Application|UserAuthMethod-Email.ReadWrite.All|UserAuthenticationMethod.ReadWrite.All|
 

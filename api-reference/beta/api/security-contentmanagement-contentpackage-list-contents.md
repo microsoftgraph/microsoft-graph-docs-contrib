@@ -22,11 +22,7 @@ List the [contentItem](../resources/security-contentmanagement-contentitem.md) r
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-<!-- {
-  "blockType": "permissions",
-  "name": "security_contentmanagement_contentpackage_list_contents_permissions"
-}
--->
+<!-- { "blockType": "permissions", "name": "security_contentmanagement_contentpackage_list_contents" } -->
 [!INCLUDE [permissions-table](../includes/permissions/security-contentmanagement-contentpackage-list-contents-permissions.md)]
 
 ## HTTP request

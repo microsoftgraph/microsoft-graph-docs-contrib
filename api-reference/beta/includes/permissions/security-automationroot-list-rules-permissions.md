@@ -9,3 +9,4 @@ ms.localizationpriority: medium
 |Delegated (work or school account)|AutomationRules.Read.All|AutomationRules.ReadWrite.All|
 |Delegated (personal Microsoft account)|Not supported.|Not supported.|
 |Application|AutomationRules.Read.All|AutomationRules.ReadWrite.All|
+
