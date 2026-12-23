@@ -66,6 +66,8 @@ To change the lookback window, update **schedule**/**lookback** with an ISO 8601
 
 To update entity mappings, supply **detectionAction**/**alertTemplate**/**entityMappings** with the complete configuration that you want to retain; the supplied configuration replaces the stored mappings, and mapping objects aren't merged individually. Omitting **entityMappings** leaves the stored mappings unchanged. An empty configuration (`"entityMappings": {}`) clears the mappings. Each property value is a query-column name, not a literal identifier. Multiple properties on one mapping object describe the same entity, and the query must return every mapped column. Each mapping must satisfy a supported [identifier group](../resources/security-entitymapping.md) for its type. See [entityMappingConfiguration](../resources/security-entitymappingconfiguration.md).
 
+To change the target Microsoft Sentinel Log Analytics workspace, supply a single workspace ID GUID in **detectionAction**/**organizationalScope**/**logAnalyticsWorkspaceIds**. Omitting **logAnalyticsWorkspaceIds** or providing an empty collection (`[]`) preserves the existing workspace selection. For Microsoft Defender XDR-only queries, any supplied workspace ID is ignored.
+
 ## Response
 
 If successful, this method returns a `200 OK` response code and a [microsoft.graph.security.detectionRule](../resources/security-detectionrule.md) object in the response body.
@@ -139,7 +141,7 @@ Content-Type: application/json
 }
 ```
 
-### Example 2: Update event grouping, lookback, and incident correlation
+### Example 2: Update lookback window, event grouping, and custom alert grouping
 
 #### Request
 
@@ -345,6 +347,79 @@ Content-Type: application/json
         "groupByAlertFields": "none",
         "groupByCustomFields": []
       }
+    }
+  }
+}
+```
+
+### Example 3: Update the target Microsoft Sentinel Log Analytics workspace
+
+#### Request
+
+The following example replaces the target Log Analytics workspace for an existing Sentinel custom detection rule.
+
+<!-- {
+  "blockType": "request",
+  "name": "update_detectionrule_workspace"
+}
+-->
+``` http
+PATCH https://graph.microsoft.com/beta/security/rules/detectionRules/sentinel-failed-logons-secondary-ws
+Content-Type: application/json
+
+{
+  "detectionAction": {
+    "organizationalScope": {
+      "logAnalyticsWorkspaceIds": [
+        "66666666-7777-8888-9999-000000000000"
+      ]
+    }
+  }
+}
+```
+
+#### Response
+
+The following example shows the response.
+
+>**Note:** The response object shown here might be shortened for readability.
+
+<!-- {
+  "blockType": "response",
+  "truncated": true,
+  "@odata.type": "microsoft.graph.security.detectionRule"
+}
+-->
+``` http
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{
+  "@odata.type": "#microsoft.graph.security.detectionRule",
+  "id": "sentinel-failed-logons-secondary-ws",
+  "displayName": "Repeated failed Windows logons",
+  "description": "Detects repeated failed logon attempts in a secondary Microsoft Sentinel Log Analytics workspace.",
+  "status": "enabled",
+  "createdBy": "alice@contoso.com",
+  "createdDateTime": "2026-12-15T10:15:00Z",
+  "lastModifiedBy": "alice@contoso.com",
+  "lastModifiedDateTime": "2026-12-15T11:30:00Z",
+  "queryCondition": {
+    "queryText": "SecurityEvent | where EventID == 4625 | summarize FailedLogons = count() by Account, Computer, bin(TimeGenerated, 1h) | where FailedLogons >= 10"
+  },
+  "schedule": {
+    "frequency": "PT1H"
+  },
+  "detectionAction": {
+    "organizationalScope": {
+      "logAnalyticsWorkspaceIds": [
+        "66666666-7777-8888-9999-000000000000"
+      ]
+    },
+    "alertTemplate": {
+      "title": "Repeated failed Windows logons",
+      "description": "Multiple failed logon attempts were observed on a host within one hour.",
+      "severity": "medium"
     }
   }
 }
