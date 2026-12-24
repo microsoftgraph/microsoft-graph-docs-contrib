@@ -16,15 +16,13 @@ Namespace: microsoft.graph.security.contentManagement
 
 List [contentItem](../resources/security-contentmanagement-contentitem.md) resources across all published packages in the security content catalog. This flat, query-only collection enables cross-package discovery; to read a single content item by ID, use [Get contentItem](../api/security-contentmanagement-contentitem-get.md) on `/security/contentManagement/packages/{packageId}/contents/{contentId}`.
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-<!-- {
-  "blockType": "permissions",
-  "name": "contentmanagementroot_list_packagecontents_permissions"
-}
--->
+<!-- { "blockType": "permissions", "name": "contentmanagementroot_list_packagecontents" } -->
 [!INCLUDE [permissions-table](../includes/permissions/contentmanagementroot-list-packagecontents-permissions.md)]
 
 ## HTTP request

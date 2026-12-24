@@ -25,7 +25,7 @@ A single endpoint handles both initial acquisition and refresh. The server deter
 Only exclusive locks are currently supported.
 
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

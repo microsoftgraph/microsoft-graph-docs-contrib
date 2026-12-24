@@ -976,7 +976,7 @@ items:
         href: changenotifications-for-emergencycalls.md
       - name: Subscribe to virtual events
         href: changenotifications-for-virtualevent.md
-      - name: Subscribe for call records
+      - name: Subscribe to call records
         href: changenotifications-for-callrecords.md
     - name: Groups and teams
       items:
