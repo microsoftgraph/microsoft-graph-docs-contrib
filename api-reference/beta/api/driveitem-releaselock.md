@@ -23,7 +23,7 @@ Release the exclusive lock that the calling user currently holds on a file repre
 Only the user who currently holds the lock can release it. The server identifies the lock from the file's current state (no lock identifier is required from the caller).
 
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

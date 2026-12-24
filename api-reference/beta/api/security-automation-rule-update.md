@@ -16,15 +16,13 @@ Namespace: microsoft.graph.security.automation
 
 Change an existing [security automation rule](../resources/security-automation-rule.md), or create one with an identifier you choose. To create a rule, use a new globally unique identifier (GUID) in 32-character or hyphenated format.
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-<!-- {
-  "blockType": "permissions",
-  "name": "security-automation-rule-update-permissions"
-}
--->
+<!-- { "blockType": "permissions", "name": "security_automation_rule_update" } -->
 [!INCLUDE [permissions-table](../includes/permissions/security-automation-rule-update-permissions.md)]
 
 ## HTTP request

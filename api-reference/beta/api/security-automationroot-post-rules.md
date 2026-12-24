@@ -16,15 +16,13 @@ Namespace: microsoft.graph.security.automation
 
 Create a [security automation rule](../resources/security-automation-rule.md) to respond to matching alert or case events. The service generates the rule identifier. See the [alert and case examples](../resources/security-automation-rules-overview.md#alert-and-case-examples) to choose a starting point.
 
+[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+
 ## Permissions
 
 Choose the permission or permissions marked as least privileged for this API. Use a higher privileged permission or permissions [only if your app requires it](/graph/permissions-overview#best-practices-for-using-microsoft-graph-permissions). For details about delegated and application permissions, see [Permission types](/graph/permissions-overview#permission-types). To learn more about these permissions, see the [permissions reference](/graph/permissions-reference).
 
-<!-- {
-  "blockType": "permissions",
-  "name": "security-automationroot-post-rules-permissions"
-}
--->
+<!-- { "blockType": "permissions", "name": "security_automationroot_post_rules" } -->
 [!INCLUDE [permissions-table](../includes/permissions/security-automationroot-post-rules-permissions.md)]
 
 ## HTTP request

@@ -55,11 +55,13 @@ In the request body, supply the following properties.
 
 ## Response
 
-If successful, this method returns `204 No Content` with no response body.
+Updating a stored configuration returns `204 No Content`. Setting **privilegedReadSetting.appId** to a valid application ID for the first time creates the stored configuration and returns `201 Created`. By default, neither response has a response body.
 
 ## Examples
 
-### Request
+### Example 1: Update a stored configuration
+
+#### Request
 
 <!-- {"blockType": "request", "name": "resourcepolicyconfiguration_update"} -->
 ```http
@@ -74,9 +76,34 @@ If-Match: "81c7c027-5530-4cd8-a915-110813a315ed"
 }
 ```
 
-### Response
+#### Response
 
 <!-- {"blockType": "response", "truncated": false} -->
 ```http
 HTTP/1.1 204 No Content
+```
+
+### Example 2: Configure the privileged-read application for the first time
+
+The initial default configuration has no ETag, so this request doesn't include `If-Match`.
+
+#### Request
+
+<!-- {"blockType": "request", "name": "resourcepolicyconfiguration_update_initial"} -->
+```http
+PATCH https://graph.microsoft.com/beta/admin/resourcePolicy/configuration
+Content-Type: application/json
+
+{
+  "privilegedReadSetting": {
+    "appId": "47f68495-2543-41f3-85cd-bfa4da6c615a"
+  }
+}
+```
+
+#### Response
+
+<!-- {"blockType": "response", "truncated": false} -->
+```http
+HTTP/1.1 201 Created
 ```
