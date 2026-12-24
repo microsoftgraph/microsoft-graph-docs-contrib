@@ -32,7 +32,7 @@ None.
 |details|[policiesEvaluationDetail](../resources/policiesevaluationdetail.md) collection|The per-policy evaluation results. Entries with **errorDetails** can be returned even when detailed successful results weren't requested. Read-only.|
 |httpMethod|[requestHttpMethod](../resources/enums.md#requesthttpmethod-values)|The HTTP method of the request that was evaluated. Read-only. The possible values are: `post`, `patch`, `put`, `get`, `delete`, `unknownFutureValue`.|
 |isBlocked|Boolean|Indicates whether the resource policy service would block the simulated request. Evaluation actions don't perform the simulated request. Read-only.|
-|message|String|A human-readable evaluation outcome or reason evaluation was skipped. A noncompliance message names at most four policy assignments and can append 'and others'. Read-only.|
+|message|String|A human-readable evaluation outcome or reason evaluation was skipped. A noncompliance message includes the unique names of at most four policy definitions. Read-only.|
 |normalizedRequestInput|[Json](../resources/json.md)|The input document passed to the policy engine, including request context and resource data. Populated only when **includeNormalizedRequestInput** is `true` and evaluation isn't skipped. Read-only.|
 |resourceUri|String|The URI of the request or resource that was evaluated. Read-only.|
 

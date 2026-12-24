@@ -28,7 +28,7 @@ Choose the permission or permissions marked as least privileged for this API. Us
 <!-- { "blockType": "permissions", "name": "resourcepolicyconfiguration_getfederatedidentitycredentialsubject" } -->
 [!INCLUDE [permissions-table](../includes/permissions/resourcepolicyconfiguration-getfederatedidentitycredentialsubject-permissions.md)]
 
-[!INCLUDE [rbac-resource-policy](../includes/rbac-for-apis/rbac-resource-policy-apis-write.md)]
+[!INCLUDE [rbac-resource-policy](../includes/rbac-for-apis/rbac-resource-policy-apis-read.md)]
 
 ## HTTP request
 

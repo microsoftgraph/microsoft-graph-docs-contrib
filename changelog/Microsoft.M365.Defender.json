@@ -3,6 +3,24 @@
     {
       "ChangeList": [
         {
+          "Id": "944afbd3-ddee-48b2-8ab1-f9ef1687bb04",
+          "ApiChange": "Property",
+          "ChangedApiName": "logAnalyticsWorkspaceIds",
+          "ChangeType": "Addition",
+          "Description": "Added the **logAnalyticsWorkspaceIds** property to the [organizationalScope](https://learn.microsoft.com/en-us/graph/api/resources/security-organizationalscope?view=graph-rest-beta) resource.",
+          "Target": "organizationalScope"
+        }
+      ],
+      "Id": "944afbd3-ddee-48b2-8ab1-f9ef1687bb04",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-22T00:00:00.0000000Z",
+      "WorkloadArea": "Security",
+      "SubArea": ""
+    },
+    {
+      "ChangeList": [
+        {
           "Id": "9cc1cf24-1ace-41ad-b3a9-52a59d749dfa",
           "ApiChange": "Resource",
           "ChangedApiName": "aiAgentEntityMapping",

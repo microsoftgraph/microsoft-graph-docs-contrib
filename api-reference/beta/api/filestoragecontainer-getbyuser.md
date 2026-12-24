@@ -20,7 +20,7 @@ Get a list of [fileStorageContainer](../resources/filestoragecontainer.md) objec
 > - Only supported for delegated admin requests. Requests made without a user context (app-only authentication) or in a non-admin context aren't currently supported.
 
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

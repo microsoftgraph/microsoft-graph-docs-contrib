@@ -25,7 +25,7 @@ The following constraints apply:
 > * Guest users can't be recipients of container type permissions.
 > * Guest users can't perform this operation.
 
-[!INCLUDE [national-cloud-support](../../includes/global-only.md)]
+[!INCLUDE [national-cloud-support](../../includes/all-clouds.md)]
 
 ## Permissions
 

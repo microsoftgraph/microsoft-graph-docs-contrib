@@ -42,6 +42,8 @@ GET /admin/resourcePolicy/deletedItems/assignments/{resourcePolicyAssignment-uni
 
 Use `$expand=assignedPolicy/microsoft.graph.policyDefinitionReference/policyDefinition` to include the referenced [policy definition](../resources/resourcepolicydefinition.md) inline. The `microsoft.graph.policyDefinitionReference` segment casts **assignedPolicy** to the type that declares the **policyDefinition** relationship. For general information, see [OData query parameters](/graph/query-parameters).
 
+Expanding the referenced definition also requires permission to read policy definitions. The least privileged combination is `ResourcePolicyAssignment.Read.All` and `ResourcePolicyDefinition.Read.All`.
+
 ## Request headers
 
 |Name|Description|
