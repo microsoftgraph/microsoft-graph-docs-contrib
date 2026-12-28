@@ -91,6 +91,10 @@ Use the cloud zones API to:
 
 For more information, see [Manage cloud scopes and unified role-based access control](/azure/defender-for-cloud/cloud-scopes-unified-rbac?pivots=defender-portal).
 
+## Automation playbooks (preview)
+
+Manage generated security playbooks and run them against alerts or cases. See the [security automation playbooks API overview](../resources/security-automation-playbooks-overview.md).
+
 ## Custom detections
 You can create advanced hunting [Custom detection rules](/microsoft-365/security/defender/custom-detections-overview) specific to your security operations to allow you to proactively monitor for threats and take action. For instance, you can make custom detection rules that look for known indicators or misconfigured devices. These automatically trigger alerts and any response actions that you specify.
 

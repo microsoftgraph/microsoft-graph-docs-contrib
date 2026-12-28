@@ -1,0 +1,158 @@
+{
+  "changelog": [
+    {
+      "ChangeList": [
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "playbook",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbook](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbook?view=graph-rest-beta) resource type.",
+          "Target": "playbook"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "playbookExecution",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookExecution](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbookexecution?view=graph-rest-beta) resource type.",
+          "Target": "playbookExecution"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "playbookExecutionError",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookExecutionError](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbookexecutionerror?view=graph-rest-beta) resource type.",
+          "Target": "playbookExecutionError"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "playbookExecutionResult",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookExecutionResult](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbookexecutionresult?view=graph-rest-beta) resource type.",
+          "Target": "playbookExecutionResult"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "playbookExecutionStatus",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookExecutionStatus](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbookexecution?view=graph-rest-beta) enumeration type.",
+          "Target": "playbookExecutionStatus"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Resource",
+          "ChangedApiName": "playbookExecutionTarget",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookExecutionTarget](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbookexecutiontarget?view=graph-rest-beta) resource type.",
+          "Target": "playbookExecutionTarget"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "playbookInput",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookInput](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbook?view=graph-rest-beta) enumeration type.",
+          "Target": "playbookInput"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "playbookStatus",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookStatus](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbook?view=graph-rest-beta) enumeration type.",
+          "Target": "playbookStatus"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "playbookTargetResourceType",
+          "ChangeType": "Addition",
+          "Description": "Added the [playbookTargetResourceType](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbookexecutiontarget?view=graph-rest-beta) enumeration type.",
+          "Target": "playbookTargetResourceType"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "playbooks",
+          "ChangeType": "Addition",
+          "Description": "Added the **playbooks** relationship to the **automationRoot** resource. For usage and examples, see the [security automation playbooks overview](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbooks-overview?view=graph-rest-beta).",
+          "Target": "automationRoot"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "executions",
+          "ChangeType": "Addition",
+          "Description": "Added the **executions** relationship to the [playbook](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-playbook?view=graph-rest-beta) resource.",
+          "Target": "playbook"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "Delete playbook",
+          "ChangeType": "Addition",
+          "Description": "Added the [Delete playbook](https://learn.microsoft.com/en-us/graph/api/security-automation-playbook-delete?view=graph-rest-beta) method.",
+          "Target": "playbook"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "Get playbook",
+          "ChangeType": "Addition",
+          "Description": "Added the [Get playbook](https://learn.microsoft.com/en-us/graph/api/security-automation-playbook-get?view=graph-rest-beta) method.",
+          "Target": "playbook"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "Execute playbook",
+          "ChangeType": "Addition",
+          "Description": "Added the [Execute playbook](https://learn.microsoft.com/en-us/graph/api/security-automation-playbook-post-executions?view=graph-rest-beta) method.",
+          "Target": "playbookExecution"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "Create or update playbook",
+          "ChangeType": "Addition",
+          "Description": "Added the [Create or update playbook](https://learn.microsoft.com/en-us/graph/api/security-automation-playbook-update?view=graph-rest-beta) method.",
+          "Target": "playbook"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "Get playbook execution status",
+          "ChangeType": "Addition",
+          "Description": "Added the [Get playbookExecution](https://learn.microsoft.com/en-us/graph/api/security-automation-playbookexecution-get?view=graph-rest-beta) method.",
+          "Target": "playbookExecution"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "List playbooks",
+          "ChangeType": "Addition",
+          "Description": "Added the [List playbooks](https://learn.microsoft.com/en-us/graph/api/security-automationroot-list-playbooks?view=graph-rest-beta) method.",
+          "Target": "playbook"
+        },
+        {
+          "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+          "ApiChange": "Method",
+          "ChangedApiName": "Create playbook",
+          "ChangeType": "Addition",
+          "Description": "Added the [Create playbook](https://learn.microsoft.com/en-us/graph/api/security-automationroot-post-playbooks?view=graph-rest-beta) method.",
+          "Target": "playbook"
+        }
+      ],
+      "Id": "8de98b85-1e20-4a05-a53e-93cdfb936ca5",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-03T10:53:21.0857480Z",
+      "WorkloadArea": "Security",
+      "SubArea": "Security automation"
+    }
+  ]
+}

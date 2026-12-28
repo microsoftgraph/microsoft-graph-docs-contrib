@@ -60,6 +60,8 @@ Automate security management, monitoring, and investigations to improve operatio
 
 Use [security automation rules (preview)](/graph/api/resources/security-automation-rules-overview?view=graph-rest-beta&preserve-view=true) to define what happens when an alert is created or a case is created or updated.
 
+Use [security automation playbooks (preview)](/graph/api/resources/security-automation-playbooks-overview?view=graph-rest-beta&preserve-view=true) to run investigation scripts against alerts or cases and check whether each execution succeeded.
+
 ### Get deep insights to train security solutions
 
 Visualize your data across different security products running in your organization to get deeper security insights. Discover opportunities to learn from the data and train your security solutions. The schema provides multiple properties to pivot on to build rich exploratory datasets using your security data.
