@@ -60,6 +60,8 @@ Automate security management, monitoring, and investigations to improve operatio
 
 Use [security automation rules (preview)](/graph/api/resources/security-automation-rules-overview?view=graph-rest-beta&preserve-view=true) to define what happens when an alert is created or a case is created or updated.
 
+Use [security automation integrations (preview)](/graph/api/resources/security-automation-integrations-overview?view=graph-rest-beta&preserve-view=true) to configure connections to external services, such as ticketing systems.
+
 Use [security automation playbooks (preview)](/graph/api/resources/security-automation-playbooks-overview?view=graph-rest-beta&preserve-view=true) to run investigation scripts against alerts or cases and check whether each execution succeeded.
 
 ### Get deep insights to train security solutions

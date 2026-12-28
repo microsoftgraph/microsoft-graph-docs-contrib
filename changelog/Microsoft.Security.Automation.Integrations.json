@@ -1,0 +1,198 @@
+{
+  "changelog": [
+    {
+      "ChangeList": [
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integration",
+          "ChangeType": "Addition",
+          "Description": "Added the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource type.",
+          "Target": "integration"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationApiKeyCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationApiKeyCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationapikeycredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationApiKeyCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "integrationAuthenticationType",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationAuthenticationType](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) enumeration type.",
+          "Target": "integrationAuthenticationType"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationAwsSignatureCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationAwsSignatureCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationawssignaturecredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationAwsSignatureCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationBasicCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationBasicCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationbasiccredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationBasicCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationBearerCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationBearerCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationbearercredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationBearerCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationcredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationGoogleCloudPlatformCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationGoogleCloudPlatformCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationgooglecloudplatformcredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationGoogleCloudPlatformCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationHawkCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationHawkCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationhawkcredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationHawkCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationHeader",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationHeader](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationheader?view=graph-rest-beta) resource type.",
+          "Target": "integrationHeader"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationNtlmCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationNtlmCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationntlmcredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationNtlmCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationOauth2AuthorizationCodeCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationOauth2AuthorizationCodeCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationoauth2authorizationcodecredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationOauth2AuthorizationCodeCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "integrationOauth2ClientCredentials",
+          "ChangeType": "Addition",
+          "Description": "Added the [integrationOauth2ClientCredentials](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationoauth2clientcredentials?view=graph-rest-beta) resource type.",
+          "Target": "integrationOauth2ClientCredentials"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Resource",
+          "ChangedApiName": "oauth2SecondaryTokenExchange",
+          "ChangeType": "Addition",
+          "Description": "Added the [oauth2SecondaryTokenExchange](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-oauth2secondarytokenexchange?view=graph-rest-beta) resource type.",
+          "Target": "oauth2SecondaryTokenExchange"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "oauth2SecondaryTokenLocation",
+          "ChangeType": "Addition",
+          "Description": "Added the [oauth2SecondaryTokenLocation](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-oauth2secondarytokenexchange?view=graph-rest-beta) enumeration type.",
+          "Target": "oauth2SecondaryTokenLocation"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Enumeration",
+          "ChangedApiName": "oauth2TokenEndpointAuthenticationMethod",
+          "ChangeType": "Addition",
+          "Description": "Added the [oauth2TokenEndpointAuthenticationMethod](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrationoauth2clientcredentials?view=graph-rest-beta) enumeration type.",
+          "Target": "oauth2TokenEndpointAuthenticationMethod"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Relationship",
+          "ChangedApiName": "integrations",
+          "ChangeType": "Addition",
+          "Description": "Added the **integrations** relationship to the [automationRoot](https://learn.microsoft.com/en-us/graph/api/resources/security-automationroot?view=graph-rest-beta) resource. For usage and examples, see the [security automation integrations overview](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integrations-overview?view=graph-rest-beta).",
+          "Target": "automationRoot"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Method",
+          "ChangedApiName": "Delete integration",
+          "ChangeType": "Addition",
+          "Description": "Added the [Delete integration](https://learn.microsoft.com/en-us/graph/api/security-automation-integration-delete?view=graph-rest-beta) method to the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource.",
+          "Target": "integration"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Method",
+          "ChangedApiName": "Get integration",
+          "ChangeType": "Addition",
+          "Description": "Added the [Get integration](https://learn.microsoft.com/en-us/graph/api/security-automation-integration-get?view=graph-rest-beta) method to the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource.",
+          "Target": "integration"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Method",
+          "ChangedApiName": "Create or update integration",
+          "ChangeType": "Addition",
+          "Description": "Added the [Create or update integration](https://learn.microsoft.com/en-us/graph/api/security-automation-integration-update?view=graph-rest-beta) method to the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource.",
+          "Target": "integration"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Method",
+          "ChangedApiName": "List integrations",
+          "ChangeType": "Addition",
+          "Description": "Added the [List integrations](https://learn.microsoft.com/en-us/graph/api/security-automationroot-list-integrations?view=graph-rest-beta) method to the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource.",
+          "Target": "integration"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Method",
+          "ChangedApiName": "Count integrations",
+          "ChangeType": "Addition",
+          "Description": "Added the [Count integrations](https://learn.microsoft.com/en-us/graph/api/security-automationroot-list-integrations?view=graph-rest-beta) method to the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource.",
+          "Target": "integration"
+        },
+        {
+          "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+          "ApiChange": "Method",
+          "ChangedApiName": "Create integration",
+          "ChangeType": "Addition",
+          "Description": "Added the [Create integration](https://learn.microsoft.com/en-us/graph/api/security-automationroot-post-integrations?view=graph-rest-beta) method to the [integration](https://learn.microsoft.com/en-us/graph/api/resources/security-automation-integration?view=graph-rest-beta) resource.",
+          "Target": "integration"
+        }
+      ],
+      "Id": "1ddec237-a6dc-42fe-b680-f399af154d44",
+      "Cloud": "Prod",
+      "Version": "beta",
+      "CreatedDateTime": "2026-12-03T10:53:21.0857480Z",
+      "WorkloadArea": "Security",
+      "SubArea": "Security automation"
+    }
+  ]
+}

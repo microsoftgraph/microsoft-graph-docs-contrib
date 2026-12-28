@@ -3502,6 +3502,13 @@
           ]
         },
         {
+          "name": "Automation integrations (preview)",
+          "overview": "../../resources/security-automation-integrations-overview.md",
+          "resources": [
+            "microsoft.graph.security.automation.integration"
+          ]
+        },
+        {
           "name": "Workbooks",
           "resources": [
             "microsoft.graph.security.workbook"

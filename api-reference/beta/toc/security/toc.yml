@@ -428,6 +428,24 @@ items:
       href: ../../resources/security-submissionentityauditrecord.md
     - name: Viva Glint agentic campaign audit record
       href: ../../resources/security-vivaglintagenticcampaignauditrecord.md
+- name: Automation integrations (preview)
+  items:
+  - name: Overview
+    href: ../../resources/security-automation-integrations-overview.md
+  - name: Integration
+    items:
+    - name: Integration
+      href: ../../resources/security-automation-integration.md
+    - name: List integrations
+      href: ../../api/security-automationroot-list-integrations.md
+    - name: Create integration
+      href: ../../api/security-automationroot-post-integrations.md
+    - name: Get integration
+      href: ../../api/security-automation-integration-get.md
+    - name: Create or update integration
+      href: ../../api/security-automation-integration-update.md
+    - name: Delete integration
+      href: ../../api/security-automation-integration-delete.md
 - name: Automation playbooks (preview)
   items:
   - name: Overview
