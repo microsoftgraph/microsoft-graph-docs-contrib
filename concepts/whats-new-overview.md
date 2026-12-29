@@ -105,6 +105,8 @@ Clarified that the optional **workspaceId** parameter for [runHuntingQuery](/gra
 ### Security | Security automation
 
 - Added [security automation rules](/graph/api/resources/security-automation-rules-overview?view=graph-rest-beta&preserve-view=true) in public preview to automate responses to alerts and cases. You can [list rules](/graph/api/security-automationroot-list-rules?view=graph-rest-beta&preserve-view=true) with filtering, sorting, counts, and paging.
+- Added [security automation integrations](/graph/api/resources/security-automation-integrations-overview?view=graph-rest-beta&preserve-view=true) in public preview to manage custom integrations and configure authentication for requests to external services.
+- Added [security automation playbooks](/graph/api/resources/security-automation-playbooks-overview?view=graph-rest-beta&preserve-view=true) in public preview to manage generated playbooks, [start an execution](/graph/api/security-automation-playbook-post-executions?view=graph-rest-beta&preserve-view=true), and [check its status and result metadata](/graph/api/security-automation-playbookexecution-get?view=graph-rest-beta&preserve-view=true).
 
 ### Tasks and plans
 
