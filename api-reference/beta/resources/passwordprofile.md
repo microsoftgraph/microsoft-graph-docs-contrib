@@ -17,6 +17,10 @@ Namespace: microsoft.graph
 
 Contains the password profile associated with a user. The **passwordProfile** property of the [user](user.md) entity is a **passwordProfile** object. See an example to [Update the passwordProfile of a user](../api/user-update.md#example-3-update-the-passwordprofile-of-a-user-and-reset-their-password).
 
+> [!IMPORTANT]
+> Updating **passwordProfile** through Microsoft Graph updates only the user's cloud password in Microsoft Entra ID. It doesn't trigger password writeback to on-premises Active Directory, even when password writeback is enabled. For synchronized users, this can leave the cloud and on-premises passwords out of sync.
+
+Password writeback is handled separately by the self-service password reset (SSPR) service, which updates the on-premises password before updating the cloud password. When password writeback is configured, use [SSPR or the Microsoft Entra admin center](/entra/identity/authentication/concept-sspr-writeback#supported-writeback-operations), or the [resetPassword API](../api/authenticationmethod-resetpassword.md) to reset a synchronized user's password in both directories.
 
 ## Properties
 | Property       | Type    |Description|
