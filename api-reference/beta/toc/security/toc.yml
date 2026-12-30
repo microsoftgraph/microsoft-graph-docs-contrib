@@ -428,76 +428,74 @@ items:
       href: ../../resources/security-submissionentityauditrecord.md
     - name: Viva Glint agentic campaign audit record
       href: ../../resources/security-vivaglintagenticcampaignauditrecord.md
-- name: Automation integrations (preview)
+- name: Automation (preview)
   items:
   - name: Overview
-    href: ../../resources/security-automation-integrations-overview.md
-  - name: Integration
-    items:
-    - name: Integration
-      href: ../../resources/security-automation-integration.md
-    - name: List integrations
-      href: ../../api/security-automationroot-list-integrations.md
-    - name: Create integration
-      href: ../../api/security-automationroot-post-integrations.md
-    - name: Get integration
-      href: ../../api/security-automation-integration-get.md
-    - name: Create or update integration
-      href: ../../api/security-automation-integration-update.md
-    - name: Delete integration
-      href: ../../api/security-automation-integration-delete.md
-- name: Automation playbooks (preview)
-  items:
-  - name: Overview
-    href: ../../resources/security-automation-playbooks-overview.md
-  - name: Playbook
-    items:
-    - name: Playbook
-      href: ../../resources/security-automation-playbook.md
-    - name: List playbooks
-      href: ../../api/security-automationroot-list-playbooks.md
-    - name: Create playbook
-      href: ../../api/security-automationroot-post-playbooks.md
-    - name: Get playbook
-      href: ../../api/security-automation-playbook-get.md
-    - name: Create or update playbook
-      href: ../../api/security-automation-playbook-update.md
-    - name: Delete playbook
-      href: ../../api/security-automation-playbook-delete.md
-    - name: Execute playbook
-      href: ../../api/security-automation-playbook-post-executions.md
-  - name: Playbook execution
-    items:
-    - name: Playbook execution
-      href: ../../resources/security-automation-playbookexecution.md
-    - name: Get playbook execution
-      href: ../../api/security-automation-playbookexecution-get.md
-- name: Automation rules (preview)
-  items:
-  - name: Overview
-    href: ../../resources/security-automation-rules-overview.md
+    href: ../../resources/security-automation-overview.md
   - name: Automation root
+    href: ../../resources/security-automationroot.md
+  - name: Integrations
     items:
-    - name: Automation root
-      href: ../../resources/security-automationroot.md
-    - name: List security automation rules
-      href: ../../api/security-automationroot-list-rules.md
-    - name: Create rule
-      href: ../../api/security-automationroot-post-rules.md
-  - name: Rule
+    - name: Overview
+      href: ../../resources/security-automation-integrations-overview.md
+    - name: Integration
+      items:
+      - name: Integration
+        href: ../../resources/security-automation-integration.md
+      - name: List integrations
+        href: ../../api/security-automationroot-list-integrations.md
+      - name: Create integration
+        href: ../../api/security-automationroot-post-integrations.md
+      - name: Get integration
+        href: ../../api/security-automation-integration-get.md
+      - name: Create or update integration
+        href: ../../api/security-automation-integration-update.md
+      - name: Delete integration
+        href: ../../api/security-automation-integration-delete.md
+  - name: Playbooks
     items:
+    - name: Overview
+      href: ../../resources/security-automation-playbooks-overview.md
+    - name: Playbook
+      items:
+      - name: Playbook
+        href: ../../resources/security-automation-playbook.md
+      - name: List playbooks
+        href: ../../api/security-automationroot-list-playbooks.md
+      - name: Create playbook
+        href: ../../api/security-automationroot-post-playbooks.md
+      - name: Get playbook
+        href: ../../api/security-automation-playbook-get.md
+      - name: Create or update playbook
+        href: ../../api/security-automation-playbook-update.md
+      - name: Delete playbook
+        href: ../../api/security-automation-playbook-delete.md
+      - name: Execute playbook
+        href: ../../api/security-automation-playbook-post-executions.md
+    - name: Playbook execution
+      items:
+      - name: Playbook execution
+        href: ../../resources/security-automation-playbookexecution.md
+      - name: Get playbook execution
+        href: ../../api/security-automation-playbookexecution-get.md
+  - name: Rules
+    items:
+    - name: Overview
+      href: ../../resources/security-automation-rules-overview.md
     - name: Rule
-      href: ../../resources/security-automation-rule.md
-    - name: List security automation rules
-      href: ../../api/security-automationroot-list-rules.md
-    - name: Create rule
-      href: ../../api/security-automationroot-post-rules.md
-    - name: Get rule
-      href: ../../api/security-automation-rule-get.md
-    - name: Upsert rule
-      href: ../../api/security-automation-rule-update.md
-    - name: Delete rule
-      href: ../../api/security-automation-rule-delete.md
+      items:
+      - name: Rule
+        href: ../../resources/security-automation-rule.md
+      - name: List security automation rules
+        href: ../../api/security-automationroot-list-rules.md
+      - name: Create rule
+        href: ../../api/security-automationroot-post-rules.md
+      - name: Get rule
+        href: ../../api/security-automation-rule-get.md
+      - name: Upsert rule
+        href: ../../api/security-automation-rule-update.md
+      - name: Delete rule
+        href: ../../api/security-automation-rule-delete.md
 - name: Case management
   items:
   - name: Overview
