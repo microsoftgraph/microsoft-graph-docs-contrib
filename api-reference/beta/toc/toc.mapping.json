@@ -3441,19 +3441,37 @@
           ]
         },
         {
-          "name": "Automation playbooks (preview)",
-          "overview": "../../resources/security-automation-playbooks-overview.md",
-          "resources": [
-            "microsoft.graph.security.automation.playbook",
-            "microsoft.graph.security.automation.playbookExecution"
-          ]
-        },
-        {
-          "name": "Automation rules (preview)",
-          "overview": "../../resources/security-automation-rules-overview.md",
-          "resources": [
-            "microsoft.graph.security.automationRoot",
-            "microsoft.graph.security.automation.rule"
+          "name": "Automation (preview)",
+          "overview": "../../resources/security-automation-overview.md",
+          "childNodes": [
+            {
+              "name": "Integrations",
+              "overview": "../../resources/security-automation-integrations-overview.md",
+              "resources": [
+                "microsoft.graph.security.automation.integration"
+              ]
+            },
+            {
+              "name": "Playbooks",
+              "overview": "../../resources/security-automation-playbooks-overview.md",
+              "resources": [
+                "microsoft.graph.security.automation.playbook",
+                "microsoft.graph.security.automation.playbookExecution"
+              ]
+            },
+            {
+              "name": "Rules",
+              "overview": "../../resources/security-automation-rules-overview.md",
+              "resources": [
+                "microsoft.graph.security.automation.rule"
+              ]
+            }
+          ],
+          "additionalLinks": [
+            {
+              "name": "Automation root",
+              "href": "../../resources/security-automationroot.md"
+            }
           ]
         },
         {
@@ -3499,13 +3517,6 @@
             "microsoft.graph.security.caseManagement.dateTimeCustomFieldDefinition",
             "microsoft.graph.security.caseManagement.optionsCustomFieldDefinition",
             "microsoft.graph.security.caseManagement.statusDefinition"
-          ]
-        },
-        {
-          "name": "Automation integrations (preview)",
-          "overview": "../../resources/security-automation-integrations-overview.md",
-          "resources": [
-            "microsoft.graph.security.automation.integration"
           ]
         },
         {
